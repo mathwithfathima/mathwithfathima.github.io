@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Data Handling · Grade 4 concept | Math with Fathima</title>
+<meta name="description" content="Grade 4 Maths, chapter 14: Data Handling. The idea in one line, pictures, a worked example, something to try, and a short check yourself.">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<style>
+:root{--navy:#18345b;--blue:#235fae;--ink:#24324a;--paper:#fffdf8;--line:#dce6f4;--yellow:#ffd45c;--purple:#eadfff}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.6 "Trebuchet MS",Arial,sans-serif;-webkit-text-size-adjust:100%}
+.wrap{width:min(760px,92%);margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:62px}
+.brand{display:flex;gap:8px;align-items:center;color:var(--navy);font-weight:bold;text-decoration:none}
+.mark{display:grid;place-items:center;min-width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--yellow),#ff806e);font-size:1.1rem}
+a{color:var(--blue)}
+.hero{padding:22px 0 24px;background:linear-gradient(120deg,#eaf4ff,#fff4df 60%,#f5edff)}
+.hero .kicker{margin:0;color:#475970;font-weight:bold;font-size:.95rem}
+.hero h1{margin:2px 0 8px;color:var(--navy);font-size:clamp(1.7rem,6vw,2.6rem);line-height:1.15}
+.idea{margin:0;font-size:1.12rem;line-height:1.5;color:#22314a}
+.idea b{color:var(--navy)}
+main{padding:18px 0 10px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 16px 18px;margin:0 0 14px;box-shadow:0 6px 16px #18345b08}
+.card h2{margin:0 0 8px;color:var(--navy);font-size:1.2rem;line-height:1.3;display:flex;gap:10px;align-items:flex-start}
+.card h2 .n{flex:0 0 30px;height:30px;border-radius:50%;background:var(--purple);color:#3c2b62;display:grid;place-items:center;font-size:.95rem;font-weight:bold}
+.card p{margin:7px 0}
+.fig{display:block;width:100%;max-width:100%;height:auto;margin:12px 0;background:#fbfdff;border-radius:10px;padding:4px}
+.rem{background:#fff8e2;border-left:4px solid var(--yellow);border-radius:8px;padding:8px 10px;margin:10px 0 0;font-size:.98rem}
+.rem b{color:var(--navy)}
+.example{background:#f4edff;border-color:#ddd0f0}
+.example ol{margin:8px 0 0;padding-left:1.35rem}
+.example li{margin:7px 0}
+.example .ans{background:#fff;border-radius:9px;padding:8px 10px;margin-top:10px;font-weight:bold;color:var(--navy)}
+.trylead{color:#475970}
+.qwrap{margin-top:6px}
+.qfig{margin:6px 0 2px}.qfig svg{width:100%;max-width:340px;height:auto;display:block;background:#fbfdff;border-radius:10px}
+.q{margin:0 0 4px;font-weight:bold;color:var(--navy)}
+.opts{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.opts button{font:inherit;cursor:pointer;background:#fff;border:2px solid var(--line);border-radius:12px;padding:10px 14px;min-height:48px;min-width:64px;color:var(--ink);display:flex;align-items:center;justify-content:center;gap:6px}
+.opts button:hover{border-color:var(--blue)}
+.opts button.right{background:#e7f7ec;border-color:var(--green,#3f9a5a)}
+.opts button.wrong{background:#fdecea;border-color:#e5533d}
+.opts button.pic{padding:6px;min-width:84px}
+.opts button.pic svg{width:84px;height:84px;display:block}
+.opts button:disabled{cursor:default;opacity:1}
+.fb{margin:10px 0 0;font-weight:bold;min-height:1.4em}
+.fb.ok{color:#2c7a44}.fb.no{color:#b4341f}
+.next{font:inherit;cursor:pointer;background:var(--blue);color:#fff;border:0;border-radius:10px;padding:10px 16px;min-height:44px;margin-top:12px;font-weight:bold}
+.next[hidden]{display:none}
+.check{background:#fff;border-color:#cfe0f5}
+.check .q{margin-top:14px}
+.score{margin-top:14px;font-weight:bold;color:var(--navy)}
+.go{display:inline-flex;align-items:center;min-height:48px;background:var(--blue);border-radius:10px;padding:10px 14px;color:#fff;font-weight:bold;margin-top:14px;text-decoration:none}
+.pager{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:6px 0 26px;font-weight:bold}
+footer{border-top:1px solid var(--line);padding:18px 0 30px;color:#5a6b80;font-size:.9rem}
+@media print{.next,.pager,header{display:none}body{background:#fff}.card{box-shadow:none}}
+</style><style>.logo{height:46px;width:auto;display:block}.logo-sm{height:40px;margin:4px auto 2px}@media(max-width:560px){.logo{height:36px}.logo-sm{height:32px;margin:3px auto 1px}}</style></head>
+<body>
+<header><div class="wrap"><a class="brand" href="/"><img class="logo" src="/logo-navy-header.png" alt="Math with Fathima" width="105" height="50"></a><a href="/?grade=4#chapter-4-14">← Grade 4 chapters</a></div></header>
+<div class="hero"><div class="wrap"><p class="kicker">Grade 4 · Chapter 14 · Concept</p><h1>Data Handling</h1><p class="idea">To handle <b>data</b> we ask a good question, record the answers with <b>tally marks</b>, and show them in a <b>table</b> or a graph.</p></div></div>
+<main class="wrap">
+<section class="card sec"><h2><span class="n">1</span><span>Asking a good question</span></h2><p>To find the most-liked subject, the question must offer the same choices to everyone.</p><p>Rohan asked, 'Which subject do you like the most?' with a list of subjects. That gives an answer you can count.</p><svg class="fig" viewBox="0 0 344 142" role="img" aria-label="three questions about favourite subjects, only the first one gives a choice for everyone" xmlns="http://www.w3.org/2000/svg"><rect x="6" y="10" width="330" height="36" rx="8" fill="#fbfdff" stroke="#18345b" stroke-width="1.6"/><text x="16" y="34" font-size="12" text-anchor="start" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">Which subject do you like the most?</text><rect x="6" y="54" width="330" height="36" rx="8" fill="#fbfdff" stroke="#18345b" stroke-width="1.6"/><text x="16" y="78" font-size="12" text-anchor="start" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">Do you like Mathematics?</text><rect x="6" y="98" width="330" height="36" rx="8" fill="#fbfdff" stroke="#18345b" stroke-width="1.6"/><text x="16" y="122" font-size="12" text-anchor="start" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">What is your name?</text></svg><p class="rem"><b>Remember:</b> A good question gives everyone the same choices.</p></section><section class="card sec"><h2><span class="n">2</span><span>Recording the answers</span></h2><p>Anjali wrote M, L, A, T and P.E. for the five subjects as each child answered.</p><p>Then she counted them with tally marks. Four marks and a line across makes five.</p><svg class="fig" viewBox="0 0 188 40" role="img" aria-label="twelve answers recorded as tally marks" xmlns="http://www.w3.org/2000/svg"><line x1="14" y1="4" x2="14" y2="34" stroke="#18345b" stroke-width="2.4"/><line x1="28" y1="4" x2="28" y2="34" stroke="#18345b" stroke-width="2.4"/><line x1="42" y1="4" x2="42" y2="34" stroke="#18345b" stroke-width="2.4"/><line x1="56" y1="4" x2="56" y2="34" stroke="#18345b" stroke-width="2.4"/><line x1="24" y1="4" x2="60" y2="34" stroke="#18345b" stroke-width="2.4"/><line x1="84" y1="4" x2="84" y2="34" stroke="#18345b" stroke-width="2.4"/><line x1="98" y1="4" x2="98" y2="34" stroke="#18345b" stroke-width="2.4"/><line x1="112" y1="4" x2="112" y2="34" stroke="#18345b" stroke-width="2.4"/><line x1="126" y1="4" x2="126" y2="34" stroke="#18345b" stroke-width="2.4"/><line x1="94" y1="4" x2="130" y2="34" stroke="#18345b" stroke-width="2.4"/><line x1="154" y1="4" x2="154" y2="34" stroke="#18345b" stroke-width="2.4"/><line x1="168" y1="4" x2="168" y2="34" stroke="#18345b" stroke-width="2.4"/></svg><p class="rem"><b>Remember:</b> Tally marks count quickly in fives.</p></section><section class="card sec"><h2><span class="n">3</span><span>A table of data</span></h2><p>A table puts each subject in one column and the number of children in the next.</p><p>Read across a row to match a subject with its number.</p><svg class="fig" viewBox="0 0 300 150" role="img" aria-label="a table of children's fruit" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="300" height="30" fill="#eaf4ff" stroke="#18345b" stroke-width="1.6"/><text x="80" y="21" font-size="13" text-anchor="middle" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">Subject</text><text x="220" y="21" font-size="13" text-anchor="middle" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">Children</text><rect x="0" y="30" width="300" height="30" fill="#fff" stroke="#18345b" stroke-width="1.2"/><line x1="150" y1="30" x2="150" y2="60" stroke="#18345b" stroke-width="1.2"/><text x="80" y="51" font-size="13" text-anchor="middle" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">Maths</text><text x="220" y="51" font-size="13" text-anchor="middle" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">8</text><rect x="0" y="60" width="300" height="30" fill="#fff" stroke="#18345b" stroke-width="1.2"/><line x1="150" y1="60" x2="150" y2="90" stroke="#18345b" stroke-width="1.2"/><text x="80" y="81" font-size="13" text-anchor="middle" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">Languages</text><text x="220" y="81" font-size="13" text-anchor="middle" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">6</text><rect x="0" y="90" width="300" height="30" fill="#fff" stroke="#18345b" stroke-width="1.2"/><line x1="150" y1="90" x2="150" y2="120" stroke="#18345b" stroke-width="1.2"/><text x="80" y="111" font-size="13" text-anchor="middle" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">Arts</text><text x="220" y="111" font-size="13" text-anchor="middle" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">12</text><rect x="0" y="120" width="300" height="30" fill="#fff" stroke="#18345b" stroke-width="1.2"/><line x1="150" y1="120" x2="150" y2="150" stroke="#18345b" stroke-width="1.2"/><text x="80" y="141" font-size="13" text-anchor="middle" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">P.E.</text><text x="220" y="141" font-size="13" text-anchor="middle" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">4</text></svg><p class="rem"><b>Remember:</b> Read across the row. The biggest number is the most.</p></section><section class="card sec"><h2><span class="n">4</span><span>A picture graph with a key</span></h2><p>In a picture graph each picture can stand for more than one child. The key tells you how many.</p><p>Here one picture stands for 2 children, so 4 pictures stand for 8 children.</p><svg class="fig" viewBox="0 0 350 200" role="img" aria-label="a pictograph of favourite subjects where one picture stands for two children" xmlns="http://www.w3.org/2000/svg"><text x="8" y="40" font-size="12" text-anchor="start" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">Maths</text><circle cx="104" cy="34" r="12" fill="#e5533d"/><circle cx="138" cy="34" r="12" fill="#e5533d"/><circle cx="172" cy="34" r="12" fill="#e5533d"/><circle cx="206" cy="34" r="12" fill="#e5533d"/><text x="250" y="40" font-size="11" text-anchor="start" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">8 children</text><text x="8" y="80" font-size="12" text-anchor="start" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">Languages</text><circle cx="104" cy="74" r="12" fill="#e5533d"/><circle cx="138" cy="74" r="12" fill="#e5533d"/><circle cx="172" cy="74" r="12" fill="#e5533d"/><text x="250" y="80" font-size="11" text-anchor="start" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">6 children</text><text x="8" y="120" font-size="12" text-anchor="start" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">Arts</text><circle cx="104" cy="114" r="12" fill="#e5533d"/><circle cx="138" cy="114" r="12" fill="#e5533d"/><circle cx="172" cy="114" r="12" fill="#e5533d"/><circle cx="206" cy="114" r="12" fill="#e5533d"/><circle cx="240" cy="114" r="12" fill="#e5533d"/><circle cx="274" cy="114" r="12" fill="#e5533d"/><text x="250" y="120" font-size="11" text-anchor="start" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">12 children</text><text x="8" y="160" font-size="12" text-anchor="start" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">P.E.</text><circle cx="104" cy="154" r="12" fill="#e5533d"/><circle cx="138" cy="154" r="12" fill="#e5533d"/><text x="250" y="160" font-size="11" text-anchor="start" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">4 children</text><text x="104" y="190" font-size="12" text-anchor="start" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">1 picture = 2 children</text></svg><p class="rem"><b>Remember:</b> Read the key first, then multiply the pictures by it.</p></section><section class="card sec"><h2><span class="n">5</span><span>Reading a bar graph</span></h2><p>In a bar graph the length of each bar shows the number. The longest bar is the most.</p><p>Arts has 12 children and Languages has 6, so Arts is twice Languages.</p><svg class="fig" viewBox="0 0 382 170" role="img" aria-label="children choosing each subject" xmlns="http://www.w3.org/2000/svg"><line x1="86" y1="10" x2="86" y2="160" stroke="#18345b" stroke-width="2"/><text x="78" y="36" font-size="12" text-anchor="end" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">Maths</text><rect x="92" y="24" width="160.0" height="22" rx="4" fill="#7fb2e8" stroke="#18345b" stroke-width="1.4"/><text x="260.0" y="40" font-size="12" text-anchor="start" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">8</text><text x="78" y="70" font-size="12" text-anchor="end" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">Languages</text><rect x="92" y="58" width="120.0" height="22" rx="4" fill="#7fb2e8" stroke="#18345b" stroke-width="1.4"/><text x="220.0" y="74" font-size="12" text-anchor="start" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">6</text><text x="78" y="104" font-size="12" text-anchor="end" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">Arts</text><rect x="92" y="92" width="240.0" height="22" rx="4" fill="#7fb2e8" stroke="#18345b" stroke-width="1.4"/><text x="340.0" y="108" font-size="12" text-anchor="start" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">12</text><text x="78" y="138" font-size="12" text-anchor="end" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">P.E.</text><rect x="92" y="126" width="80.0" height="22" rx="4" fill="#7fb2e8" stroke="#18345b" stroke-width="1.4"/><text x="180.0" y="142" font-size="12" text-anchor="start" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">4</text></svg><p class="rem"><b>Remember:</b> Compare the lengths of the bars to compare the numbers.</p></section>
+<section class="card example"><h2><span>Worked example: the class survey</span></h2><svg class="fig" viewBox="0 0 300 150" role="img" aria-label="a table of children's fruit" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="300" height="30" fill="#eaf4ff" stroke="#18345b" stroke-width="1.6"/><text x="80" y="21" font-size="13" text-anchor="middle" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">Subject</text><text x="220" y="21" font-size="13" text-anchor="middle" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">Children</text><rect x="0" y="30" width="300" height="30" fill="#fff" stroke="#18345b" stroke-width="1.2"/><line x1="150" y1="30" x2="150" y2="60" stroke="#18345b" stroke-width="1.2"/><text x="80" y="51" font-size="13" text-anchor="middle" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">Maths</text><text x="220" y="51" font-size="13" text-anchor="middle" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">8</text><rect x="0" y="60" width="300" height="30" fill="#fff" stroke="#18345b" stroke-width="1.2"/><line x1="150" y1="60" x2="150" y2="90" stroke="#18345b" stroke-width="1.2"/><text x="80" y="81" font-size="13" text-anchor="middle" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">Languages</text><text x="220" y="81" font-size="13" text-anchor="middle" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">6</text><rect x="0" y="90" width="300" height="30" fill="#fff" stroke="#18345b" stroke-width="1.2"/><line x1="150" y1="90" x2="150" y2="120" stroke="#18345b" stroke-width="1.2"/><text x="80" y="111" font-size="13" text-anchor="middle" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">Arts</text><text x="220" y="111" font-size="13" text-anchor="middle" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">12</text><rect x="0" y="120" width="300" height="30" fill="#fff" stroke="#18345b" stroke-width="1.2"/><line x1="150" y1="120" x2="150" y2="150" stroke="#18345b" stroke-width="1.2"/><text x="80" y="141" font-size="13" text-anchor="middle" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">P.E.</text><text x="220" y="141" font-size="13" text-anchor="middle" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">4</text></svg><ol><li>The question was 'Which subject do you like the most?' and 45 children answered.</li><li>Count the tallies for each subject and write the numbers in a table.</li><li>Arts has 12, Maths has 8, Languages has 6 and P.E. has 4.</li><li>The most liked is Arts and the least liked is Languages.</li><li>Check: 12 + 8 + 6 + 4 = 30, so 15 of the 45 children chose another subject.</li></ol><p class="ans">Arts is the most liked with 12 children, and Languages is the least with 6.</p></section>
+
+<section class="card try"><h2><span>Try it yourself</span></h2><p class="trylead">Read the table and the graph, then tap your answer.</p><div id="try"></div></section>
+<section class="card check"><h2><span>Check yourself</span></h2><p>Four quick questions. Tap an answer and it will tell you if you are right.</p><div id="check"></div><p class="trylead">This chapter does not have a quiz on the site yet. The lesson above is still yours to work through.</p></section>
+<nav class="pager"><a href="concept-g4-13.html">← Chapter 13</a><a href="/?grade=4#chapter-4-14">Chapter list</a></nav>
+</main>
+<footer><div class="wrap">Math with Fathima · Grade 4 Maths, chapter 14 of 14. Chapter names and numbers come from the NCERT book.<span style="display:block;margin-top:6px"><a href="/about" style="color:#18345b;font-weight:700">About</a></span></div></footer>
+<script>window.CONCEPT={"try": {"intro": "Read the table and the graph, then tap your answer.", "qs": [{"q": "A table shows Maths 8, Languages 6, Arts 12, P.E. 4. Which subject is the most liked?", "opts": [{"label": "Arts", "ok": true}, {"label": "Maths"}, {"label": "P.E."}], "ok": "Yes. 12 is the biggest number.", "no": "Find the biggest number."}, {"q": "In a picture graph one picture stands for 5 children. Four pictures stand for", "opts": [{"label": "20 children", "ok": true}, {"label": "9 children"}, {"label": "5 children"}], "ok": "Yes. 4 × 5 = 20.", "no": "Multiply by the key."}, {"q": "How many tally marks show 7?", "opts": [{"label": "one group of five and two more", "ok": true}, {"label": "one group of five and one more"}, {"label": "two groups of five"}], "ok": "Yes. Five and two makes seven.", "no": "Seven is five and two."}]}, "check": {"qs": [{"q": "A bar graph's longest bar shows", "opts": [{"label": "the most", "ok": true}, {"label": "the least"}, {"label": "the total"}], "ok": "Yes. The longest bar is the biggest number.", "no": "Length shows the number."}, {"q": "A table shows Arts 12 and Languages 6. How many more chose Arts?", "opts": [{"label": "6", "ok": true}, {"label": "18"}, {"label": "12"}], "ok": "Yes. 12 − 6 = 6.", "no": "Subtract the smaller number."}, {"q": "Before making a graph you must", "opts": [{"label": "collect and count the answers", "ok": true}, {"label": "guess the answer"}, {"label": "draw the bars first"}], "ok": "Yes. Collect first, then count, then draw.", "no": "What comes before drawing?"}, {"q": "One picture stands for 2 children. Six pictures stand for", "opts": [{"label": "12 children", "ok": true}, {"label": "8 children"}, {"label": "6 children"}], "ok": "Yes. 6 × 2 = 12.", "no": "Multiply by the key."}]}};
+const C=window.CONCEPT;
+function el(t,c,txt){const e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e;}
+function optionButton(o,onPick){
+  const b=document.createElement('button');
+  if(o.svg){b.className='pic';b.innerHTML=o.svg;b.setAttribute('aria-label',o.label||'picture choice');}
+  else b.textContent=o.label;
+  b.onclick=()=>onPick(b,o);
+  return b;
+}
+function mark(btns,chosen,ok,fbEl,okText,noText){
+  btns.forEach(b=>b.disabled=true);
+  if(ok){chosen.classList.add('right');fbEl.className='fb ok';fbEl.textContent=okText;}
+  else{chosen.classList.add('wrong');btns.forEach(b=>{if(b.dataset.ok==='1')b.classList.add('right')});fbEl.className='fb no';fbEl.textContent=noText;}
+}
+/* Try it: one question at a time */
+(function(){
+  const host=document.getElementById('try');if(!host)return;
+  const qs=C.try.qs;let i=0;
+  function step(){
+    host.textContent='';
+    const q=qs[i];
+    host.append(el('p','q','Try '+(i+1)+' of '+qs.length+': '+q.q));
+    if(q.fig){const f=el('div','qfig');f.innerHTML=q.fig;host.append(f);}
+    const opts=el('div','opts');const fb=el('p','fb','');
+    const btns=q.opts.map(o=>{const b=optionButton(o,(btn)=>{mark(btns,btn,o.ok,fb,q.ok,q.no);nx.hidden=false;});b.dataset.ok=o.ok?'1':'0';opts.append(b);return b;});
+    const nx=el('button','next','Next one →');nx.hidden=true;
+    nx.onclick=()=>{i++;if(i<qs.length)step();else{done();}};
+    host.append(opts,fb,nx);
+  }
+  function done(){
+    host.textContent='';
+    const p=el('p','fb ok','You tried all '+qs.length+'! Now look at the check yourself below.');
+    const again=el('button','next','Try these again');
+    again.onclick=()=>{i=0;step();};
+    host.append(p,again);
+  }
+  step();
+})();
+/* Check yourself: all questions, marked at once, then the quiz */
+(function(){
+  const host=document.getElementById('check');if(!host)return;
+  const qs=C.check.qs;let right=0,answered=0;
+  const score=el('p','score','');
+  qs.forEach((q,qi)=>{
+    const box=el('div','qwrap');
+    box.append(el('p','q',(qi+1)+') '+q.q));
+    if(q.fig){const f=el('div','qfig');f.innerHTML=q.fig;box.append(f);}
+    const opts=el('div','opts');const fb=el('p','fb','');
+    const btns=q.opts.map(o=>{const b=optionButton(o,(btn)=>{
+        const first=!btn.parentElement.dataset.done;
+        mark(btns,btn,o.ok,fb,q.ok,q.no);
+        btn.parentElement.dataset.done='1';
+        if(first){answered++;if(o.ok)right++;score.textContent='You have '+right+' right out of '+answered+' answered.'+(answered===qs.length?'':'');}
+      });b.dataset.ok=o.ok?'1':'0';opts.append(b);return b;});
+    box.append(opts,fb);host.append(box);
+  });
+  host.append(score);
+})();
+</script>
+</body></html>

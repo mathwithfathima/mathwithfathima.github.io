@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Grade 4 Measurement Games | Math with Fathima</title><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<style>
+:root{--navy:#18345b;--blue:#235fae;--sky:#eaf4ff;--yellow:#ffd45c;--coral:#ff806e;--mint:#bcebd9;--ink:#24324a;--paper:#fffdf8;--line:#c8d9ee;--good:#17633c;--bad:#a32231}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "Trebuchet MS",Arial,sans-serif;padding-bottom:env(safe-area-inset-bottom,0)}.wrap{width:min(740px,92%);margin:auto}header{background:white;border-bottom:1px solid var(--line)}header .wrap{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:62px}.brand{display:flex;gap:8px;align-items:center;color:var(--navy);font-weight:bold}.mark{display:grid;place-items:center;min-width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--yellow),var(--coral))}header a,main a{color:var(--blue)}.mutebtn{white-space:nowrap;font:inherit;font-weight:bold;color:var(--navy);background:white;border:1px solid var(--line);border-radius:11px;padding:8px 11px;cursor:pointer;min-height:44px}article.subhero{background:linear-gradient(120deg,#eaf4ff,#fff4df 60%,#e6fbf2);padding:22px 0}.subhero p{margin:0;color:#475970}.subhero span{font-weight:bold;font-size:.88rem}.subhero h1{margin:0;color:var(--navy);font-size:clamp(1.5rem,5.6vw,2.5rem)}#app{padding:16px 0 30px}h1,h2,h3{line-height:1.2;color:var(--navy)}h2{font-size:1.18rem;margin:15px 0 8px}.meta{font-size:.87rem;margin:9px 0 15px;color:#475970}.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:10px}button{font:inherit;cursor:pointer;color:var(--navy);min-height:44px;font-weight:bold}.card,.opt,.go,.ghost{background:white;border:1px solid var(--line);border-radius:13px;padding:9px 11px}.card{background:#fff0c7;text-align:left;border-color:#e8c467;padding:13px}.card:nth-child(2n){background:#e7f8f1;border-color:#a5d5c4}.card:nth-child(3n){background:#e7f4ff;border-color:#aecce6}.card:hover,.opt:hover{outline:2px solid #5287c3;outline-offset:1px}.card b{display:block;font-size:1.02rem;margin-bottom:3px}.card span{display:block;font-size:.86rem;color:#3c4a5e}.card i{display:block;font-style:normal;font-size:.8rem;font-weight:bold;color:#8a5a12;margin-top:6px}.bar{display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:bold}.bar span{font-size:.9rem}.namerow{background:white;border:1px solid var(--line);border-radius:14px;padding:12px 13px;margin:6px 0 14px}.namerow label{display:block;font-weight:bold;color:var(--navy);margin-bottom:6px}.namerow input{width:100%;padding:11px;border:2px dashed var(--blue);border-radius:10px;font:inherit;text-align:center}.namerow p{margin:6px 0 0;font-size:.85rem;color:#475970}.qa{background:white;border:1px solid var(--line);border-radius:16px;padding:14px;margin-top:8px}.q{font-size:1.2rem;margin:8px 0 12px;color:var(--navy);font-weight:bold}.tag{display:inline-block;background:#f2e9ff;color:#4b2f7a;border-radius:20px;padding:2px 9px;font-size:.75rem;font-weight:bold;margin-bottom:6px}.qfig{margin:6px 0 10px}.qfig svg{display:block;width:100%;max-width:440px;height:auto;background:#fbfdff;border-radius:10px;padding:4px}.opts{display:grid;grid-template-columns:1fr 1fr;gap:9px}.opt{font-size:1.05rem;padding:12px 8px;overflow-wrap:anywhere}.opt.three{grid-column:auto}.opt:disabled{cursor:default}.good{background:var(--good)!important;color:#fff!important;border-color:var(--good)!important}.bad{background:var(--bad)!important;color:#fff!important;border-color:var(--bad)!important}#fb{text-align:center;min-height:1.7em;font-weight:bold;margin-top:12px}#fb.ok{color:var(--good)}#fb.no{color:var(--bad)}.go{background:var(--blue);color:white;border-color:var(--blue)}.go[hidden]{display:none}.ghost{background:white}.end{text-align:center;padding:18px 12px}.end h2{font-size:1.35rem}.end p{margin:6px 0}.stars{font-size:1.5rem;letter-spacing:2px;color:#d79a12}.note{font-size:.86rem;color:#475970}.cert{margin-top:14px;border:6px double var(--yellow);border-radius:16px;padding:20px;text-align:center;background:#fffdf5}.cert h2{margin:4px 0}.cert .nm{font-size:1.3rem;font-weight:bold;color:var(--navy);border-bottom:2px dotted var(--blue);display:inline-block;padding:2px 18px;margin:6px 0}.row2{display:flex;gap:9px;flex-wrap:wrap;justify-content:center;margin-top:12px}.progress{height:10px;background:#e6eef8;border-radius:6px;overflow:hidden;margin:8px 0 2px}.progress i{display:block;height:100%;background:var(--blue);width:0;transition:width .3s}
+@media(max-width:540px){.games{grid-template-columns:1fr 1fr}.card{font-size:.94rem}.opt{font-size:1rem}}
+@media print{header,article.subhero,.namerow,.games,.qa,.row2,.note,.bar,.mutebtn,#menuOnly{display:none!important}#app{padding:0}.cert{border-color:#333;page-break-inside:avoid}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.tag.extra{background:#fff0c7;color:#8a5a12;border:1px dashed #d9a83a}</style><style>.logo{height:46px;width:auto;display:block}.logo-sm{height:40px;margin:4px auto 2px}@media(max-width:560px){.logo{height:36px}.logo-sm{height:32px;margin:3px auto 1px}}</style></head><body>
+<header><div class="wrap"><span class="brand"><img class="logo" src="/logo-navy-header.png" alt="Math with Fathima" width="105" height="50"></span><div style="display:flex;gap:8px;align-items:center"><button class="mutebtn" id="mute" aria-pressed="true">Sound ✓</button><a href="/?grade=4">← Grade 4 hub</a></div></div></header>
+<article class="subhero"><div class="wrap"><span>Maths Mela · Grade 4</span><h1>Measurement revision games</h1><p>Length, weight, capacity and perimeter. Seven games, each ending with a story sum. Your name goes on the certificate at the end, and nothing is sent anywhere.</p></div></article>
+<main class="wrap"><div id="app"></div></main>
+<script>
+const DATA={games:[]};
+DATA.games.push({id:'unit',title:'Pick the unit',idea:'One thing at a time. Tap the unit you would measure it in.',qs:[
+['What would you use to measure the length of your pencil?',['cm','m','km'],0,'A pencil is short, so we use centimetres.'],
+['What would you use to measure the length of the school playground?',['cm','m','km'],1,'A playground is long, so we use metres.'],
+['What would you use for the distance from your town to the next town?',['cm','m','km'],2,'Long distances between towns are in kilometres.','extra'],
+['What would you use to weigh a school bag?',['g','kg'],1,'A school bag is heavy, so we use kilograms.'],
+['What would you use for a packet of biscuits?',['g','kg'],0,'A biscuit packet is light, so we use grams.'],
+['What would you use for the milk in a glass?',['ml','l'],0,'A glass holds a small amount, so we use millilitres.'],
+['What would you use for the water in a bucket?',['ml','l'],1,'A bucket holds a lot, so we use litres.'],
+['What would you use for the length of a cricket pitch?',['cm','m','km'],1,'A pitch is about 20 metres long, so we use metres.'],
+['At the market, Amma buys 5 kg of rice and 2 kg of dal. The shopkeeper weighs both in one unit. Which one?',['g','kg'],1,'Rice and dal are bought in kilograms, so the shopkeeper weighs in kg.','story']
+]});
+DATA.games.push({id:'estimate',title:'Estimate first',idea:'No ruler, no balance. Tap the closest estimate.',qs:[
+['About how long is a pencil?',['15 mm','15 cm','15 m'],1,'A pencil is about 15 cm long.'],
+['About how tall is a door?',['2 cm','2 m','2 km'],1,'A door is about 2 m tall.'],
+['About how heavy is a school bag?',['3 g','3 kg','30 kg'],1,'A school bag is about 3 kg.'],
+['About how much water is in a full bucket?',['10 ml','10 l','100 l'],1,'A bucket holds about 10 litres.'],
+['About how long is a cricket bat?',['1 cm','1 m','1 km'],1,'A bat is about 1 m long.'],
+['About how heavy is a packet of biscuits?',['10 g','100 g','10 kg'],1,'A biscuit packet is about 100 g.'],
+['About how much milk is in a glass?',['20 ml','200 ml','2 l'],1,'A glass holds about 200 ml.'],
+['About how tall is a single-storey house?',['30 cm','3 m','30 m'],1,'A single-storey house is about 3 m tall.'],
+['Amma is making rasam in the kitchen. She needs about half a litre of water. Which is closest?',['5 ml','500 ml','5 l'],1,'Half a litre is 500 ml.','story']
+]});
+DATA.games.push({id:'convert',title:'Convert it',idea:'Change one unit into another. Tap the answer.',qs:[
+['3 kg 250 g is how many grams?',['325 g','3250 g','3500 g'],1,'1 kg = 1000 g, so 3 kg = 3000 g. 3000 + 250 = 3250 g.'],
+['2 m 45 cm is how many centimetres?',['45 cm','245 cm','2045 cm'],1,'1 m = 100 cm, so 2 m = 200 cm. 200 + 45 = 245 cm.'],
+['5 l 300 ml is how many millilitres?',['530 ml','5300 ml','5003 ml'],1,'1 l = 1000 ml, so 5 l = 5000 ml. 5000 + 300 = 5300 ml.'],
+['4 km 200 m is how many metres?',['420 m','4200 m','4002 m'],1,'1 km = 1000 m, so 4 km = 4000 m. 4000 + 200 = 4200 m.','extra'],
+['1 kg 5 g is how many grams?',['105 g','1005 g','1500 g'],1,'1 kg = 1000 g, and 5 more makes 1005 g.'],
+['6 m 7 cm is how many centimetres?',['67 cm','607 cm','670 cm'],1,'6 m = 600 cm, and 7 more makes 607 cm.'],
+['2 l 50 ml is how many millilitres?',['250 ml','2050 ml','2005 ml'],1,'2 l = 2000 ml, and 50 more makes 2050 ml.'],
+['3 km 40 m is how many metres?',['340 m','3040 m','3004 m'],1,'3 km = 3000 m, and 40 more makes 3040 m.','extra'],
+['In the kitchen, the flour packet says 1 kg 750 g. How many grams is that?',['175 g','1750 g','1075 g'],1,'1 kg = 1000 g, and 750 more makes 1750 g.','story']
+]});
+DATA.games.push({id:'more',title:'Which is more?',idea:'Two amounts in different units. Tap the bigger one.',qs:[
+['Which is more: 1 m 20 cm or 130 cm?',['1 m 20 cm','130 cm'],1,'1 m 20 cm is 120 cm, and 130 cm is more.'],
+['Which is more: 2 kg or 1900 g?',['2 kg','1900 g'],0,'2 kg is 2000 g, and 2000 g is more than 1900 g.'],
+['Which is more: 1 l or 950 ml?',['1 l','950 ml'],0,'1 l is 1000 ml, and 1000 ml is more than 950 ml.'],
+['Which is more: 3 m or 290 cm?',['3 m','290 cm'],0,'3 m is 300 cm, and 300 cm is more than 290 cm.'],
+['Which is more: 5 km or 4900 m?',['5 km','4900 m'],0,'5 km is 5000 m, and 5000 m is more than 4900 m.','extra'],
+['Which is more: 1 kg 500 g or 1600 g?',['1 kg 500 g','1600 g'],1,'1 kg 500 g is 1500 g, and 1600 g is more.'],
+['Which is more: 2 l 250 ml or 2400 ml?',['2 l 250 ml','2400 ml'],1,'2 l 250 ml is 2250 ml, and 2400 ml is more.'],
+['Which is more: 4 m 60 cm or 450 cm?',['4 m 60 cm','450 cm'],0,'4 m 60 cm is 460 cm, and 460 cm is more.'],
+['At the market Ravi buys 1 kg 200 g of tomatoes and 1150 g of onions. Which is heavier?',['tomatoes','onions'],0,'Tomatoes are 1200 g and onions are 1150 g, so the tomatoes are heavier.','story']
+]});
+DATA.games.push({id:'sort',title:'Sort into baskets',idea:'Tap each thing into the basket where it belongs.',qs:[
+['A ruler',['Length','Weight','Capacity'],0,'We measure a ruler by its length.'],
+['A water bottle',['Length','Weight','Capacity'],2,'A bottle is measured by how much it holds.'],
+['A brick',['Length','Weight','Capacity'],1,'A brick is measured by its weight.'],
+['A skipping rope',['Length','Weight','Capacity'],0,'A rope is measured by its length.'],
+['A milk packet',['Length','Weight','Capacity'],2,'A milk packet is measured by how much milk it holds.'],
+['A bag of sugar',['Length','Weight','Capacity'],1,'Sugar is measured by its weight.'],
+['A jug',['Length','Weight','Capacity'],2,'A jug is measured by how much it can hold.'],
+['A stone',['Length','Weight','Capacity'],1,'A stone is measured by its weight.'],
+['In the kitchen, Amma has rice, milk and a long ladle to put away. Which basket does the ladle go in?',['Length','Weight','Capacity'],0,'A ladle is long, so it goes with length.','story']
+]});
+DATA.games.push({id:'read',title:'Read the measure',idea:'Look at the ruler or the jug, then tap the reading.',qs:[
+['How long is the pencil?',['6 cm','7 cm','8 cm'],1,'The pencil ends at the 7 cm mark, so it is 7 cm long.','','ruler,0,7'],
+['How much water is in the jug?',['200 ml','250 ml','300 ml'],0,'The water is level with the 200 ml mark.','','jug,200,1000'],
+['How long is the ribbon?',['2 cm','12 cm','21 cm'],1,'The ribbon ends at the 12 cm mark, so it is 12 cm long.','','ruler,0,12'],
+['How much water is in the jug?',['50 ml','500 ml','5000 ml'],1,'The water is level with the 500 ml mark.','','jug,500,1000'],
+['The ribbon starts at 3 cm and ends at 9 cm. How long is it?',['6 cm','9 cm','12 cm'],0,'Count the centimetres between 3 and 9. That is 6 cm.','','ruler,3,9'],
+['How much water is in the jug?',['700 ml','750 ml','800 ml'],1,'The water is level with the 750 ml mark.','','jug,750,1000'],
+['The ribbon starts at 2 cm and ends at 11 cm. How long is it?',['9 cm','11 cm','13 cm'],0,'Count the centimetres between 2 and 11. That is 9 cm.','','ruler,2,11'],
+['This jug is full at 1 l. How much water is in it?',['85 ml','850 ml','1000 ml'],1,'The water is level with the 850 ml mark.','','jug,850,1000'],
+['In the kitchen the jug has 1 l of milk. Amma pours out 250 ml. How much milk is left?',['250 ml','750 ml','1250 ml'],1,'1 l is 1000 ml. 1000 − 250 = 750 ml left.','story','jug,750,1000']
+]});
+/* ---------- perimeter on a one centimetre dot grid ---------- */
+function gridShape(w,h,kind,ox,oy,pad,u){
+  const X=i=>ox+pad+i*u, Y=j=>oy+pad+j*u;
+  const d=kind==='notch'
+    ? 'M'+X(0)+' '+Y(0)+' H'+X(2)+' V'+Y(1)+' H'+X(3)+' V'+Y(3)+' H'+X(0)+' Z'
+    : 'M'+X(0)+' '+Y(0)+' H'+X(w)+' V'+Y(h)+' H'+X(0)+' Z';
+  let s='';
+  /* the centimetre grid: one faint line per centimetre */
+  for(let i=0;i<=w;i++)s+='<line x1="'+X(i)+'" y1="'+Y(0)+'" x2="'+X(i)+'" y2="'+Y(h)+'" stroke="#cfe0f5" stroke-width="1"/>';
+  for(let j=0;j<=h;j++)s+='<line x1="'+X(0)+'" y1="'+Y(j)+'" x2="'+X(w)+'" y2="'+Y(j)+'" stroke="#cfe0f5" stroke-width="1"/>';
+  s+='<path d="'+d+'" fill="#eaf4ff" fill-opacity="0.6"/>';
+  s+='<path d="'+d+'" fill="none" stroke="#18345b" stroke-width="2.6" stroke-linejoin="round"/>';
+  /* one dot at every centimetre corner, drawn last so none is hidden */
+  for(let i=0;i<=w;i++)for(let j=0;j<=h;j++){
+    s+='<circle cx="'+X(i)+'" cy="'+Y(j)+'" r="3.4" fill="#3f5f8c"/>';
+  }
+  /* the red bar is exactly one centimetre: one grid square */
+  s+='<line x1="'+X(0)+'" y1="'+(Y(h)+26)+'" x2="'+X(1)+'" y2="'+(Y(h)+26)+'" stroke="#e5533d" stroke-width="3"/>';
+  s+='<line x1="'+X(0)+'" y1="'+(Y(h)+20)+'" x2="'+X(0)+'" y2="'+(Y(h)+32)+'" stroke="#e5533d" stroke-width="2"/>';
+  s+='<line x1="'+X(1)+'" y1="'+(Y(h)+20)+'" x2="'+X(1)+'" y2="'+(Y(h)+32)+'" stroke="#e5533d" stroke-width="2"/>';
+  s+='<text x="'+(X(1)+8)+'" y="'+(Y(h)+32)+'" font-size="13" fill="#e5533d" font-family="Trebuchet MS,Arial,sans-serif">1 cm</text>';
+  return s;
+}
+function gridFigure(p){
+  const u=42,pad=34;
+  if(p[0]==='grid'){
+    const w=Number(p[1]),h=Number(p[2]),kind=p[3]||'rect';
+    const W=pad*2+w*u+90,H=pad*2+h*u+70;
+    let s='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="A shape drawn on a one centimetre grid, '+w+' centimetres across and '+h+' centimetres down." xmlns="http://www.w3.org/2000/svg">';
+    s+=gridShape(w,h,kind,10,0,pad,u);
+    const wlbl=kind==='notch'?'2 cm':w+' cm';
+    const wcx=kind==='notch'?(10+pad+u):(10+pad+w*u/2);
+    s+='<text x="'+wcx+'" y="'+(pad-16)+'" font-size="15" text-anchor="middle" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">'+wlbl+'</text>';
+    s+='<text x="'+(10+pad-22)+'" y="'+(pad+h*u/2)+'" font-size="15" text-anchor="middle" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif" transform="rotate(-90 '+(10+pad-22)+' '+(pad+h*u/2)+')">'+h+' cm</text>';
+    s+='</svg>';
+    return s;
+  }
+  const w1=Number(p[1]),h1=Number(p[2]),w2=Number(p[3]),h2=Number(p[4]);
+  const off=pad*2+Math.max(w1,w2)*u+110;
+  const W=off+pad*2+Math.max(w1,w2)*u+40,H=pad*2+Math.max(h1,h2)*u+96;
+  let s='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Two shapes on one centimetre grids, to compare their boundaries." xmlns="http://www.w3.org/2000/svg">';
+  s+=gridShape(w1,h1,'rect',10,0,pad,u);
+  s+=gridShape(w2,h2,'rect',off,0,pad,u);
+  s+='<text x="'+(10+pad+w1*u/2)+'" y="'+(pad+h1*u+80)+'" font-size="15" text-anchor="middle" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">'+w1+' cm by '+h1+' cm</text>';
+  s+='<text x="'+(off+pad+w2*u/2)+'" y="'+(pad+h2*u+80)+'" font-size="15" text-anchor="middle" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">'+w2+' cm by '+h2+' cm</text>';
+  s+='</svg>';
+  return s;
+}
+DATA.games.push({id:'perimeter',title:'Walk the boundary',idea:'Perimeter is the boundary. Count round the edge of the shape on the dot grid.',qs:[
+['This rectangle is 4 cm by 3 cm. What is its perimeter?',['14 cm','12 cm','7 cm'],0,'Walk round the edge: 4 + 3 + 4 + 3 = 14 cm.','','grid,4,3'],
+['This square has sides of 5 cm. What is its perimeter?',['20 cm','25 cm','10 cm'],0,'Four sides of 5 cm: 5 + 5 + 5 + 5 = 20 cm.','','grid,5,5'],
+['This rectangle is 6 cm by 2 cm. What is its perimeter?',['16 cm','12 cm','8 cm'],0,'6 + 2 + 6 + 2 = 16 cm.','','grid,6,2'],
+['This square has sides of 3 cm. What is its perimeter?',['12 cm','9 cm','6 cm'],0,'3 + 3 + 3 + 3 = 12 cm.','','grid,3,3'],
+['Which boundary is longer: the rectangle 5 cm by 2 cm, or the square 3 cm by 3 cm?',['the rectangle 5 cm by 2 cm','the square 3 cm by 3 cm','both are the same'],0,'The rectangle is 5 + 2 + 5 + 2 = 14 cm. The square is 12 cm. So the rectangle is longer.','','gridpair,5,2,3,3'],
+['Which boundary is longer: the square 4 cm by 4 cm, or the rectangle 6 cm by 2 cm?',['both are the same','the square 4 cm by 4 cm','the rectangle 6 cm by 2 cm'],0,'The square is 16 cm and the rectangle is 6 + 2 + 6 + 2 = 16 cm. The two boundaries are the same length.','','gridpair,4,4,6,2'],
+['Which boundary is longer: the rectangle 8 cm by 1 cm, or the square 3 cm by 3 cm?',['the rectangle 8 cm by 1 cm','the square 3 cm by 3 cm','both are the same'],0,'The rectangle is 8 + 1 + 8 + 1 = 18 cm. The square is 12 cm. So the rectangle is longer.','','gridpair,8,1,3,3'],
+['A square of 3 cm by 3 cm has one corner square cut out, as in the picture. What is the perimeter now?',['12 cm','10 cm','8 cm'],0,'Cutting out a corner takes away two 1 cm edges and adds two 1 cm edges. The boundary is still 12 cm.','','grid,3,3,notch'],
+['Ravi wants to put a ribbon border round a card 7 cm by 4 cm. How much ribbon does he need?',['22 cm','28 cm','11 cm'],0,'The border goes round the edge: 7 + 4 + 7 + 4 = 22 cm of ribbon.','story','grid,7,4']
+]});
+/* ---------- pictures drawn on the page ---------- */
+function rulerSVG(a,b){
+  const w=560,h=150,left=40,unit=(w-70)/15;
+  let s='<svg viewBox="0 0 '+w+' '+h+'" role="img" aria-label="A ruler marked in centimetres from 0 to 15, with an object from '+a+' cm to '+b+' cm." xmlns="http://www.w3.org/2000/svg">';
+  s+='<rect x="'+left+'" y="86" width="'+(w-left-20)+'" height="46" rx="5" fill="#fff8e6" stroke="#18345b" stroke-width="2"/>';
+  for(let i=0;i<=15;i++){
+    const x=left+i*unit;
+    s+='<line x1="'+x+'" y1="86" x2="'+x+'" y2="'+(i%5===0?104:98)+'" stroke="#18345b" stroke-width="'+(i%5===0?2:1.2)+'"/>';
+    s+='<text x="'+x+'" y="124" font-size="12" text-anchor="middle" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">'+i+'</text>';
+  }
+  s+='<rect x="'+(left+a*unit)+'" y="34" width="'+((b-a)*unit)+'" height="26" rx="8" fill="#235fae"/>';
+  s+='<line x1="'+(left+a*unit)+'" y1="26" x2="'+(left+a*unit)+'" y2="66" stroke="#e5533d" stroke-width="2" stroke-dasharray="4 3"/>';
+  s+='<line x1="'+(left+b*unit)+'" y1="26" x2="'+(left+b*unit)+'" y2="66" stroke="#e5533d" stroke-width="2" stroke-dasharray="4 3"/>';
+  s+='</svg>';
+  return s;
+}
+function jugSVG(level,max){
+  const w=300,h=215,top=26,bot=176,lt=62,rt=214,lb=74,rb=202;
+  const y=v=>bot-(v/max)*(bot-top);
+  const lx=yy=>lt+(lb-lt)*(yy-top)/(bot-top), rx=yy=>rt+(rb-rt)*(yy-top)/(bot-top);
+  let s='<svg viewBox="0 0 '+w+' '+h+'" role="img" aria-label="A measuring jug marked in millilitres, with water up to the '+level+' millilitre mark." xmlns="http://www.w3.org/2000/svg">';
+  const yl=y(level);
+  s+='<path d="M'+lx(yl)+' '+yl+' L'+rx(yl)+' '+yl+' L'+rb+' '+bot+' L'+lb+' '+bot+' Z" fill="#bfe9ff"/>';
+  s+='<path d="M'+lt+' '+top+' L'+rt+' '+top+' L'+rb+' '+bot+' L'+lb+' '+bot+' Z" fill="none" stroke="#18345b" stroke-width="2.6"/>';
+  s+='<path d="M'+lt+' '+top+' l-16 -12" stroke="#18345b" stroke-width="2.6" fill="none" stroke-linecap="round"/>';
+  for(let v=0;v<=max;v+=250){
+    const yy=y(v);
+    s+='<line x1="'+rx(yy)+'" y1="'+yy+'" x2="'+(rx(yy)+14)+'" y2="'+yy+'" stroke="#18345b" stroke-width="1.8"/>';
+    s+='<text x="'+(rx(yy)+20)+'" y="'+(yy+5)+'" font-size="13" fill="#18345b" font-family="Trebuchet MS,Arial,sans-serif">'+(v===max&&max===1000?'1 l':v+' ml')+'</text>';
+  }
+  s+='<line x1="'+lx(yl)+'" y1="'+yl+'" x2="'+rx(yl)+'" y2="'+yl+'" stroke="#e5533d" stroke-width="2.4" stroke-dasharray="6 4"/>';
+  s+='</svg>';
+  return s;
+}
+function figure(spec){
+  if(!spec)return '';
+  const p=String(spec).split(',');
+  if(p[0]==='ruler')return rulerSVG(Number(p[1]),Number(p[2]));
+  if(p[0]==='jug')return jugSVG(Number(p[1]),Number(p[2]));
+  if(p[0]==='grid'||p[0]==='gridpair')return gridFigure(p);
+  return '';
+}
+/* ---------- sound, kept on the page, no files ---------- */
+let muted=false;try{muted=localStorage.getItem('mwf_g4m_mute')==='1';}catch(e){}
+let actx=null;
+function beep(ok){
+  if(muted)return;
+  try{
+    actx=actx||new (window.AudioContext||window.webkitAudioContext)();
+    const o=actx.createOscillator(),g=actx.createGain();
+    o.connect(g);g.connect(actx.destination);
+    o.type='sine';
+    if(ok){o.frequency.setValueAtTime(660,actx.currentTime);o.frequency.setValueAtTime(880,actx.currentTime+0.1);}
+    else{o.frequency.setValueAtTime(220,actx.currentTime);}
+    g.gain.setValueAtTime(0.06,actx.currentTime);
+    g.gain.exponentialRampToValueAtTime(0.0001,actx.currentTime+0.28);
+    o.start();o.stop(actx.currentTime+0.3);
+  }catch(e){}
+}
+/* ---------- state ---------- */
+const app=document.getElementById('app');
+const muteBtn=document.getElementById('mute');
+function paintMute(){muteBtn.textContent=muted?'Sound ✕':'Sound ✓';muteBtn.setAttribute('aria-pressed',String(!muted));}
+muteBtn.onclick=()=>{muted=!muted;try{localStorage.setItem('mwf_g4m_mute',muted?'1':'0');}catch(e){}paintMute();};
+paintMute();
+let kid='';try{kid=localStorage.getItem('mwf_g4m_name')||'';}catch(e){}
+let game=null,idx=0,stars=0,answered=0;
+
+function esc(t){const d=document.createElement('span');d.textContent=String(t);return d.innerHTML;}
+function menu(){
+  game=null;
+  let h='<h2>Choose a game</h2><p class="meta">Seven games on length, weight, capacity and perimeter. Each game has nine questions, the last one a story sum. Your name is only used on the certificate, and nothing is sent anywhere.</p>';
+  h+='<div class="namerow"><label for="nameInput">Who is playing today?</label><input id="nameInput" maxlength="26" autocomplete="off" spellcheck="false" placeholder="Type your name here" value="'+esc(kid)+'"><p>Your name goes on your certificate at the end.</p></div>';
+  h+='<div class="games" id="menuOnly">';
+  DATA.games.forEach((g,i)=>{h+='<button class="card" data-g="'+i+'"><b>'+esc(g.title)+'</b><span>'+esc(g.idea)+'</span><i>9 questions</i></button>';});
+  h+='</div>';
+  app.innerHTML=h;
+  const inp=document.getElementById('nameInput');
+  inp.addEventListener('input',()=>{kid=inp.value;try{localStorage.setItem('mwf_g4m_name',kid);}catch(e){}});
+  app.querySelectorAll('[data-g]').forEach(b=>b.onclick=()=>{start(Number(b.dataset.g));});
+}
+function start(i){
+  const inp=document.getElementById('nameInput');
+  if(inp){kid=inp.value.trim();try{localStorage.setItem('mwf_g4m_name',kid);}catch(e){}}
+  game=DATA.games[i];idx=0;stars=0;answered=0;step();
+}
+function step(){
+  const q=game.qs[idx];
+  let h='<div class="bar"><span>'+esc(game.title)+'</span><span>Question '+(idx+1)+' of '+game.qs.length+' · ★ '+stars+'</span></div>';
+  h+='<div class="progress" aria-hidden="true"><i style="width:'+Math.round(idx/game.qs.length*100)+'%"></i></div>';
+  h+='<div class="qa">';
+  const marks=String(q[4]||'').split(/\s+/);
+  if(marks.indexOf('story')>-1)h+='<span class="tag">Story sum</span>';
+  if(marks.indexOf('extra')>-1)h+='<span class="tag extra">Extra practice, beyond the chapter</span>';
+  h+='<p class="q">'+esc(q[0])+'</p>';
+  const f=figure(q[5]);
+  if(f)h+='<div class="qfig">'+f+'</div>';
+  h+='<div class="opts" id="opts">';
+  q[1].forEach((o,j)=>{h+='<button class="opt" data-j="'+j+'">'+esc(o)+'</button>';});
+  h+='</div><p id="fb" role="status"></p><button class="go" id="nx" hidden>Next →</button></div>';
+  app.innerHTML=h;
+  const fb=document.getElementById('fb'),nx=document.getElementById('nx');
+  app.querySelectorAll('#opts .opt').forEach(b=>{
+    b.onclick=()=>{
+      const j=Number(b.dataset.j),ok=j===q[2];
+      app.querySelectorAll('#opts .opt').forEach(x=>{x.disabled=true;if(Number(x.dataset.j)===q[2])x.classList.add('good');});
+      if(ok){b.classList.add('good');stars++;fb.className='ok';fb.textContent='Correct! ★ '+q[3];}
+      else{b.classList.add('bad');fb.className='no';fb.textContent='Not this time. '+q[3];}
+      answered++;beep(ok);
+      app.querySelector('.bar span:last-child').textContent='Question '+(idx+1)+' of '+game.qs.length+' · ★ '+stars;
+      nx.hidden=false;nx.focus();
+      nx.onclick=()=>{idx++;if(idx<game.qs.length)step();else finish();};
+    };
+  });
+}
+function finish(){
+  const total=game.qs.length,pct=Math.round(stars/total*100);
+  const line=pct>=80?'Excellent!':pct>=50?'Good work.':'Keep practising.';
+  let h='<div class="end"><h2>Well done!</h2><p class="stars">'+'★'.repeat(stars)+'☆'.repeat(total-stars)+'</p><p><b>'+stars+' stars out of '+total+'</b> in '+esc(game.title)+'. '+line+'</p>';
+  h+='<div class="row2"><button class="go" id="again">Play again</button><button class="ghost" id="menu">Choose another game</button></div>';
+  h+='<div class="cert" id="certwrap"><h2>Certificate</h2><p>Math with Fathima · Measurement, Grade 4</p><p>This is to say that</p><p class="nm">'+(kid?esc(kid):'________________')+'</p><p>finished <b>'+esc(game.title)+'</b> in the Measurement revision games with</p><p><b>'+stars+' out of '+total+' stars</b></p><p class="note">'+new Date().toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'})+'</p></div>';
+  h+='<div class="row2"><button class="ghost" id="print">Print my certificate</button><button class="ghost" id="pdfBtn" data-mwfdl="pdf">Download certificate</button><button class="ghost" id="pngBtn" data-mwfdl="png">Save as image</button></div></div>';
+  app.innerHTML=h;
+  document.getElementById('again').onclick=()=>start(DATA.games.findIndex(g=>g.id===game.id));
+  document.getElementById('menu').onclick=menu;
+  document.getElementById('print').onclick=()=>window.print();
+  beep(pct>=80);
+}
+menu();
+</script>
+<script src="/vendor/mwf-download.js"></script>
+<script>
+MWFDownload.init({
+  getEl: function(){ return document.getElementById('certwrap'); },
+  getName: function(){ return 'Math-with-Fathima-Grade-4-Measurement-' + (kid || ''); }
+});
+</script>
+<footer style="border-top:1px solid #e7edf5;margin-top:20px;padding:14px 0 20px;text-align:center;font-size:.85rem"><a href="/about" style="color:#18345b;font-weight:700;text-decoration:underline">About</a></footer>
+</body></html>

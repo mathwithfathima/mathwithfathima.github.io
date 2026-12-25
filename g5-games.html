@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Grade 5 Maths Games | Math with Fathima</title><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<style>
+:root{--navy:#18345b;--blue:#235fae;--sky:#eaf4ff;--yellow:#ffd45c;--coral:#ff806e;--mint:#bcebd9;--ink:#24324a;--paper:#fffdf8;--line:#c8d9ee;--good:#17633c;--bad:#a32231}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "Trebuchet MS",Arial,sans-serif;padding-bottom:env(safe-area-inset-bottom,0)}.wrap{width:min(760px,92%);margin:auto}header{background:white;border-bottom:1px solid var(--line)}header .wrap{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:62px}.brand{display:flex;gap:8px;align-items:center;color:var(--navy);font-weight:bold}.mark{display:grid;place-items:center;min-width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--yellow),var(--coral))}header a,main a{color:var(--blue)}article.subhero{background:linear-gradient(120deg,#eaf4ff,#fff4df 60%,#e6fbf2);padding:22px 0}.subhero p{margin:0;color:#475970}.subhero span{font-weight:bold;font-size:.88rem}.subhero h1{margin:0;color:var(--navy);font-size:clamp(1.5rem,5.6vw,2.4rem)}#app{padding:16px 0 34px}h1,h2,h3{line-height:1.2;color:var(--navy)}h2{font-size:1.18rem;margin:15px 0 8px}.meta{font-size:.87rem;margin:9px 0 14px;color:#475970}
+.namerow{background:white;border:1px solid var(--line);border-radius:14px;padding:12px 13px;margin:6px 0 14px}.namerow label{display:block;font-weight:bold;color:var(--navy);margin-bottom:6px}.namerow input{width:100%;padding:11px;border:2px dashed var(--blue);border-radius:10px;font:inherit;text-align:center}.namerow p{margin:6px 0 0;font-size:.85rem;color:#475970}
+.games{display:grid;grid-template-columns:1fr 1fr;gap:10px}button{font:inherit;cursor:pointer;color:var(--navy);min-height:46px;font-weight:bold}.card,.opt,.go,.ghost{background:white;border:1px solid var(--line);border-radius:13px;padding:10px 11px}.card{background:#fff0c7;text-align:left;border-color:#e8c467;padding:12px}.card:nth-child(2n){background:#e7f8f1;border-color:#a5d5c4}.card:nth-child(3n){background:#e7f4ff;border-color:#aecce6}.card:hover,.opt:hover{outline:2px solid #5287c3;outline-offset:1px}.card b{display:block;font-size:1rem;margin-bottom:2px}.card span{display:block;font-size:.8rem;color:#3c4a5e}.card i{display:block;font-style:normal;font-size:.78rem;font-weight:bold;color:#8a5a12;margin-top:5px}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:bold}.bar span{font-size:.9rem}.progress{height:10px;background:#e6eef8;border-radius:6px;overflow:hidden;margin:8px 0 12px}.progress i{display:block;height:100%;background:var(--blue);width:0;transition:width .3s}
+.qa{background:white;border:1px solid var(--line);border-radius:16px;padding:14px}.q{font-size:1.16rem;margin:6px 0 12px;color:var(--navy);font-weight:bold}.opts{display:grid;grid-template-columns:1fr;gap:9px}.opt{font-size:1.02rem;padding:13px 11px;text-align:left;overflow-wrap:anywhere}.opt:disabled{cursor:default}.good{background:var(--good)!important;color:#fff!important;border-color:var(--good)!important}.bad{background:var(--bad)!important;color:#fff!important;border-color:var(--bad)!important}#fb{text-align:center;min-height:1.7em;font-weight:bold;margin:12px 0 4px}#fb.ok{color:var(--good)}#fb.no{color:var(--bad)}
+.go{background:var(--blue);color:white;border-color:var(--blue);width:100%;margin-top:6px}.go[hidden]{display:none}.ghost{background:white;width:100%;margin-top:6px}.row2{display:flex;gap:9px;flex-wrap:wrap;justify-content:center;margin-top:12px}.row2>*{width:auto;flex:1 1 140px}
+.levels{display:grid;gap:10px;margin-top:8px}.lvl{display:flex;justify-content:space-between;align-items:center;gap:10px;background:white;border:1px solid var(--line);border-radius:14px;padding:13px;text-align:left}.lvl b{display:block}.lvl small{color:#475970;font-weight:normal}.lvl .st{font-size:1.05rem;color:#d79a12;white-space:nowrap}
+.end{text-align:center;padding:6px 2px}.end h2{font-size:1.3rem}.stars{font-size:1.6rem;letter-spacing:3px;color:#d79a12;margin:6px 0}.note{font-size:.86rem;color:#475970}
+/* ===== certificate (artwork style) ===== */
+.cert{margin-top:14px;text-align:center}
+.badge{display:inline-block;background:#fff0c7;border:1px solid #e8c467;color:#8a5a12;border-radius:20px;padding:3px 11px;font-size:.8rem;font-weight:bold;margin:3px 4px 0 0}
+.certframe{position:relative;border:3px solid #c9a227;border-radius:20px;padding:14px 10px 12px;background:linear-gradient(180deg,#fffdf4,#fdf5e2);box-shadow:0 4px 14px rgba(24,52,91,.10);overflow:hidden}
+.certframe:before{content:"";position:absolute;inset:6px;border:2px solid #e6c96a;border-radius:14px;pointer-events:none}
+.certframe:after{content:"";position:absolute;inset:10px;border:1px solid #f0e0ad;border-radius:11px;pointer-events:none}
+.certinner{position:relative}
+.capbadge{display:block;width:128px;height:auto;margin:2px auto -6px}
+.navbanner,.goldbanner,.footbanner,.champbanner{display:block;width:100%;height:auto;margin:0 auto}
+.navbanner{max-width:300px}
+.cert-title{margin:2px 0 0;font-family:Georgia,"Times New Roman",serif;font-weight:bold;color:#18345b;font-size:2.05rem;line-height:1.02;letter-spacing:.3px}
+.goldbanner{max-width:290px;margin-top:4px}
+.motifrow{display:flex;justify-content:center;align-items:center;gap:7px;margin:9px 0 0}
+.motifrow svg{width:24px;height:24px;display:block}
+.photorow{display:flex;flex-direction:column;align-items:center;gap:4px;margin:10px auto 0}
+.photocircle{width:92px;height:92px;border-radius:50%;overflow:hidden;border:3px solid #c9a227;background:#fff;display:grid;place-items:center;box-shadow:0 2px 6px rgba(24,52,91,.12)}
+.photocircle img{width:100%;height:100%;object-fit:cover;display:block}
+.photocircle svg{width:72%;height:auto}
+.photobtn{display:inline-block;cursor:pointer;font-size:.74rem;font-weight:bold;color:#235fae;background:#fff;border:1px solid #b9cde4;border-radius:20px;padding:7px 12px;min-height:36px;line-height:1.1}
+.photobtn input{display:none}
+.cert-say{margin:9px 0 0;font-size:.88rem;color:#4a5a70}
+.cert-name{margin:1px 0 0;font-family:"Segoe Script","Snell Roundhand","Dancing Script","Brush Script MT",cursive;font-size:2.1rem;line-height:1.25;color:#18345b;border-bottom:2px solid #18345b;display:inline-block;padding:0 22px 2px;min-width:200px;font-style:italic}
+.cert-body{margin:10px 0 0;font-size:.95rem;line-height:1.45;color:#26364d}
+.cert-body b{color:#18345b}
+.cert-body .hl{color:#c0392b}
+.nowrap{white-space:nowrap}
+.datebanner{display:inline-block;border:2px solid #a8c3de;border-radius:6px;padding:3px 14px;font-size:.8rem;font-weight:bold;color:#18345b;background:#f2f8ff;margin-top:11px}
+.cert-sign{margin:12px auto 0;width:170px}
+.sigline{display:block;border-top:1.5px solid #18345b}
+.siglabel{display:block;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:#4a5a70;margin-top:3px}
+.footbanner{max-width:318px;margin-top:12px}
+.kidcorner{position:absolute;left:-4px;bottom:30px;width:78px;height:auto}
+.shapescorner{position:absolute;right:0;bottom:34px;width:56px;height:auto}
+/* champion */
+.cert.champ{margin-top:14px}
+.champframe{position:relative;border:3px solid #e6c14b;border-radius:20px;padding:14px 9px 12px;background:radial-gradient(ellipse at 50% 0,#2c5893 0,#16305a 48%,#0a1a33 100%);box-shadow:0 6px 18px rgba(10,26,51,.35);overflow:hidden}
+.champframe:before{content:"";position:absolute;inset:6px;border:2px solid #e6c14b;border-radius:14px;pointer-events:none;opacity:.95}
+.champframe:after{content:"";position:absolute;inset:10px;border:1px solid rgba(230,193,75,.45);border-radius:11px;pointer-events:none}
+.stars-bg{position:absolute;inset:0;pointer-events:none;opacity:.75}
+.champinner{position:relative}
+.trophy{display:block;width:214px;height:auto;margin:0 auto -2px}
+.champbanner{max-width:290px}
+.grade{display:flex;align-items:center;justify-content:center;gap:9px;margin:7px 0 0;font-size:.8rem;letter-spacing:.26em;text-transform:uppercase;color:#f6e6bb;font-weight:bold}
+.grade:before,.grade:after{content:"";height:1.5px;width:36px;background:#e6c14b;display:block}
+.champ-title{margin:3px 0 0;font-family:Georgia,"Times New Roman",serif;font-weight:bold;font-size:clamp(2.3rem,13.2vw,3.2rem);line-height:.96;letter-spacing:.02em;text-transform:uppercase;color:#ffd45c;text-shadow:0 2px 0 #8a5a12,0 5px 12px rgba(0,0,0,.4)}
+.cert.champ .photocircle{border-color:#e6c14b;background:#12294a}
+.cert.champ .photobtn{color:#f6e6bb;background:rgba(255,255,255,.06);border-color:#e6c14b}
+.champ-say{margin:10px 0 0;font-size:.82rem;color:#dfd4bb}
+.champ-name{margin:1px 0 0;font-family:"Segoe Script","Snell Roundhand","Dancing Script","Brush Script MT",cursive;font-style:italic;font-size:2.1rem;line-height:1.25;color:#fff8e2;border-bottom:2px solid #e6c14b;display:inline-block;padding:0 22px 2px;min-width:200px}
+.champ-line{margin:10px 0 0;font-size:.92rem;color:#fff8e2}
+.sealwreath{display:block;width:232px;height:auto;margin:10px auto 2px}
+.kidrow{display:block;width:100%;height:auto}
+
+.champ-date{margin:6px 0 0;font-size:.8rem;color:#dfd4bb}
+.cert.champ .sigline{border-top-color:#e6c14b}
+.cert.champ .siglabel{color:#dfd4bb}
+.cert.champ .footbanner{max-width:318px;margin-top:10px}
+@media print{
+@page{size:A4 portrait;margin:0}
+header,article.subhero,.namerow,.games,.qa,.row2,.note,.bar,.progress,.levels,.noprint{display:none!important}
+body{background:#fff;padding:0}
+#app{padding:0}
+#app>*:not(.printsheet){display:none!important}
+.printsheet{display:block;width:210mm;height:296mm;position:relative;overflow:hidden;margin:0}
+.cert{margin:0!important;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) scale(var(--pscale,1));transform-origin:center center;box-shadow:none!important}
+.cert .photobtn{display:none!important}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style><style>.logo{height:46px;width:auto;display:block}.logo-sm{height:40px;margin:4px auto 2px}@media(max-width:560px){.logo{height:36px}.logo-sm{height:32px;margin:3px auto 1px}}</style><style>.cert .certlogo{width:212px;max-width:64%;height:auto;display:block;margin:2px auto 5px}@media(max-width:560px){.cert .certlogo{width:168px;margin-bottom:4px}}@media print{.cert .certlogo{width:190px}}.cert .cert-body{padding:0 14px}.cert.champ .champ-line{padding:0 14px}</style></head><body>
+<header><div class="wrap"><span class="brand"><img class="logo" src="/logo-navy-header.png" alt="Math with Fathima" width="105" height="50"></span><a href="/?grade=5">← Grade 5 chapters</a></div></header>
+<article class="subhero"><div class="wrap"><span>Maths Mela · Grade 5</span><h1>Grade 5 maths games</h1><p>Every chapter has two levels. Play both levels of a chapter and its badge and certificate open. Nothing is sent anywhere.</p></div></article>
+<main class="wrap"><div id="app"></div></main>
+<script>
+const CH=[{"n": 1, "name": "We the Travellers – I"}, {"n": 2, "name": "Fractions"}, {"n": 3, "name": "Angles as Turns"}, {"n": 4, "name": "We the Travellers – II"}, {"n": 5, "name": "Far and Near"}, {"n": 6, "name": "The Dairy Farm"}, {"n": 7, "name": "Shapes and Patterns"}, {"n": 8, "name": "Weight and Capacity"}, {"n": 9, "name": "Coconut Farm"}, {"n": 10, "name": "Symmetrical Designs"}, {"n": 11, "name": "Grandmother's Quilt"}, {"n": 12, "name": "Racing Seconds"}, {"n": 13, "name": "Animal Jumps"}, {"n": 14, "name": "Maps and Locations"}, {"n": 15, "name": "Data Through Pictures"}];
+const GAME={"1": {"1": [["Which number comes just after 9,999?", ["10,000", "1,000", "99,999"], 0, "Ten hundreds more than 9,999 makes 10,000."], ["How many ten-thousands make one lakh?", ["10", "100", "1000"], 0, "Ten ten-thousands make one lakh."], ["How do we write 1,00,000 in words?", ["one lakh", "ten thousand", "one million"], 0, "1,00,000 is one lakh."], ["Where do the commas go in 43516?", ["43,516", "4,3516", "435,16"], 0, "One comma after the hundreds, then every two digits: 43,516."], ["In 3,45,210, which place is the digit 3 in?", ["lakh", "ten-thousand", "thousand"], 0, "Reading from the left, the 3 is in the lakh place."]], "2": [["What is the place value of 5 in 2,45,000?", ["5,000", "50,000", "500"], 0, "The 5 is in the thousands place, so it is worth 5,000."], ["Which number is bigger: 3,05,400 or 3,50,400?", ["3,50,400", "3,05,400", "both are the same"], 0, "Both have 3 lakh, but 50 thousand is more than 5 thousand."], ["How do we write 6,00,005 in words?", ["six lakh five", "six lakh fifty", "sixty lakh five"], 0, "There are no thousands and no hundreds, so it is six lakh five."], ["What is 2 lakh + 4 ten-thousand + 3 thousand + 5 hundred + 16?", ["2,43,516", "2,34,516", "24,351"], 0, "Put each digit in its place: 2,43,516."], ["A car meter reads 9,995 km. After 5 km more, what does it read?", ["10,000 km", "9,999 km", "10,005 km"], 0, "9,995 and 5 more makes 10,000 km."]]}, "2": {"1": [["Fill in: 1/2 = ____/4.", ["2/4", "1/4", "3/4"], 0, "Half a cake is the same as two quarters."], ["Which is bigger: 3/8 or 5/8?", ["5/8", "3/8", "both are the same"], 0, "The parts are the same size, so 5 parts is more than 3."], ["Which is bigger: 1/3 or 1/6?", ["1/3", "1/6", "both are the same"], 0, "Thirds are bigger pieces than sixths."], ["There are 20 laddoos. How many is 1/4 of them?", ["5", "4", "10"], 0, "Share 20 into 4 equal groups: 5 in each."], ["What is 1/5 of 25?", ["5", "10", "20"], 0, "Share 25 into 5 equal groups: 5 in each."]], "2": [["Which is more: 3/4 or 5/8?", ["3/4", "5/8", "both are the same"], 0, "3/4 is the same as 6/8, and 6/8 is more than 5/8."], ["Fill in: 1/2 = ____/6.", ["3/6", "2/6", "4/6"], 0, "Half of 6 equal parts is 3 parts."], ["What is 1/3 of 12?", ["4", "3", "6"], 0, "Share 12 into 3 equal groups: 4 in each."], ["Which fraction names the same amount as 2/4?", ["1/2", "1/4", "3/4"], 0, "Two quarters make a half."], ["A box has 20 laddoos. Amma takes 1/4 of them. How many does she take?", ["5", "4", "15"], 0, "One quarter of 20 is 5 laddoos."]]}, "3": {"1": [["How many degrees are there in a full turn?", ["360", "180", "90"], 0, "One full turn is 360 degrees."], ["How many degrees are there in a half turn?", ["180", "360", "270"], 0, "Half of 360 is 180 degrees."], ["How many degrees are there in a quarter turn?", ["90", "45", "180"], 0, "A quarter of 360 is 90 degrees."], ["From 12 to 3 the long hand makes which turn?", ["a quarter turn", "a half turn", "a full turn"], 0, "From 12 to 3 is one quarter of the clock face."], ["In which direction do the hands of a clock move?", ["clockwise", "anticlockwise", "both ways"], 0, "Clock hands go clockwise, from 12 to 3 to 6 to 9."]], "2": [["How many degrees are there in a three-quarter turn?", ["270", "180", "360"], 0, "Three quarters of 360 is 270 degrees."], ["From 12 to 9 the hand turns how many degrees?", ["270", "90", "180"], 0, "From 12 to 9 is three quarters of the face, so 270 degrees."], ["You face east and make a quarter turn anticlockwise. Which way do you face?", ["north", "south", "west"], 0, "Anticlockwise from east takes you to north."], ["How many quarter turns make one full turn?", ["4", "2", "3"], 0, "Four quarter turns make 360 degrees."], ["A boy faces north and makes a half turn. Which way does he face?", ["south", "east", "north"], 0, "A half turn from north faces the opposite way, south."]]}, "4": {"1": [["What is 12,450 + 8,375?", ["20,825", "19,825", "21,825"], 0, "Add the places one by one: 20,825."], ["What is 45,320 - 27,850?", ["17,470", "18,470", "17,530"], 0, "Subtract in columns, borrowing where needed: 17,470."], ["Round 8,375 to the nearest thousand.", ["8,000", "9,000", "8,400"], 0, "8,375 is nearer 8,000 than 9,000."], ["What is 9,999 + 1?", ["10,000", "9,990", "11,000"], 0, "One more than 9,999 is 10,000."], ["In the ones column 6 + 7 = 13. What do we carry to the tens column?", ["1", "3", "13"], 0, "We write 3 and carry 1 ten."]], "2": [["What is 34,506 + 21,498?", ["56,004", "55,904", "56,104"], 0, "Add the places one by one: 56,004."], ["What is 70,000 - 25,678?", ["44,322", "45,322", "44,432"], 0, "Subtract in columns, borrowing: 44,322."], ["Round 12,450 to the nearest thousand.", ["12,000", "13,000", "12,500"], 0, "12,450 is nearer 12,000."], ["If 20,825 - 8,375 = 12,450, what is 12,450 + 8,375?", ["20,825", "20,725", "21,825"], 0, "Addition undoes subtraction, so the answer is 20,825."], ["A truck reads 68,000 km. It runs 12,450 km more. What does it read now?", ["80,450 km", "79,450 km", "80,550 km"], 0, "68,000 + 12,450 = 80,450 km."]]}, "5": {"1": [["1 km is how many metres?", ["1000 m", "100 m", "10 m"], 0, "One kilometre is 1000 metres."], ["1 m is how many centimetres?", ["100 cm", "10 cm", "1000 cm"], 0, "One metre is 100 centimetres."], ["1 cm is how many millimetres?", ["10 mm", "100 mm", "1000 mm"], 0, "One centimetre is 10 millimetres."], ["Which unit would you use for the distance between two towns?", ["km", "m", "cm"], 0, "Long distances are measured in kilometres."], ["Which is more: 950 m or 1 km?", ["1 km", "950 m", "both are the same"], 0, "1 km is 1000 m, which is more than 950 m."]], "2": [["2 km 200 m is how many metres?", ["2200 m", "2020 m", "2002 m"], 0, "2 km is 2000 m, and 200 more makes 2200 m."], ["3 m 45 cm is how many centimetres?", ["345 cm", "3045 cm", "45 cm"], 0, "3 m is 300 cm, and 45 more makes 345 cm."], ["Asha walks 1 km 500 m and Bala walks 800 m. Who walks farther?", ["Asha", "Bala", "both the same"], 0, "Asha walks 1500 m, which is more than 800 m."], ["250 cm is how many metres and centimetres?", ["2 m 50 cm", "25 m", "2 m 5 cm"], 0, "200 cm makes 2 m, and 50 cm is left over."], ["A road trip goes 120 km and comes back the same way. How far in all?", ["240 km", "120 km", "1200 km"], 0, "120 + 120 = 240 km."]]}, "6": {"1": [["What is 14 x 12?", ["168", "158", "148"], 0, "14 x 10 = 140 and 14 x 2 = 28, so 168."], ["What is 25 x 4?", ["100", "90", "125"], 0, "Four groups of 25 make 100."], ["What is double 35?", ["70", "60", "75"], 0, "35 + 35 = 70."], ["Six crates hold 12 bottles each. How many bottles?", ["72", "62", "84"], 0, "6 x 12 = 72 bottles."], ["The farm sells 45 litres on Monday, 38 on Tuesday and 52 on Wednesday. How many litres in all?", ["135", "125", "145"], 0, "45 + 38 + 52 = 135 litres."]], "2": [["How many bottles are in 15 crates of 12?", ["180", "170", "160"], 0, "15 x 10 = 150 and 15 x 2 = 30, so 180."], ["What is 12 x 12?", ["144", "124", "154"], 0, "12 x 10 = 120 and 12 x 2 = 24, so 144."], ["Double 35 twice gives which number?", ["140", "70", "105"], 0, "Doubling twice multiplies by 4, so 35 x 4 = 140."], ["What is 14 x 10?", ["140", "104", "24"], 0, "Fourteen tens make 140."], ["A dairy fills 14 crates with 12 bottles each. How many bottles in all?", ["168", "158", "178"], 0, "14 x 12 = 168 bottles."]]}, "7": {"1": [["How many sides does a pentagon have?", ["5", "6", "8"], 0, "A pentagon has 5 sides."], ["How many sides does a hexagon have?", ["6", "5", "7"], 0, "A hexagon has 6 sides."], ["How many corners does a triangle have?", ["3", "4", "2"], 0, "A triangle has 3 sides and 3 corners."], ["How many matchsticks make one square?", ["4", "3", "5"], 0, "A square has four sides, so four sticks."], ["What comes next: square, triangle, circle, square, triangle, ____?", ["circle", "square", "triangle"], 0, "The pattern repeats three shapes, so circle comes next."]], "2": [["Two squares side by side need how many matchsticks?", ["7", "8", "6"], 0, "They share one side, so 4 + 4 - 1 = 7."], ["Three squares in a row need how many matchsticks?", ["10", "12", "9"], 0, "4 + 3 + 3 = 10 sticks."], ["How many corners does an octagon have?", ["8", "6", "10"], 0, "An octagon has 8 sides and 8 corners."], ["Which shapes fit together with no gaps and no overlaps?", ["squares and triangles", "circles", "ovals"], 0, "Squares and triangles tile a surface; circles leave gaps."], ["A row of tiles repeats square, triangle, circle. What is the 10th tile?", ["square", "triangle", "circle"], 0, "The pattern repeats every 3 tiles, and the 10th tile starts the pattern again."]]}, "8": {"1": [["1 kg is how many grams?", ["1000 g", "100 g", "10 g"], 0, "One kilogram is 1000 grams."], ["1 l is how many millilitres?", ["1000 ml", "100 ml", "10 ml"], 0, "One litre is 1000 millilitres."], ["2 kg 500 g is how many grams?", ["2500 g", "250 g", "2050 g"], 0, "2 kg is 2000 g, and 500 more makes 2500 g."], ["How many 250 ml glasses fill 1 litre?", ["4", "2", "5"], 0, "4 x 250 = 1000 ml."], ["Which is heavier: 900 g or 1 kg?", ["1 kg", "900 g", "both are the same"], 0, "1 kg is 1000 g, which is more than 900 g."]], "2": [["3 l 250 ml is how many millilitres?", ["3250 ml", "325 ml", "3025 ml"], 0, "3 l is 3000 ml, and 250 more makes 3250 ml."], ["3 kg 500 g + 1 kg 750 g is how much?", ["5 kg 250 g", "4 kg 250 g", "5 kg 150 g"], 0, "3500 + 1750 = 5250 g, which is 5 kg 250 g."], ["A 2 l jug has 1 l 500 ml of water. How much more will fill it?", ["500 ml", "1 l", "250 ml"], 0, "2000 - 1500 = 500 ml."], ["5000 ml is how many litres?", ["5 l", "50 l", "500 l"], 0, "1000 ml makes 1 l, so 5000 ml is 5 l."], ["A shop sells 2 kg 750 g of rice and 1 kg 500 g of dal. What is the total weight?", ["4 kg 250 g", "3 kg 250 g", "4 kg 150 g"], 0, "2750 + 1500 = 4250 g, which is 4 kg 250 g."]]}, "9": {"1": [["8 bunches of 6 coconuts make how many coconuts?", ["48", "42", "54"], 0, "8 x 6 = 48."], ["What is 48 divided by 6?", ["8", "6", "7"], 0, "6 x 8 = 48, so 48 shared into 6 groups gives 8."], ["What is 45 divided by 9?", ["5", "4", "6"], 0, "9 x 5 = 45."], ["What is 7 x 7?", ["49", "42", "56"], 0, "Seven groups of seven make 49."], ["What is 36 divided by 4?", ["9", "8", "6"], 0, "4 x 9 = 36."]], "2": [["53 coconuts shared into 6 groups: how many in each and how many left over?", ["8 and 5 left over", "9 and 1 left over", "8 and 3 left over"], 0, "6 x 8 = 48, and 53 - 48 = 5 left over."], ["50 coconuts are shared onto 7 plates. How many on each plate?", ["7 on each, 1 left over", "8 on each, 2 left over", "6 on each, 8 left over"], 0, "7 x 7 = 49, so 7 on each with 1 left over."], ["What is 9 x 9?", ["81", "72", "99"], 0, "Nine groups of nine make 81."], ["What is 24 divided by 3?", ["8", "6", "9"], 0, "3 x 8 = 24."], ["The farmer has 45 coconuts and puts 9 in each bag. How many bags does he fill?", ["5", "4", "6"], 0, "45 divided by 9 is 5 bags."]]}, "10": {"1": [["How many lines of symmetry does a square have?", ["4", "2", "1"], 0, "Down, across and along both diagonals: 4 lines."], ["How many lines of symmetry does the letter A have?", ["1", "2", "none"], 0, "One line, down the middle of the A."], ["How many lines of symmetry does a rectangle have?", ["2", "4", "1"], 0, "Only down the middle and across the middle: 2 lines."], ["How many lines of symmetry does a circle have?", ["as many as you like", "4", "2"], 0, "Any line through the centre folds the circle onto itself."], ["Does a kite shape have a line of symmetry?", ["yes", "no", "only when it is small"], 0, "It folds exactly along one line, down its long middle."]], "2": [["Which letter has no line of symmetry: A, H or S?", ["S", "A", "H"], 0, "An S does not fold onto itself."], ["What does a mirror do to a shape?", ["turns it over", "makes it bigger", "makes it smaller"], 0, "A mirror turns the shape over, so left becomes right."], ["How many lines of symmetry does an equilateral triangle have?", ["3", "1", "6"], 0, "One down each side's middle: 3 lines."], ["Is a rangoli design symmetrical?", ["yes, usually", "never", "only in the morning"], 0, "Rangoli and kolam designs are built by folding and repeating, so they are symmetrical."], ["You fold a paper, cut a shape and open it. What do you see?", ["two matching halves", "one shape", "three shapes"], 0, "The fold line becomes the line of symmetry."]]}, "11": {"1": [["A rectangle is 6 cm long and 4 cm wide. What is its perimeter?", ["20 cm", "24 cm", "10 cm"], 0, "6 + 4 + 6 + 4 = 20 cm."], ["A quilt is 6 squares across and 4 squares down. How many squares does it cover?", ["24", "20", "10"], 0, "6 x 4 = 24 squares."], ["A square has sides of 5 cm. What is its perimeter?", ["20 cm", "25 cm", "10 cm"], 0, "5 + 5 + 5 + 5 = 20 cm."], ["A square has sides of 4 cm. How many squares does it cover?", ["16", "8", "12"], 0, "4 x 4 = 16 squares."], ["A quilt covers 24 squares and is 6 squares across. How many squares down?", ["4", "6", "8"], 0, "24 divided by 6 is 4."]], "2": [["A rectangle is 8 cm long and 3 cm wide. What is its perimeter?", ["22 cm", "24 cm", "11 cm"], 0, "8 + 3 + 8 + 3 = 22 cm."], ["A rectangle is 5 cm by 3 cm. How many squares does it cover?", ["15", "16", "8"], 0, "5 x 3 = 15 squares."], ["A triangle has sides of 4 cm, 5 cm and 6 cm. What is its perimeter?", ["15 cm", "20 cm", "11 cm"], 0, "4 + 5 + 6 = 15 cm."], ["A rectangle is 7 cm by 2 cm. What is its perimeter?", ["18 cm", "14 cm", "9 cm"], 0, "7 + 2 + 7 + 2 = 18 cm."], ["Grandmother sews a border round a quilt 6 squares by 4 squares. How long is the border, in squares?", ["20", "24", "10"], 0, "The border goes round the edge: 6 + 4 + 6 + 4 = 20 squares."]]}, "12": {"1": [["How many seconds are there in one minute?", ["60", "100", "30"], 0, "One minute is 60 seconds."], ["How many minutes are there in one hour?", ["60", "100", "24"], 0, "One hour is 60 minutes."], ["A race takes 42 seconds and another takes 38 seconds. How long in all?", ["80 seconds", "70 seconds", "90 seconds"], 0, "42 + 38 = 80 seconds."], ["The bus leaves at 9:15 and reaches at 10:00. How long is the journey?", ["45 minutes", "15 minutes", "60 minutes"], 0, "9:15 to 9:30 is 15 minutes, and 9:30 to 10:00 is 30 more."], ["2 minutes is how many seconds?", ["120", "100", "200"], 0, "2 x 60 = 120 seconds."]], "2": [["90 seconds is how many minutes and seconds?", ["1 minute 30 seconds", "9 minutes", "1 minute 90 seconds"], 0, "60 seconds make one minute, and 30 are left over."], ["The bell rings every 45 minutes. How many times in 3 hours?", ["4", "3", "5"], 0, "Three hours is 180 minutes, and 180 divided by 45 is 4."], ["School starts at 8:30 a.m. and ends at 1:00 p.m. How long is the school day?", ["4 hours 30 minutes", "5 hours", "4 hours"], 0, "8:30 to 12:30 is 4 hours, and 12:30 to 1:00 is 30 minutes more."], ["A film starts at 6:45 p.m. and runs 1 hour 30 minutes. When does it end?", ["8:15 p.m.", "7:75 p.m.", "8:45 p.m."], 0, "6:45 plus 1 hour is 7:45, and 30 minutes more is 8:15 p.m."], ["A race winner takes 42 seconds and the next child takes 38 seconds. How long did the two races take together?", ["80 seconds", "70 seconds", "1 minute 40 seconds too little"], 0, "42 + 38 = 80 seconds, which is 1 minute 20 seconds."]]}, "13": {"1": [["What comes next: 3, 6, 9, ____?", ["12", "11", "15"], 0, "The frog jumps 3 at a time, so 9 + 3 = 12."], ["Which of these is a factor of 12?", ["4", "5", "7"], 0, "12 = 4 x 3, so 4 divides 12 exactly."], ["Is 7 a factor of 21?", ["yes", "no", "only when it is odd"], 0, "7 x 3 = 21, so 7 is a factor."], ["Which is the first number that both 3 and 4 land on?", ["12", "7", "24"], 0, "3, 6, 9, 12 and 4, 8, 12: the first shared landing is 12."], ["Is 9 a multiple of 3?", ["yes", "no", "only when it is odd"], 0, "3 x 3 = 9, so 9 is a multiple of 3."]], "2": [["Which is the first number that both 6 and 8 land on?", ["24", "14", "48"], 0, "6, 12, 18, 24 and 8, 16, 24: the first shared landing is 24."], ["Which of these are all the factors of 20?", ["1, 2, 4, 5, 10, 20", "1, 2, 5, 10", "2, 4, 5, 20"], 0, "Every number that divides 20 exactly: 1, 2, 4, 5, 10 and 20."], ["Which is the first number that both 4 and 6 land on?", ["12", "10", "24"], 0, "4, 8, 12 and 6, 12: the first shared landing is 12."], ["Which of these are all the factors of 16?", ["1, 2, 4, 8, 16", "1, 2, 4, 16", "2, 4, 8, 16"], 0, "1, 2, 4, 8 and 16 divide 16 exactly."], ["A frog jumps 3 at a time and a rabbit jumps 4 at a time. Which number do both land on first?", ["12", "7", "24"], 0, "The first shared landing is 12."]]}, "14": {"1": [["Which are the four directions on a map?", ["north, south, east, west", "up, down, left, right", "morning, evening, night, day"], 0, "A map uses north, south, east and west."], ["A quarter turn clockwise from north takes you to which direction?", ["east", "west", "south"], 0, "Clockwise from north is east."], ["Which direction is opposite to west?", ["east", "north", "south"], 0, "East and west are opposite."], ["Which square is in column C and row 2?", ["C2", "2C", "C-2"], 0, "The column letter comes first, then the row number."], ["A half turn from north takes you to which direction?", ["south", "east", "west"], 0, "A half turn faces the opposite way."]], "2": [["Is a map bigger or smaller than the real place?", ["smaller", "bigger", "the same size"], 0, "A map is a smaller drawing of the real place."], ["What does the scale on a map tell you?", ["how much smaller the map is", "the colour of the roads", "the name of the town"], 0, "The scale says how a distance on the map compares with the real distance."], ["You walk west 2 squares and north 1 square. What is the way back?", ["east 2 and south 1", "west 2 and north 1", "east 1 and south 2"], 0, "The way back reverses each direction."], ["Which square is in column B and row 5?", ["B5", "5B", "B-5"], 0, "The column letter comes first, then the row number."], ["A quarter turn anticlockwise from east takes you to which direction?", ["north", "south", "west"], 0, "Anticlockwise from east is north."]]}, "15": {"1": [["What does the key in a picture graph tell you?", ["how many one picture stands for", "the title of the graph", "the date"], 0, "The key gives the value of one picture."], ["One picture stands for 5 children. How many children do 3 pictures stand for?", ["15", "8", "5"], 0, "3 x 5 = 15 children."], ["In a bar graph, what does the taller bar show?", ["the bigger number", "the smaller number", "the total"], 0, "Bar height shows the number."], ["A table shows mango 9 and banana 6. Which fruit is liked more?", ["mango", "banana", "both the same"], 0, "9 is more than 6, so mango."], ["One picture stands for 10 children. How many children do 4 pictures stand for?", ["40", "14", "4"], 0, "4 x 10 = 40 children."]], "2": [["A table shows mango 9, banana 6 and apple 3. How many children chose a fruit in all?", ["18", "15", "9"], 0, "9 + 6 + 3 = 18 children."], ["A bar graph shows Monday 12 and Tuesday 8. Which day had more, and by how much?", ["Monday, by 4", "Tuesday, by 4", "Monday, by 8"], 0, "12 is more than 8, and 12 - 8 = 4."], ["Which shows a comparison at a glance more easily?", ["a bar graph", "a table", "a list of words"], 0, "The tallest bar is seen straight away."], ["One picture stands for 2 children. How many children do 7 pictures stand for?", ["14", "9", "7"], 0, "7 x 2 = 14 children."], ["In a class of 20, 12 chose cricket and 8 chose football. Which game is liked more?", ["cricket", "football", "both the same"], 0, "12 is more than 8, so cricket."]]}};
+const GRADE='Grade 5';
+const NUMWORD='fifteen';
+const PRAISE=['Excellent 👌','Bravo 👏','Well done! ⭐','Superb 🎉','Perfect! 💫'];
+const MOVE=['It is ok, we can move on and learn well.','Not this time. We can move on and learn well.','That is ok. Let us learn it and move on.'];
+let store={name:'',p:{}};
+try{const s=JSON.parse(localStorage.getItem('mwf_g5g_v1')||'null');if(s&&typeof s==='object'){store.name=String(s.name||'');store.p=(s.p&&typeof s.p==='object')?s.p:{};}}catch(e){}
+function save(){try{localStorage.setItem('mwf_g5g_v1',JSON.stringify(store));}catch(e){}}
+const app=document.getElementById('app');
+function esc(t){const d=document.createElement('span');d.textContent=String(t);return d.innerHTML;}
+function prog(n){return store.p[n]||{};}
+function bothDone(n){const p=prog(n);return typeof p[1]==='number'&&typeof p[2]==='number';}
+function doneCount(){return CH.filter(c=>bothDone(c.n)).length;}
+function nameOf(n){const c=CH.find(x=>x.n===Number(n));return c?c.name:'Chapter '+n;}
+
+function shuffleIdx(n){const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function menu(){
+  let h='<h2>Choose a chapter</h2><p class="meta">Fourteen chapters, two levels each, five questions in a level. Play both levels to earn the badge and the certificate for that chapter.</p>';
+  h+='<div class="namerow"><label for="nameInput">Who is playing today?</label><input id="nameInput" maxlength="26" autocomplete="off" spellcheck="false" placeholder="Type your name here" value="'+esc(store.name)+'"><p>Your name goes on your certificate at the end. It stays on this phone.</p></div>';
+  h+='<p class="meta"><b>'+doneCount()+' of 15 chapters finished</b>'+(doneCount()?' · '+badgesHTML():'')+'</p>';
+  h+='<div class="games">';
+  CH.forEach(c=>{
+    const p=prog(c.n);
+    const line=[1,2].map(l=>typeof p[l]==='number'?'★'.repeat(p[l])+'☆'.repeat(5-p[l]):'—').join(' ');
+    h+='<button class="card" data-ch="'+c.n+'"><b>'+c.n+'. '+esc(c.name)+'</b><span>'+line+'</span><i>'+(bothDone(c.n)?'Badge earned':'Two levels')+'</i></button>';
+  });
+  h+='</div>';
+  if(doneCount()===15){
+    h+='<div class="cert" style="margin-top:16px"><h2>Grade 5 champion</h2><p>You finished both levels of all fifteen chapters.</p><div class="row2"><button class="go" id="champ">Print my Grade 5 certificate</button></div></div>';
+  }
+  app.innerHTML=h;
+  const inp=document.getElementById('nameInput');
+  inp.addEventListener('input',()=>{store.name=inp.value;save();});
+  app.querySelectorAll('[data-ch]').forEach(b=>b.onclick=()=>{store.name=(document.getElementById('nameInput')||{}).value||store.name;save();chapter(Number(b.dataset.ch));});
+  const ch=document.getElementById('champ');
+  if(ch)ch.onclick=()=>championCert();
+}
+function badgesHTML(){return CH.filter(c=>bothDone(c.n)).map(c=>'<span class="badge">★ '+esc(c.name)+'</span>').join('');}
+
+function chapter(n){
+  const p=prog(n);
+  let h='<p class="meta"><button class="ghost" style="width:auto;margin:0;padding:6px 12px;min-height:auto" id="back">← All chapters</button></p>';
+  h+='<h2>'+n+'. '+esc(nameOf(n))+'</h2>';
+  h+='<div class="levels">';
+  [1,2].forEach(l=>{
+    const st=typeof p[l]==='number'?'<span class="st">'+'★'.repeat(p[l])+'☆'.repeat(5-p[l])+'</span>':'<span class="st">—</span>';
+    h+='<button class="lvl" data-lvl="'+l+'"><span><b>Level '+l+'</b><small>5 questions</small></span>'+st+'</button>';
+  });
+  h+='</div>';
+  if(bothDone(n)){
+    h+='<p class="meta" style="margin-top:14px"><span class="badge">★ Badge earned</span></p>';
+    h+='<button class="go" id="cert">See my certificate</button>';
+  }else{
+    h+='<p class="meta" style="margin-top:14px">Play both levels and the badge and certificate for this chapter open.</p>';
+  }
+  app.innerHTML=h;
+  document.getElementById('back').onclick=menu;
+  app.querySelectorAll('[data-lvl]').forEach(b=>b.onclick=()=>start(n,Number(b.dataset.lvl)));
+  const c=document.getElementById('cert');
+  if(c)c.onclick=()=>cert(n);
+}
+
+function start(n,lvl){
+  const qs=GAME[String(n)][String(lvl)];
+  let i=0,stars=0;
+  function step(){
+    if(i>=qs.length)return levelEnd(n,lvl,stars,qs.length);
+    const q=qs[i];
+    let h='<div class="bar"><span>'+esc(nameOf(n))+' · Level '+lvl+'</span><span>Q'+(i+1)+'/'+qs.length+' · ★ '+stars+'</span></div>';
+    h+='<div class="progress" aria-hidden="true"><i style="width:'+Math.round(i/qs.length*100)+'%"></i></div>';
+    h+='<div class="qa"><p class="q">'+esc(q[0])+'</p><div class="opts" id="opts">';
+    shuffleIdx(q[1].length).forEach(oi=>{h+='<button class="opt" data-j="'+oi+'">'+esc(q[1][oi])+'</button>';});
+    h+='</div><p id="fb" role="status"></p><button class="go" id="nx" hidden>Next →</button></div>';
+    app.innerHTML=h;
+    const fb=document.getElementById('fb'),nx=document.getElementById('nx');
+    app.querySelectorAll('#opts .opt').forEach(b=>{
+      b.onclick=()=>{
+        const j=Number(b.dataset.j),ok=j===q[2];
+        app.querySelectorAll('#opts .opt').forEach(x=>{x.disabled=true;if(Number(x.dataset.j)===q[2])x.classList.add('good');});
+        if(ok){b.classList.add('good');stars++;fb.className='ok';fb.textContent=PRAISE[Math.floor(Math.random()*PRAISE.length)]+' '+q[3];}
+        else{b.classList.add('bad');fb.className='no';fb.textContent=MOVE[Math.floor(Math.random()*MOVE.length)]+' '+q[3];}
+        app.querySelector('.bar span:last-child').textContent='Q'+(i+1)+'/'+qs.length+' · ★ '+stars;
+        nx.hidden=false;nx.focus();
+        nx.onclick=()=>{i++;step();};
+      };
+    });
+  }
+  step();
+}
+function levelEnd(n,lvl,stars,total){
+  const p=prog(n);p[lvl]=stars;store.p[n]=p;save();
+  const line=stars===total?'All five right. Excellent!':stars>=3?'Good work.':'Keep practising, you are getting there.';
+  let h='<div class="end"><h2>Level '+lvl+' finished</h2><p class="stars">'+'★'.repeat(stars)+'☆'.repeat(total-stars)+'</p><p><b>'+stars+' stars out of '+total+'</b> in '+esc(nameOf(n))+'. '+line+'</p></div>';
+  h+='<div class="row2">';
+  if(lvl===1)h+='<button class="go" id="next">Play Level 2 →</button>';
+  h+='<button class="ghost" id="back">Back to '+esc(nameOf(n))+'</button></div>';
+  if(bothDone(n)){
+    h+='<p class="meta" style="margin-top:14px"><span class="badge">★ Badge earned</span> Both levels done. Your certificate is open.</p>';
+    h+='<button class="go" id="cert">See my certificate</button>';
+  }
+  app.innerHTML=h;
+  const nx=document.getElementById('next');if(nx)nx.onclick=()=>start(n,2);
+  document.getElementById('back').onclick=()=>chapter(n);
+  const c=document.getElementById('cert');if(c)c.onclick=()=>cert(n);
+}
+
+function starPath(cx,cy,o,i,n){let d='';for(let k=0;k<n*2;k++){const a=-Math.PI/2+k*Math.PI/n,r=k%2?i:o;d+=(k?'L':'M')+(cx+r*Math.cos(a)).toFixed(1)+' '+(cy+r*Math.sin(a)).toFixed(1);}return d+'Z';}
+function ribbonSVG(text,cls){
+  return '<svg class="'+cls+'" viewBox="0 0 300 46" aria-hidden="true">'
+   +'<path d="M18 9 L0 2 V44 L18 37 Z" fill="#12294a"/><path d="M282 9 L300 2 V44 L282 37 Z" fill="#12294a"/>'
+   +'<path d="M18 7 H282 L266 23 L282 39 H18 L34 23 Z" fill="#1d3f6d" stroke="#0f2542" stroke-width="1.4" stroke-linejoin="round"/>'
+   +'<text x="150" y="28.5" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="bold" letter-spacing="1.7" font-family="Trebuchet MS,Arial,sans-serif">'+text+'</text>'
+   +'</svg>';
+}
+function goldRibbonSVG(text,cls){
+  return '<svg class="'+cls+'" viewBox="0 0 300 44" aria-hidden="true">'
+   +'<path d="M20 10 L2 3 V41 L20 34 Z" fill="#d99a12"/><path d="M280 10 L298 3 V41 L280 34 Z" fill="#d99a12"/>'
+   +'<path d="M20 8 H280 L264 22 L280 36 H20 L36 22 Z" fill="#f7c948" stroke="#d99a12" stroke-width="1.6" stroke-linejoin="round"/>'
+   +'<path d="M22 10 H278 L266 20 H34 Z" fill="#ffe08a" opacity=".65"/>'
+   +'<text x="150" y="27.5" text-anchor="middle" fill="#18345b" font-size="14.5" font-weight="bold" font-family="Trebuchet MS,Arial,sans-serif">'+text+'</text>'
+   +'</svg>';
+}
+function capBoySVG(){
+  return '<svg class="capbadge" viewBox="0 0 140 132" role="img" aria-label="Gold star">'
+   +'<path d="'+starPath(70,62,54,23,5)+'" fill="#ffd45c" stroke="#d99a12" stroke-width="3" stroke-linejoin="round"/>'
+   +'<path d="'+starPath(70,62,33,14,5)+'" fill="#fff3cf" stroke="#e0a800" stroke-width="1.6" stroke-linejoin="round"/>'
+   +'<path d="'+starPath(70,62,15,6.4,5)+'" fill="#f2c14e" stroke="#d99a12" stroke-width="1.2" stroke-linejoin="round"/>'
+   +'</svg>';
+}
+function trophyBadgeSVG(){
+  return '<svg viewBox="0 0 64 64" role="img" aria-label="Gold trophy">'
+   +'<g stroke="#c9a227" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">'
+   +'<path d="M20 12h24v12q0 12-12 12t-12-12Z" fill="#ffd45c"/>'
+   +'<path d="M20 17q-8 0-8 6t8 6" fill="none"/><path d="M44 17q8 0 8 6t-8 6" fill="none"/>'
+   +'<path d="M30 36h4v6h-4Z" fill="#ffd45c"/>'
+   +'<path d="M24 42h16v4H24Z" fill="#f2c14e"/>'
+   +'<path d="M21 46h22v5H21Z" fill="#ffd45c"/>'
+   +'<path d="'+starPath(32,22,5.5,2.3,5)+'" fill="#c9a227" stroke="none"/>'
+   +'</g></svg>';
+}
+function motifRow(){
+  const s='<svg viewBox="0 0 24 24"><path d="'+starPath(12,12,10.5,4.4,5)+'" fill="#ffd45c" stroke="#d99a12" stroke-width="1.4" stroke-linejoin="round"/></svg>';
+  return '<div class="motifrow" aria-hidden="true">'+s
+   +'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="#6dc27f" stroke="#3f8c51" stroke-width="1.4"/></svg>'
+   +'<svg viewBox="0 0 24 24"><path d="M12 3 L22 21 H2 Z" fill="#f0a03c" stroke="#b96f12" stroke-width="1.4" stroke-linejoin="round"/></svg>'
+   +'<svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2.5" fill="#4f9be0" stroke="#2c6ca8" stroke-width="1.4"/></svg>'
+   +'<svg viewBox="0 0 24 24"><path d="'+starPath(12,12,10,4.2,5)+'" fill="#a97ad6" stroke="#7a4fae" stroke-width="1.4" stroke-linejoin="round"/></svg>'
+   +s+'</div>';
+}
+function thumbsBoySVG(){
+  return '<svg class="kidcorner" viewBox="0 0 92 116" aria-hidden="true"><g stroke="#8a5a12" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">'
+   +'<path d="M22 92q-6-10-4-22" fill="none" stroke="#8a5a12" stroke-width="2.4"/>'
+   +'<rect x="20" y="52" width="34" height="42" rx="11" fill="#bcebd9"/>'
+   +'<rect x="20" y="88" width="34" height="16" rx="6" fill="#235fae"/>'
+   +'<path d="M30 104v10M44 104v10" fill="none" stroke-width="6"/>'
+   +'<path d="M24 114h12M40 114h12" fill="none" stroke-width="5"/>'
+   +'<circle cx="37" cy="34" r="20" fill="#f7d9c0"/>'
+   +'<path d="M17 31q3-19 20-19t20 19q-9-9-20-9t-20 9Z" fill="#3a2a20"/>'
+   +'<circle cx="30" cy="35" r="2.6" fill="#18345b" stroke="none"/>'
+   +'<circle cx="45" cy="35" r="2.6" fill="#18345b" stroke="none"/>'
+   +'<path d="M30 43q7 6 14 0" fill="none" stroke="#b03a2e" stroke-width="2"/>'
+   +'<path d="M56 62q10-4 12-16" fill="none" stroke-width="2.4"/>'
+   +'<circle cx="69" cy="42" r="7" fill="#f7d9c0"/>'
+   +'<path d="M64 44h10" fill="none" stroke-width="2"/>'
+   +'</g></svg>';
+}
+function shapesCornerSVG(){
+  return '<svg class="shapescorner" viewBox="0 0 70 84" aria-hidden="true"><g stroke-linejoin="round" stroke-width="1.4">'
+   +'<path d="M18 26 L36 18 L54 26 L36 34 Z" fill="#8fd0ff" stroke="#2c6ca8"/>'
+   +'<path d="M18 26 V50 L36 58 V34 Z" fill="#4f9be0" stroke="#2c6ca8"/>'
+   +'<path d="M54 26 V50 L36 58 V34 Z" fill="#2f7cc0" stroke="#2c6ca8"/>'
+   +'<path d="M6 78 V56q0-6 7-6t7 6v22Z" fill="#7fd6a4" stroke="#3f8c51"/>'
+   +'<ellipse cx="13" cy="56" rx="7" ry="3.4" fill="#b6f0cd" stroke="#3f8c51"/>'
+   +'<path d="M50 78 L62 52 L68 78 Z" fill="#ff9a87" stroke="#c0483a"/>'
+   +'<ellipse cx="62" cy="52" rx="5" ry="2.4" fill="#ffd0c6" stroke="#c0483a"/>'
+   +'</g></svg>';
+}
+function trophySVG(){
+  function leaf(x,y,r){return '<path d="M0 0q8-5 15 0q-8 5-15 0Z" transform="translate('+x+','+y+') rotate('+r+')"/>';}
+  let left='',right='';const pts=[[52,100,-10],[42,86,-22],[35,70,-32],[32,54,-44],[34,38,-56],[40,24,-68]];
+  for(const p of pts){left+=leaf(p[0],p[1],p[2]);right+=leaf(220-p[0],p[1],-p[2]);}
+  return '<svg class="trophy" viewBox="0 0 220 118" aria-hidden="true">'
+   +'<g stroke="#f0d67a" stroke-width="1.2" opacity=".5">'
+   +'<path d="M110 2v10M84 6l5 9M136 6l-5 9M60 16l9 7M160 16l-9 7M40 32l11 5M180 32l-11 5"/></g>'
+   +'<g fill="none" stroke="#e6c14b" stroke-width="1.6"><path d="M53 104q-16-28-6-58"/><path d="M167 104q16-28 6-58"/></g>'
+   +'<g fill="#e6c14b">'+left+right+'</g>'
+   +'<g stroke="#8a5a12" stroke-width="1.8" stroke-linejoin="round">'
+   +'<path d="M76 18h68v26q0 26-34 26t-34-26Z" fill="#ffd45c"/>'
+   +'<path d="M76 24q-16 0-16 12t16 12" fill="none"/><path d="M144 24q16 0 16 12t-16 12" fill="none"/>'
+   +'<path d="M104 70h12v10h-12Z" fill="#ffd45c"/>'
+   +'<path d="M88 80h44v9H88Z" fill="#f7c948"/>'
+   +'<path d="M82 89h56v10H82Z" fill="#ffd45c"/>'
+   +'<path d="'+starPath(110,42,9,3.8,5)+'" fill="#8a5a12" stroke="none"/>'
+   +'</g></svg>';
+}
+function goldSealSVG(stars,max){
+  const cx=70,cy=66,n=22,R=50;
+  let edge='';
+  for(let k=0;k<n*2;k++){const a=Math.PI*k/n,r=k%2?R:R-4;edge+=(k?'L':'M')+(cx+r*Math.cos(a)).toFixed(1)+' '+(cy+r*Math.sin(a)).toFixed(1);}
+  return '<svg class="sealabs" viewBox="0 0 140 156" aria-hidden="true">'
+   +'<path d="M46 108 L34 152 L56 142 L66 150 L74 112 Z" fill="#d8382f"/>'
+   +'<path d="M94 108 L106 152 L84 142 L74 150 L66 112 Z" fill="#b02a24"/>'
+   +'<path d="'+edge+'Z" fill="#ffd45c" stroke="#d99a12" stroke-width="1.6"/>'
+   +'<circle cx="'+cx+'" cy="'+cy+'" r="'+(R-9)+'" fill="#ffe9a8" stroke="#d99a12" stroke-width="1.6"/>'
+   +'<text x="70" y="62" text-anchor="middle" fill="#8a5a12" font-size="30" font-weight="bold" font-family="Georgia,serif">'+stars+'</text>'
+   +'<text x="70" y="78" text-anchor="middle" fill="#8a5a12" font-size="9" font-weight="bold" letter-spacing="1" font-family="Trebuchet MS,Arial,sans-serif">OUT OF</text>'
+   +'<text x="70" y="90" text-anchor="middle" fill="#8a5a12" font-size="10" font-weight="bold" letter-spacing="1" font-family="Trebuchet MS,Arial,sans-serif">'+max+' STARS</text>'
+   +'</svg>';
+}
+function starfieldSVG(){
+  let s='',seed=7;
+  for(let k=0;k<40;k++){
+    seed=(seed*1103515245+12345)%2147483648;const x=(seed/2147483648)*340;
+    seed=(seed*1103515245+12345)%2147483648;const y=(seed/2147483648)*760;
+    seed=(seed*1103515245+12345)%2147483648;const r=0.7+(seed/2147483648)*1.5;
+    s+='<circle cx="'+x.toFixed(0)+'" cy="'+y.toFixed(0)+'" r="'+r.toFixed(1)+'" fill="#ffffff" opacity="'+(0.3+0.55*((r-0.7)/1.5)).toFixed(2)+'"/>';
+  }
+  return '<svg class="stars-bg" viewBox="0 0 340 760" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'+s+'</svg>';
+}
+function kidRowSVG(){
+  const boy='<g stroke="#18345b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">'
+   +'<path d="M64 74q-14 8-16 26" fill="none"/>'
+   +'<path d="M100 70q14-8 16-26" fill="none"/>'
+   +'<circle cx="118" cy="42" r="6.5" fill="#f7d9c0"/>'
+   +'<rect x="66" y="60" width="34" height="42" rx="10" fill="#bcebd9"/>'
+   +'<rect x="66" y="98" width="34" height="18" rx="6" fill="#235fae"/>'
+   +'<path d="M76 116v16M90 116v16" fill="none" stroke-width="6"/>'
+   +'<path d="M70 134h12M86 134h12" fill="none" stroke-width="5"/>'
+   +'<circle cx="83" cy="38" r="21" fill="#f7d9c0"/>'
+   +'<path d="M62 34q4-20 21-20t21 20q-10-9-21-9t-21 9Z" fill="#3a2a20"/>'
+   +'<circle cx="75" cy="38" r="2.6" fill="#18345b" stroke="none"/>'
+   +'<circle cx="91" cy="38" r="2.6" fill="#18345b" stroke="none"/>'
+   +'<path d="M76 47q7 6 14 0" fill="none" stroke="#b03a2e" stroke-width="2"/>'
+   +'</g>';
+  const girl='<g stroke="#18345b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">'
+   +'<path d="M232 62h34l10 56h-54Z" fill="#ff9a87"/>'
+   +'<path d="M222 74q-10 10-8 24" fill="none"/>'
+   +'<path d="M276 72q12-8 10-22" fill="none"/>'
+   +'<circle cx="286" cy="46" r="6.5" fill="#f7d9c0"/>'
+   +'<path d="M242 118v14M258 118v14" fill="none" stroke-width="6"/>'
+   +'<path d="M236 136h12M252 136h12" fill="none" stroke-width="5"/>'
+   +'<circle cx="249" cy="38" r="21" fill="#f7d9c0"/>'
+   +'<path d="M228 36q2-22 21-22t21 22q-9-10-21-10t-21 10Z" fill="#3a2a20"/>'
+   +'<circle cx="228" cy="46" r="8" fill="#3a2a20"/>'
+   +'<circle cx="270" cy="46" r="8" fill="#3a2a20"/>'
+   +'<circle cx="241" cy="38" r="2.6" fill="#18345b" stroke="none"/>'
+   +'<circle cx="257" cy="38" r="2.6" fill="#18345b" stroke="none"/>'
+   +'<path d="M242 47q7 6 14 0" fill="none" stroke="#b03a2e" stroke-width="2"/>'
+   +'<path d="M238 62 249 88 260 62" fill="none" stroke="#e5533d" stroke-width="5"/>'
+   +'<circle cx="249" cy="96" r="11" fill="#ffd45c"/>'
+   +'<path d="'+starPath(249,96,6,2.6,5)+'" fill="#8a5a12" stroke="none"/>'
+   +'</g>';
+  return '<svg class="kidrow" viewBox="0 0 360 152" role="img" aria-label="A cheering boy and a girl wearing a medal on a ribbon.">'
+   +'<g transform="translate(-26,-2) scale(1.06)">'+boy+'</g>'
+   +'<g transform="translate(56,-2) scale(1.0)">'+girl+'</g></svg>';
+}
+function champSealSVG(stars,max){
+  const cx=130,cy=124,R=98;
+  const P=function(a,r){return [cx+(r||R)*Math.cos(a*Math.PI/180),cy+(r||R)*Math.sin(a*Math.PI/180)];};
+  let leaves='',stems='';
+  for(let side=0;side<2;side++){
+    const a0=side?80:100, a1=side?-82:262, N=15;
+    let d='';
+    for(let k=0;k<=24;k++){const p=P(a0+(a1-a0)*k/24);d+=(k?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1);}
+    stems+='<path d="'+d+'" fill="none" stroke="#c9a227" stroke-width="2.4" stroke-linecap="round"/>';
+    for(let k=0;k<N;k++){
+      const t=k/(N-1), a=a0+(a1-a0)*t, off=(k%2?5.5:-5.5);
+      const p=P(a,R+off), rot=(side? a-90 : a+90).toFixed(1);
+      leaves+='<path d="M-15 0 Q0 -7.5 15 0 Q0 7.5 -15 0 Z" fill="#f2d275" stroke="#c9a227" stroke-width=".8" transform="translate('+p[0].toFixed(1)+','+p[1].toFixed(1)+') rotate('+rot+')"/>';
+    }
+  }
+  const n=20,Rr=68;let edge='';
+  for(let k=0;k<n*2;k++){const a=Math.PI*k/n,r=k%2?Rr:Rr-4;edge+=(k?'L':'M')+(cx+r*Math.cos(a)).toFixed(1)+' '+(cy+r*Math.sin(a)).toFixed(1);}
+  return '<svg class="sealwreath" viewBox="0 0 260 262" role="img" aria-label="Gold laurel wreath around a seal showing '+stars+' out of '+max+' stars.">'
+   +stems+leaves
+   +'<path d="'+edge+'Z" fill="#ffd45c" stroke="#c9a227" stroke-width="1.8"/>'
+   +'<circle cx="'+cx+'" cy="'+cy+'" r="56" fill="#ffe9a8" stroke="#c9a227" stroke-width="1.8"/>'
+   +'<text x="'+cx+'" y="'+(cy-8)+'" text-anchor="middle" fill="#8a5a12" font-size="36" font-weight="bold" font-family="Georgia,serif">'+stars+'</text>'
+   +'<text x="'+cx+'" y="'+(cy+11)+'" text-anchor="middle" fill="#8a5a12" font-size="10" font-weight="bold" letter-spacing="1.3" font-family="Trebuchet MS,Arial,sans-serif">OUT OF</text>'
+   +'<text x="'+cx+'" y="'+(cy+26)+'" text-anchor="middle" fill="#8a5a12" font-size="11" font-weight="bold" letter-spacing="1" font-family="Trebuchet MS,Arial,sans-serif">'+max+' STARS</text>'
+   +'<g stroke="#c9a227" stroke-width="1.2" stroke-linejoin="round">'
+   +'<path d="M122 214 l-13 30 l11-3 l3 9 l8-36 Z" fill="#e6c14b"/>'
+   +'<path d="M138 214 l13 30 l-11-3 l-3 9 l-8-36 Z" fill="#e6c14b"/>'
+   +'<rect x="115" y="212" width="30" height="11" rx="4" fill="#f2d275"/>'
+   +'</g></svg>';
+}
+function badgeSVG(){
+  return '<svg viewBox="0 0 64 64" aria-hidden="true"><path d="'+starPath(32,34,29,13,5)+'" fill="#ffd45c" stroke="#d99a12" stroke-width="2" stroke-linejoin="round"/>'
+   +'<path d="'+starPath(32,34,13,5.6,5)+'" fill="#8a5a12"/></svg>';
+}
+const PHOTO_KEY='mwf_photo_v1';
+function getPhoto(){try{return localStorage.getItem(PHOTO_KEY)||'';}catch(e){return '';}}
+function setPhoto(d){try{localStorage.setItem(PHOTO_KEY,d);return true;}catch(e){return false;}}
+function photoBlock(){
+  const p=getPhoto();
+  return '<div class="photorow"><div class="photocircle">'+(p?'<img alt="Your photo" src="'+p+'">':(currentCert&&currentCert.type==='champ'?trophyBadgeSVG():capBoySVG()))+'</div>'
+   +'<label class="photobtn noprint">'+(p?'Change photo':'Add my photo')+'<input type="file" accept="image/*" id="photoInput"></label></div>';
+}
+let currentCert=null;
+function renderCert(){if(!currentCert)return;if(currentCert.type==='champ')championCert();else cert(currentCert.n);}
+function fitPrint(){
+  const c=document.querySelector('.cert');if(!c)return;
+  const w=c.offsetWidth,h=c.offsetHeight;if(!w||!h)return;
+  const maxW=188*3.7795,maxH=278*3.7795;
+  const s=Math.min(maxW/w,maxH/h,2.6);
+  document.documentElement.style.setProperty('--pscale',s.toFixed(4));
+}
+window.addEventListener('beforeprint',fitPrint);
+window.addEventListener('afterprint',function(){fitPrint();});
+function wirePhoto(){
+  const inp=document.getElementById('photoInput');
+  if(!inp)return;
+  inp.onchange=function(){
+    const f=inp.files&&inp.files[0];
+    if(!f)return;
+    const r=new FileReader();
+    r.onload=function(){
+      const img=new Image();
+      img.onload=function(){
+        const max=300,s=Math.min(1,max/Math.max(img.width,img.height));
+        const w=Math.max(1,Math.round(img.width*s)),h=Math.max(1,Math.round(img.height*s));
+        const cv=document.createElement('canvas');cv.width=w;cv.height=h;
+        cv.getContext('2d').drawImage(img,0,0,w,h);
+        let d='';
+        try{d=cv.toDataURL('image/jpeg',0.82);}catch(e){d='';}
+        if(!d||!setPhoto(d)){
+          try{localStorage.removeItem(PHOTO_KEY);}catch(e){}
+          alert('That picture was too big to keep on this phone, so the badge stays. Try a smaller picture.');
+        }
+        renderCert();
+      };
+      img.onerror=function(){alert('That picture could not be opened. Please try another one.');};
+      img.src=String(r.result);
+    };
+    r.readAsDataURL(f);
+  };
+}
+function todayLine(){return new Date().toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'});}
+function certCard(o){
+  return '<div class="printsheet"><div class="cert"><div class="certframe"><div class="certinner">'
+   +capBoySVG()
+   +'<img class="certlogo" src="/logo-navy-tagline.png" alt="Math with Fathima: Learn, Practice, Excel">'
+   +'<h2 class="cert-title">Maths Star<br>Certificate</h2>'
+   +goldRibbonSVG(o.title,'goldbanner')
+   +motifRow()
+   +photoBlock()
+   +'<p class="cert-say">This is to say that</p>'
+   +'<p class="cert-name">'+(store.name?esc(store.name):'&nbsp;')+'</p>'
+   +'<p class="cert-body">'+o.body+'</p>'
+   +'<div class="datebanner">'+o.date+'</div>'
+   +'<div class="cert-sign"><span class="sigline"></span><span class="siglabel">Teacher</span></div>'
+   +shapesCornerSVG()
+   +ribbonSVG('Keep Exploring Math!','footbanner')
+   +'</div></div></div></div>';
+}
+function champCard(o){
+  return '<div class="printsheet"><div class="cert champ"><div class="champframe">'
+   +starfieldSVG()
+   +'<div class="champinner">'
+   +trophySVG()
+   +'<img class="certlogo" src="/logo-cream-tagline.png" alt="Math with Fathima: Learn, Practice, Excel">'
+   +'<p class="grade">'+esc(GRADE)+'</p>'
+   +'<h2 class="champ-title">Champion</h2>'
+   +photoBlock()
+   +'<p class="champ-say">This is to say that</p>'
+   +'<p class="champ-name">'+(store.name?esc(store.name):'&nbsp;')+'</p>'
+   +'<p class="champ-line">'+esc(o.line)+'</p>'
+   +champSealSVG(o.stars,o.max)
+   +'<p class="champ-date">'+o.date+'</p>'
+   +'<div class="cert-sign"><span class="sigline"></span><span class="siglabel">Teacher</span></div>'
+   +goldRibbonSVG('You are a Math Champion!','footbanner')
+   +'</div></div></div></div>';
+}
+function cert(n){
+  currentCert={type:'chapter',n:n};
+  const p=prog(n),tot=(p[1]||0)+(p[2]||0);
+  let h=certCard({title:nameOf(n),
+    body:'For successfully completing the <b>'+esc(GRADE)+' Mathematics Revision Games, Chapter '+n+': '+esc(nameOf(n))+'</b>, with <span class="nowrap"><span class="hl">'+tot+'</span> out of <span class="hl">10</span> stars</span>.',
+    date:todayLine()});
+  if(!store.name)h+='<p class="note noprint">Type your name on the chapter list and it will appear here.</p>';
+  h+='<div class="row2 noprint"><button class="go" id="print">Print my certificate</button><button class="ghost" id="pdfBtn" data-mwfdl="pdf">Download certificate</button><button class="ghost" id="pngBtn" data-mwfdl="png">Save as image</button><button class="ghost" id="back">Back</button></div>';
+  app.innerHTML=h;
+  wirePhoto();fitPrint();
+  document.getElementById('print').onclick=()=>window.print();
+  document.getElementById('back').onclick=()=>chapter(n);
+}
+function championCert(){
+  currentCert={type:'champ'};
+  const tot=CH.reduce(function(s,c){const p=prog(c.n);return s+(p[1]||0)+(p[2]||0);},0);
+  let h=champCard({stars:tot,max:CH.length*10,line:'For successfully completing every chapter of the '+GRADE+' Mathematics Revision Games.',date:todayLine()});
+  if(!store.name)h+='<p class="note noprint">Type your name on the chapter list and it will appear here.</p>';
+  h+='<div class="row2 noprint"><button class="go" id="print">Print my certificate</button><button class="ghost" id="pdfBtn" data-mwfdl="pdf">Download certificate</button><button class="ghost" id="pngBtn" data-mwfdl="png">Save as image</button><button class="ghost" id="back">Back</button></div>';
+  app.innerHTML=h;
+  wirePhoto();fitPrint();
+  document.getElementById('print').onclick=()=>window.print();
+  document.getElementById('back').onclick=menu;
+}
+const want=new URLSearchParams(location.search).get('chapter');
+if(want&&CH.some(c=>c.n===Number(want)))chapter(Number(want));else menu();
+</script>
+<script src="/vendor/mwf-download.js"></script>
+<script>
+MWFDownload.init({
+  getEl: function(){ return document.querySelector('.printsheet .cert') || document.querySelector('.cert'); },
+  getName: function(){ var t = (currentCert && currentCert.type === 'champ') ? 'Champion' : 'Chapter-' + (currentCert ? currentCert.n : '');
+    return 'Math-with-Fathima-' + String(GRADE).replace(/\s+/g,'-') + '-' + t + '-' + ((typeof store !== 'undefined' && store.name) || ''); }
+});
+</script>
+<footer style="border-top:1px solid #e7edf5;margin-top:20px;padding:14px 0 20px;text-align:center;font-size:.85rem"><a href="/about" style="color:#18345b;font-weight:700;text-decoration:underline">About</a></footer>
+</body></html>
