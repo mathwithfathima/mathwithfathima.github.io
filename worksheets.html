@@ -121,7 +121,7 @@ footer p{margin:4px 0;color:#bdcbe0;font-size:.92rem}
   <div class="wrap">
     <span style="background:#fff;padding:6px 12px;border-radius:20px;font-weight:800;color:#4e6590;font-size:.85rem">Worksheets to refer</span>
     <h1>Worksheets to <span>refer</span></h1>
-    <p>Pick a grade, then a chapter, and open the worksheet to refer to while you work. Every sheet is one to three pages, in black and white, with room to work.</p>
+    <p>Pick a grade, then a chapter, and open the worksheet to refer to while you work. Most sheets are one to three pages, in black and white, with room to work. The revision papers are longer.</p>
   </div>
 </section>
 
@@ -143,66 +143,118 @@ footer p{margin:4px 0;color:#bdcbe0;font-size:.92rem}
 </footer>
 <script>
 const WSDATA = {
- "1": [],
- "2": [],
- "3": [],
+ "1": [
+  {ch:4, title:"Making 10", topic:"Number pairs to 10, ten frames, numbers 11 to 20", sheets:[
+    {label:"HOT Questions", sub:"Numbers up to 20 — counting, comparing, before and after, order", file:"sheet-g1-ch04-hot-questions.html", pages:2},
+    {label:"Worksheet 1", sub:"Number combinations — pairs that make 6 and pairs that make 10", file:"sheet-g1-ch04-ws1-number-combinations.html", pages:2},
+    {label:"Skills Check", sub:"Numbers up to 20 — tens and ones, abacus, before and after, order", file:"sheet-g1-ch04-skills-check.html", pages:5},
+    {label:"Oral Practice", sub:"Numbers up to 20 — ordering, tens, and a few sums said aloud", file:"sheet-g1-ch04-oral-practice.html", pages:1}
+  ]},
+  {ch:6, title:"Vegetable Farm", topic:"Make 10 first, doubles, take away from ten", sheets:[
+    {label:"Worksheet 1", sub:"Addition and subtraction up to 20 — fact families, number line, story sums", file:"sheet-g1-ch06-ws1-add-sub-20.html", pages:2}
+  ]},
+  {ch:10, title:"How do I Spend my Day?", topic:"Parts of the day, day and night, the clock face", sheets:[
+    {label:"Worksheet 1", sub:"Time — the clock, parts of the day, days of the week and months", file:"sheet-g1-ch10-ws1-time.html", pages:3}
+  ]},
+  {ch:12, title:"How Much Can We Spend?", topic:"Money — coins, notes and combinations", sheets:[
+    {label:"Worksheet 1", sub:"Money — coins and notes, combinations, and adding rupees", file:"sheet-g1-ch12-ws1-money.html", pages:2}
+  ]},
+  {ch:13, title:"So Many Toys", topic:"Sort and count, picture graphs, most and fewest", sheets:[
+    {label:"Worksheet 1", sub:"Data handling — count and compare shapes and fruits, most and fewest", file:"sheet-g1-ch13-ws1-data-handling.html", pages:2}
+  ]}
+ ],
+ "2": [
+  {ch:3, title:"Fun with Numbers", topic:"Counting in tens to 100, place value, comparing", sheets:[
+    {label:"Worksheet 1", sub:"Numbers up to 1000 — place value, comparing, forming numbers, data", file:"sheet-g2-ch03-ws1-numbers-1000.html", pages:2},
+    {label:"Skills Check", sub:"Numbers up to 1000 — place value, number names and expanded form", file:"sheet-g2-ch03-skills-check.html", pages:2}
+  ]},
+  {ch:6, title:"Decoration for Festival", topic:"Adding tens and ones, carrying, and subtraction", sheets:[
+    {label:"Skills Check", sub:"Addition and subtraction — facts, carrying, borrowing and story sums", file:"sheet-g2-ch06-skills-check.html", pages:2},
+    {label:"Oral Practice", sub:"Addition and subtraction of two-digit numbers, said aloud", file:"sheet-g2-ch06-oral-practice.html", pages:1}
+  ]}
+ ],
+ "3": [
+  {ch:6, title:"House of Hundreds – I", topic:"Ten hundreds make one thousand", sheets:[
+    {label:"Worksheet 1", sub:"Four-digit numbers — place value, comparing, forming numbers", file:"sheet-g3-ch06-ws1-numbers.html", pages:2}
+  ]},
+  {ch:8, title:"Fair Share", topic:"Equal parts, half and quarter", sheets:[
+    {label:"Worksheet 2", sub:"Fractions — pictures, equal parts, half and quarter", file:"sheet-g3-ch08-ws2-fractions.html", pages:2}
+  ]}
+ ],
  "4": [
   {ch:1, title:"Shapes Around Us", topic:"Solid shapes", sheets:[
-    {n:1, sub:"Solid shapes — bases, faces, edges, corners and views", file:"worksheets/g4-ch1-shapes-around-us-ws1.pdf", pages:2}
+    {n:1, sub:"Solid shapes — bases, faces, edges, corners and views", file:"sheet-g4-ch1-shapes-around-us-ws1.html", pages:2}
   ]},
   {ch:5, title:"Sharing and Measuring", topic:"Fractions", sheets:[
-    {n:1, sub:"Fractions — terms, the number line, fractions of a collection and types of fractions", file:"worksheets/g4-ch5-sharing-and-measuring-ws1.pdf", pages:3},
-    {n:2, sub:"Fractions — application based questions on parts, collections and money", file:"worksheets/g4-ch5-sharing-and-measuring-ws2.pdf", pages:2},
-    {n:3, sub:"Fractions — fraction chart, unit fractions and fractions of a collection", file:"worksheets/g4-ch5-sharing-and-measuring-ws3.pdf", pages:2},
-    {n:4, sub:"Fractions — parts of a whole and of a collection, and a case question on sports day races", file:"worksheets/g4-ch5-sharing-and-measuring-ws4.pdf", pages:2}
+    {n:1, sub:"Fractions — terms, the number line, fractions of a collection and types of fractions", file:"sheet-g4-ch5-sharing-and-measuring-ws1.html", pages:3},
+    {n:2, sub:"Fractions — application based questions on parts, collections and money", file:"sheet-g4-ch5-sharing-and-measuring-ws2.html", pages:2},
+    {n:3, sub:"Fractions — fraction chart, unit fractions and fractions of a collection", file:"sheet-g4-ch5-sharing-and-measuring-ws3.html", pages:2},
+    {n:4, sub:"Fractions — parts of a whole and of a collection, and a case question on sports day races", file:"sheet-g4-ch5-sharing-and-measuring-ws4.html", pages:2}
   ]},
   {ch:8, title:"Weigh It, Pour It", topic:"Measurement: length, mass and capacity", sheets:[
-    {n:1, sub:"Length — units, conversions, comparing and measuring", file:"worksheets/g4-ch8-measurement-ws1.pdf", pages:2},
-    {n:2, sub:"Mass and capacity — units, conversions, estimating and comparing", file:"worksheets/g4-ch8-measurement-ws2.pdf", pages:2},
-    {n:3, sub:"Measurement — choosing units, conversions, estimating and comparing", file:"worksheets/g4-ch8-weigh-it-pour-it-ws3.pdf", pages:2},
-    {n:4, sub:"Measurement — weight and capacity, conversions and word problems", file:"worksheets/g4-ch8-weigh-it-pour-it-ws4.pdf", pages:2}
+    {n:1, sub:"Length — units, conversions, comparing and measuring", file:"sheet-g4-ch8-measurement-ws1.html", pages:2},
+    {n:2, sub:"Mass and capacity — units, conversions, estimating and comparing", file:"sheet-g4-ch8-measurement-ws2.html", pages:2},
+    {n:3, sub:"Measurement — choosing units, conversions, estimating and comparing", file:"sheet-g4-ch8-weigh-it-pour-it-ws3.html", pages:2},
+    {n:4, sub:"Measurement — weight and capacity, conversions and word problems", file:"sheet-g4-ch8-weigh-it-pour-it-ws4.html", pages:2}
   ]},
   {ch:9, title:"Equal Groups", topic:"Multiplication and division", sheets:[
-    {n:1, sub:"Multiplication — properties, patterns and word problems", file:"worksheets/g4-ch9-equal-groups-ws1.pdf", pages:2},
-    {n:2, sub:"Division — equal sharing, division facts and word problems", file:"worksheets/g4-ch9-equal-groups-ws2.pdf", pages:2}
+    {n:1, sub:"Multiplication — properties, patterns and word problems", file:"sheet-g4-ch9-equal-groups-ws1.html", pages:2},
+    {n:2, sub:"Division — equal sharing, division facts and word problems", file:"sheet-g4-ch9-equal-groups-ws2.html", pages:2}
   ]},
   {ch:11, title:"Fun with Symmetry", topic:"Symmetry and patterns", sheets:[
-    {n:1, sub:"Symmetry and patterns — mirror images, lines of symmetry, tessellation and number patterns", file:"worksheets/g4-ch12-symmetry-ws1.pdf", pages:2},
-    {n:2, sub:"Symmetry and patterns — reflections, mirror letters and pattern rules", file:"worksheets/g4-ch11-fun-with-symmetry-ws2.pdf", pages:2}
+    {n:1, sub:"Symmetry and patterns — mirror images, lines of symmetry, tessellation and number patterns", file:"sheet-g4-ch12-symmetry-ws1.html", pages:2},
+    {n:2, sub:"Symmetry and patterns — reflections, mirror letters and pattern rules", file:"sheet-g4-ch11-fun-with-symmetry-ws2.html", pages:2}
   ],
-   activity:{sub:"Mirror, Mirror! and Symmetry Detective — two half-sheets to print, cut and hand out", file:"worksheets/g4-ch12-activity-sheet.pdf", pages:1}},
+   activity:{sub:"Mirror, Mirror! and Symmetry Detective — two half-sheets to print, cut and hand out", file:"sheet-g4-ch12-activity-sheet.html", pages:1}},
   {ch:12, title:"Ticking Clocks and Turning Calendar", topic:"Time", sheets:[
-    {n:1, sub:"Time — 12-hour and 24-hour clocks, duration and timetables", file:"worksheets/g4-ch12-ticking-clocks-ws1.pdf", pages:3},
-    {n:2, sub:"Time — 12-hour and 24-hour clocks, a train timetable and finding a finish time", file:"worksheets/g4-ch12-ticking-clocks-ws2.pdf", pages:2}
+    {n:1, sub:"Time — 12-hour and 24-hour clocks, duration and timetables", file:"sheet-g4-ch12-ticking-clocks-ws1.html", pages:3},
+    {n:2, sub:"Time — 12-hour and 24-hour clocks, a train timetable and finding a finish time", file:"sheet-g4-ch12-ticking-clocks-ws2.html", pages:2}
   ]}
  ],
  "5": [
-  {ch:1, title:"We the Travellers – I", topic:"Large numbers and number lines", sheets:[
-    {n:1, sub:"Numbers — place value, periods, comparing and rounding", file:"worksheets/g5-ch1-we-the-travellers-1-ws1.pdf", pages:3},
-    {n:2, sub:"Numbers — periods, crore and million, and forming numbers", file:"worksheets/g5-ch1-we-the-travellers-1-ws2.pdf", pages:2}
+  {ch:2, title:"Fractions", topic:"Equal parts of a whole, equivalent fractions", sheets:[
+    {label:"Worksheet 2", sub:"Fractions — pictures, parts of a whole and comparing", file:"sheet-g5-ch02-ws2-fractions.html", pages:2}
   ]},
-  {ch:2, title:"Fractions", topic:"Fractions", sheets:[
-    {n:1, sub:"Fractions — number names, equivalent fractions and comparison", file:"worksheets/g5-ch2-fractions-ws1.pdf", pages:2}
+  {ch:7, title:"Shapes and Patterns", topic:"Sides, corners and shapes", sheets:[
+    {label:"Worksheet 1", sub:"Geometry — lines, angles, shapes and their properties", file:"sheet-g5-ch07-ws1-geometry.html", pages:6}
   ]},
-  {ch:4, title:"We the Travellers – II", topic:"Numbers and operations", sheets:[
-    {n:1, sub:"Addition and subtraction — properties, checking answers and word problems", file:"worksheets/g5-ch4-we-the-travellers-2-ws1.pdf", pages:2}
+  {ch:8, title:"Weight and Capacity", topic:"Grams, kilograms, millilitres and litres", sheets:[
+    {label:"Worksheet 1", sub:"Metric measures — units of length, weight and capacity", file:"sheet-g5-ch08-ws1-metric-measures.html", pages:11},
+    {label:"Worksheet 2", sub:"Converting between units — higher to lower and lower to higher", file:"sheet-g5-ch08-ws2-conversions.html", pages:1},
+    {label:"Worksheet 3", sub:"Capacity and length — millilitres, litres and comparing measures", file:"sheet-g5-ch08-ws3-capacity.html", pages:2}
   ]},
-  {ch:10, title:"Symmetrical Designs", topic:"Symmetry and patterns", sheets:[
-    {n:1, sub:"Symmetry and patterns — lines of symmetry, turns and pattern rules", file:"worksheets/g5-ch10-symmetrical-designs-ws1.pdf", pages:3}
+  {ch:10, title:"Symmetrical Designs", topic:"Lines of symmetry, turns and patterns", sheets:[
+    {label:"Worksheet 2", sub:"Symmetry and patterns — reflection, lines of symmetry and pattern rules", file:"sheet-g5-ch10-ws2-symmetry.html", pages:2}
   ]},
   {ch:11, title:"Grandmother's Quilt", topic:"Perimeter and area", sheets:[
-    {n:1, sub:"Perimeter and area — around a shape, area on a grid, and story sums", file:"worksheets/g5-perimeter-area-ws1.pdf", pages:2}
+    {label:"Worksheet 2", sub:"Area and perimeter — rectangles, squares and story sums", file:"sheet-g5-ch11-ws2-area-perimeter.html", pages:3}
   ]},
-  {ch:13, title:"Animal Jumps", topic:"Factors and multiples", sheets:[
-    {n:1, sub:"Factors and multiples — factors, HCF, LCM and word problems", file:"worksheets/g5-ch13-animal-jumps-ws1.pdf", pages:2},
-    {n:2, sub:"Factors and multiples — factors, multiples, HCF and LCM", file:"worksheets/g5-ch13-animal-jumps-ws2.pdf", pages:3}
-  ]},
-  {ch:14, title:"Maps and Locations", topic:"Directions and maps", sheets:[
-    {n:1, sub:"Directions — quarter turns, compass directions, a street map and a grid route", file:"worksheets/g5-ch14-maps-and-locations-ws1.pdf", pages:3}
-  ]},
-  {ch:15, title:"Data Through Pictures", topic:"Data handling", sheets:[
-    {n:1, sub:"Data — bar graphs, a circle graph, tally marks and a pie chart", file:"worksheets/g5-ch15-data-through-pictures-ws1.pdf", pages:3}
+  {ch:12, title:"Racing Seconds", topic:"Seconds, minutes and hours", sheets:[
+    {label:"Worksheet 1", sub:"Time — seconds, minutes, hours, days and conversions", file:"sheet-g5-ch12-ws1-time.html", pages:1}
   ]}
+ ],
+ "2": [
+  {label:"Revision Paper 1", sub:"Numbers, solids, subtraction, money, patterns, time and calendar", covers:"Covers chapters 2, 3, 6, 9, 10 and 11", file:"sheet-g2-revision-paper-1.html", pages:7},
+  {label:"Revision Paper 2", sub:"Numbers, solids, addition and subtraction, money, patterns and time", covers:"Covers chapters 2, 3, 6, 9 and 10", file:"sheet-g2-revision-paper-2.html", pages:4},
+  {label:"Revision Paper 3", sub:"Numbers up to 1000, addition and subtraction, multiplication and measurement", covers:"Covers chapters 3, 6, 7 and 8", file:"sheet-g2-revision-paper-3.html", pages:6}
+ ]
+};
+const REVDATA = {
+ "1": [
+  {label:"Revision Paper 1", sub:"Numbers up to 100, addition and subtraction, money, time and patterns", covers:"Covers chapters 5, 6, 8, 9, 10 and 12", file:"sheet-g1-revision-paper-1.html", pages:6},
+  {label:"Revision Paper 2", sub:"Numbers up to 100, addition and subtraction, and patterns", covers:"Covers chapters 5, 6, 8 and 9", file:"sheet-g1-revision-paper-2.html", pages:5}
+ ],
+ "2": [
+  {label:"Revision Paper 1", sub:"Numbers, solids, subtraction, money, patterns, time and calendar", covers:"Covers chapters 2, 3, 6, 9, 10 and 11", file:"sheet-g2-revision-paper-1.html", pages:7},
+  {label:"Revision Paper 2", sub:"Numbers, solids, addition and subtraction, money, patterns and time", covers:"Covers chapters 2, 3, 6, 9 and 10", file:"sheet-g2-revision-paper-2.html", pages:4},
+  {label:"Revision Paper 3", sub:"Numbers up to 1000, addition and subtraction, multiplication and measurement", covers:"Covers chapters 3, 6, 7 and 8", file:"sheet-g2-revision-paper-3.html", pages:6}
+ ],
+ "3": [],
+ "4": [
+  {label:"Revision Paper 1", sub:"Numbers, shapes, fractions, measurement, time and data", covers:"Whole-book revision", file:"sheet-g4-revision-paper-1.html", pages:4}
+ ],
+ "5": [
+  {label:"Revision Paper 1", sub:"Money, fractions, decimals, measures, geometry and time", covers:"Whole-book revision", file:"sheet-g5-revision-paper-1.html", pages:5}
  ]
 };
 const BONUSDATA = {
@@ -210,13 +262,14 @@ const BONUSDATA = {
  "2": [],
  "3": [],
  "4": [
-  {n:1, sub:"Decimals — place value, writing decimals and comparing", file:"worksheets/g4-bonus-decimals-ws1.pdf", pages:2},
-  {n:2, sub:"Decimals — place value, hundredths and missing numbers", file:"worksheets/g4-bonus-decimals-ws2.pdf", pages:3},
-  {n:1, sub:"Geometry — points, rays, line segments and angles", file:"worksheets/g4-bonus-geometry-ws1.pdf", pages:2, tag:"Geometry"},
-  {n:2, sub:"Geometry — lines, opposite rays, line segments and angles", file:"worksheets/g4-bonus-geometry-ws2.pdf", pages:2, tag:"Geometry"}
+  {n:1, sub:"Decimals — place value, writing decimals and comparing", file:"sheet-g4-bonus-decimals-ws1.html", pages:2},
+  {n:2, sub:"Decimals — place value, hundredths and missing numbers", file:"sheet-g4-bonus-decimals-ws2.html", pages:3},
+  {n:1, sub:"Geometry — points, rays, line segments and angles", file:"sheet-g4-bonus-geometry-ws1.html", pages:2, tag:"Geometry"},
+  {n:2, sub:"Geometry — lines, opposite rays, line segments and angles", file:"sheet-g4-bonus-geometry-ws2.html", pages:2, tag:"Geometry"}
  ],
  "5": [
-  {n:1, sub:"Money — cost price, selling price, profit and loss", file:"worksheets/g5-bonus-money-ws1.pdf", pages:2}
+  {n:1, sub:"Money — cost price, selling price, profit and loss", file:"sheet-g5-bonus-money-ws1.html", pages:2}
+
  ]
 };
 const GRADE_BOOK = {"1":"Joyful Mathematics (Class 1)","2":"Joyful Mathematics (Class 2)","3":"Maths Mela (Class 3)","4":"Maths Mela (Class 4)","5":"Maths Mela (Class 5)"};
@@ -234,12 +287,12 @@ function render(){
   const list = WSDATA[current] || [];
   let html = `<h2>Grade ${current} worksheets</h2><p class="note">${GRADE_BOOK[current]} &middot; chapter numbers and names follow the NCERT book</p>`;
   if(!list.length){
-    html += `<p class="note">The worksheets for Grade ${current} are being added. Grades 4 and 5 are ready now.</p>`;
+    html += `<p class="note">The worksheets for Grade ${current} are being added.</p>`;
   }
   list.forEach(c => {
     html += `<div class="wsch" id="ch${c.ch}"><div class="wsch-head"><span class="num">${c.ch}</span><div><b>${c.title}</b><span class="topic">${c.topic}</span></div></div>`;
     c.sheets.forEach(s => {
-      html += `<div class="wsitem"><div class="wstitle"><b class="wsn">Worksheet ${s.n}</b><span class="wssub">${s.sub}</span><span class="wsmeta">${s.pages} page${s.pages>1?'s':''} &middot; black and white &middot; answers not given</span></div>
+      html += `<div class="wsitem"><div class="wstitle"><b class="wsn">${s.label || ("Worksheet " + s.n)}</b><span class="wssub">${s.sub}</span><span class="wsmeta">${s.pages} page${s.pages>1?'s':''} &middot; black and white &middot; answers not given</span></div>
         <a class="wsbtn" href="/${s.file}" target="_blank" rel="noopener">Open worksheet</a></div>`;
     });
     if(c.activity){
@@ -248,10 +301,20 @@ function render(){
     }
     html += `</div>`;
   });
+  const rev = REVDATA[current] || [];
+  if(rev.length){
+    html += `<div class="wsch bonus" id="revision"><div class="wsch-head"><span class="num">R</span><div><b>Revision Papers</b><span class="topic">Whole-term revision</span></div></div>
+      <span class="note-line">Each paper covers more than one chapter. The chapters it covers are listed under it.</span>`;
+    rev.forEach(s => {
+      html += `<div class="wsitem"><div class="wstitle"><b class="wsn">${s.label}</b><span class="wssub">${s.sub}</span><span class="wsmeta">${s.covers} &middot; ${s.pages} pages &middot; black and white &middot; answers not given</span></div>
+        <a class="wsbtn" href="/${s.file}" target="_blank" rel="noopener">Open worksheet</a></div>`;
+    });
+    html += `</div>`;
+  }
   const bonus = BONUSDATA[current] || [];
   if(bonus.length){
     html += `<div class="wsch bonus" id="bonus"><div class="wsch-head"><span class="num">★</span><div><b>Bonus Box</b><span class="topic">Extra practice</span></div></div>
-      <span class="note-line">These sheets are extra practice. They are not part of the NCERT chapter for this class.</span>`;
+      <span class="note-line">These sheets are extra practice. They are not part of the NCERT chapter for this class. The Grade 5 decimals worksheet now sits under <a href="/beyond-the-book.html" style="color:#18345b;font-weight:700">Beyond the Book</a>.</span>`;
     bonus.forEach(s => {
       const lbl = s.tag ? `${s.tag} worksheet ${s.n}` : `Worksheet ${s.n}`;
       html += `<div class="wsitem"><div class="wstitle"><b class="wsn">${lbl}</b><span class="wssub">${s.sub}</span><span class="wsmeta">${s.pages} page${s.pages>1?'s':''} &middot; black and white &middot; answers not given</span></div>
@@ -265,7 +328,7 @@ function render(){
 function go(){
   renderTabs(); render();
   const hash = location.hash.replace('#','');
-  if(hash && /^ch\d+$/.test(hash)){
+  if(hash && /^(ch\d+|revision)$/.test(hash)){
     const el = document.getElementById(hash);
     if(el) el.scrollIntoView({behavior:'smooth', block:'start'});
   }
