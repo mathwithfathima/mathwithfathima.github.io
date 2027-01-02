@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Small tools | NCERT Maths with Fathima</title>
+<meta name="description" content="A fraction calculator, a number checker, a percentage and average calculator, and a printable times-table grid. Free, no sign-in.">
+<meta name="theme-color" content="#17365D">
+<link rel="icon" type="image/png" href="assets/logo-navy-header.png">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Skip to content</a>
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="index.html">
+      <img src="assets/logo-navy-header.png" alt="NCERT Maths with Fathima">
+      <span class="brand-text"><b>NCERT Maths</b><span>with Fathima</span></span>
+    </a>
+    <nav class="nav" aria-label="Main"><a href="home.html">Home</a><a href="primary.html">Primary 1–5</a><a href="middle.html">Middle 6–8</a><a href="high.html">High School 9–12</a><a href="topics.html" class="more-link">Find a concept</a><a href="tools.html" aria-current="page" class="more-link">Tools</a><a href="curriculum.html" class="more-link">Curriculum</a><a href="teachers.html" class="more-link">Teachers</a><a href="parents.html" class="more-link">Parents</a><a href="about.html" class="more-link">About</a></nav>
+  </div>
+</header>
+<div class="legend"><div class="wrap">
+  <span><span class="tag tag-work">Working</span> usable today</span>
+  <span><span class="tag tag-plan">Planned</span> not built yet</span>
+</div></div>
+<main id="page">
+
+<section class="hero"><div class="wrap">
+  <span class="eyebrow"><span class="dot"></span> Small tools</span>
+  <h1 style="font-size:clamp(1.7rem,4.6vw,2.6rem)">Four small tools that work</h1>
+  <p class="lede">No sign-in, no download, nothing sent anywhere. Each one runs inside this page on your own device.</p>
+</div></section>
+
+<section><div class="wrap"><div class="panel">
+  <h3>1. Fraction calculator</h3>
+  <p class="hint">Add, subtract, multiply or divide two fractions. The answer is exact, and the working is shown.</p>
+  <div class="controls">
+    <label class="field"><span>First fraction</span>
+      <span style="display:flex;gap:6px;align-items:center"><input type="number" id="ca" value="2" min="0" max="99" style="width:5rem"><b>/</b><input type="number" id="cb" value="3" min="1" max="99" style="width:5rem"></span></label>
+    <label class="field"><span>Operation</span><select id="cop"><option value="+">+</option><option value="-">−</option><option value="×">×</option><option value="÷">÷</option></select></label>
+    <label class="field"><span>Second fraction</span>
+      <span style="display:flex;gap:6px;align-items:center"><input type="number" id="cc" value="1" min="0" max="99" style="width:5rem"><b>/</b><input type="number" id="cd" value="4" min="1" max="99" style="width:5rem"></span></label>
+  </div>
+  <div class="steps" id="cout"></div>
+</div></div></section>
+
+<section><div class="wrap"><div class="panel">
+  <h3>2. Number checker</h3>
+  <p class="hint">Type a whole number and see its factors, whether it is prime, and its square and cube.</p>
+  <div class="controls">
+    <label class="field"><span>Number</span><input type="number" id="nn" value="84" min="1" max="100000" inputmode="numeric"></label>
+  </div>
+  <div class="steps" id="nout"></div>
+</div></div></section>
+
+<section><div class="wrap"><div class="grid g2">
+  <div class="panel">
+    <h3>3. Percentage of a number</h3>
+    <p class="hint">What is <i>p</i> per cent of <i>n</i>?</p>
+    <div class="controls">
+      <label class="field"><span>Per cent</span><input type="number" id="pp" value="20" min="0" max="1000" step="0.1" style="width:6rem"></label>
+      <label class="field"><span>Of</span><input type="number" id="pn" value="450" min="0" step="0.01" style="width:7rem"></label>
+    </div>
+    <div class="steps" id="pout"></div>
+  </div>
+  <div class="panel">
+    <h3>4. Average of a list</h3>
+    <p class="hint">Type numbers separated by commas.</p>
+    <label class="field" style="width:100%"><span>Numbers</span><input type="text" id="av" value="12, 15, 18, 15" style="width:100%"></label>
+    <div class="steps" id="aout"></div>
+  </div>
+</div></section>
+
+<section><div class="wrap"><div class="panel" id="grid">
+  <h3>5. Times-table grid</h3>
+  <p class="hint">Choose the size, then print it. Useful as a desk sheet or a wall chart.</p>
+  <div class="controls">
+    <label class="field"><span>Tables up to</span><select id="gsize"><option>5</option><option>6</option><option>7</option><option>8</option><option selected>10</option><option>12</option></select></label>
+    <button class="btn no-print" data-print="#grid">Print the grid</button>
+  </div>
+  <div id="gout" style="overflow-x:auto"></div>
+</div></div></section>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  function $(id) { return document.getElementById(id); }
+  function int(id, lo, hi, def) {
+    var v = parseInt($(id).value, 10);
+    if (isNaN(v)) v = def;
+    return Math.min(hi, Math.max(lo, v));
+  }
+  function dec(id, def) {
+    var v = parseFloat($(id).value);
+    return isNaN(v) ? def : v;
+  }
+
+  function fraction() {
+    var a = int('ca', 0, 99, 2), b = int('cb', 1, 99, 3),
+        c = int('cc', 0, 99, 1), d = int('cd', 1, 99, 4), op = $('cop').value;
+    var n, den, steps = '<ol>';
+    if (op === '+') { n = a * d + c * b; den = b * d; }
+    else if (op === '-') { n = a * d - c * b; den = b * d; }
+    else if (op === '×') { n = a * c; den = b * d; }
+    else {
+      if (c === 0) { $('cout').innerHTML = 'You cannot divide by 0/' + d + ', because that is zero.'; return; }
+      n = a * d; den = b * c;
+    }
+    if (den < 0) { n = -n; den = -den; }
+    var g = MWF.gcd(n, den), sn = n / g, sd = den / g;
+    steps += '<li>' + a + '/' + b + ' ' + op + ' ' + c + '/' + d + '</li>';
+    if (op === '+' || op === '-') {
+      steps += '<li>Put both over ' + (b * d) + ': ' + (a * d) + '/' + (b * d) + ' ' + op + ' ' + (c * b) + '/' + (b * d) + '</li>';
+    }
+    steps += '<li>That gives ' + n + '/' + den + '</li>';
+    if (g > 1) steps += '<li>Divide the top and bottom by ' + g + ': ' + sn + '/' + sd + '</li>';
+    steps += '</ol>';
+    var mixed = Math.abs(sn) > sd ? '<p>As a mixed number: ' + MWF.mixed(sn, sd) + '</p>' : '';
+    var decimal = '<p>As a decimal: ' + (Math.round(sn / sd * 10000) / 10000) + '</p>';
+    $('cout').innerHTML = '<b>Answer: ' + (sd === 1 ? sn : sn + '/' + sd) + '</b>' + steps + mixed + decimal;
+  }
+
+  function number() {
+    var n = int('nn', 1, 100000, 84), i, facts = [], prime = n > 1;
+    for (i = 2; i * i <= n; i++) { if (n % i === 0) { prime = false; break; } }
+    if (n === 1) prime = false;
+    for (i = 1; i * i <= n && facts.length < 40; i++) {
+      if (n % i === 0) { facts.push(i); if (i !== n / i) facts.push(n / i); }
+    }
+    facts.sort(function (x, y) { return x - y; });
+    var root = Math.sqrt(n), cube = Math.cbrt(n);
+    var out = '<p style="font-size:1.1rem"><b>' + n + '</b> is ' + (prime ? '<b>prime</b>' : '<b>composite</b>') +
+      ', ' + (n % 2 === 0 ? 'even' : 'odd') + '.</p>';
+    out += '<p>Factors: ' + facts.join(', ') + '</p>';
+    out += '<p>Square: ' + (n * n) + (Math.abs(root - Math.round(root)) < 1e-9 ? ' — and ' + n + ' is a perfect square (' + Math.round(root) + '²)' : '') + '</p>';
+    out += '<p>Cube: ' + (n * n * n) + (Math.abs(cube - Math.round(cube)) < 1e-9 ? ' — and ' + n + ' is a perfect cube (' + Math.round(cube) + '³)' : '') + '</p>';
+    $('nout').innerHTML = out;
+  }
+
+  function percent() {
+    var p = dec('pp', 20), n = dec('pn', 450);
+    $('pout').innerHTML = '<b>' + p + '% of ' + n + ' = ' + (Math.round(p * n / 100 * 1000) / 1000) + '</b>' +
+      '<p>Working: ' + p + ' ÷ 100 × ' + n + '</p>';
+  }
+
+  function average() {
+    var raw = $('av').value.split(/[, ]+/).filter(function (t) { return t !== ''; });
+    var nums = raw.map(parseFloat).filter(function (v) { return !isNaN(v); });
+    if (!nums.length) { $('aout').innerHTML = 'Type some numbers, separated by commas.'; return; }
+    var sum = nums.reduce(function (a, b) { return a + b; }, 0);
+    var avg = sum / nums.length;
+    var sorted = nums.slice().sort(function (a, b) { return a - b; });
+    var med = sorted.length % 2 ? sorted[(sorted.length - 1) / 2] : (sorted[sorted.length / 2 - 1] + sorted[sorted.length / 2]) / 2;
+    $('aout').innerHTML = '<b>Average = ' + (Math.round(avg * 1000) / 1000) + '</b>' +
+      '<p>Sum ' + sum + ' ÷ ' + nums.length + ' numbers</p>' +
+      '<p>Smallest ' + sorted[0] + ', largest ' + sorted[sorted.length - 1] + ', middle value ' + med + '</p>';
+  }
+
+  function grid() {
+    var n = parseInt($('gsize').value, 10), i, j, html = '<table class="data" style="text-align:center"><tr><th>×</th>';
+    for (j = 1; j <= n; j++) html += '<th>' + j + '</th>';
+    html += '</tr>';
+    for (i = 1; i <= n; i++) {
+      html += '<tr><th>' + i + '</th>';
+      for (j = 1; j <= n; j++) html += '<td>' + (i * j) + '</td>';
+      html += '</tr>';
+    }
+    $('gout').innerHTML = html + '</table>';
+    $('gout').querySelectorAll('td,th').forEach(function (c) { c.style.padding = '5px 6px'; c.style.fontSize = '.82rem'; });
+  }
+
+  ['ca', 'cb', 'cc', 'cd', 'cop'].forEach(function (id) { $(id).addEventListener('input', fraction); $(id).addEventListener('change', fraction); });
+  $('nn').addEventListener('input', number);
+  ['pp', 'pn'].forEach(function (id) { $(id).addEventListener('input', percent); });
+  $('av').addEventListener('input', average);
+  $('gsize').addEventListener('change', grid);
+  fraction(); number(); percent(); average(); grid();
+});
+</script>
+
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <img src="assets/logo-navy-header.png" alt="" style="height:56px;width:auto;margin-bottom:8px">
+        <h4>NCERT Maths with Fathima</h4>
+        <p style="margin:.2em 0">Free mathematics for Grades 6 to 12. Founded by Ibrahim Fathima, mathematics educator, Chennai, India.</p>
+      </div>
+      <div><h4>Learn</h4><ul><li><a href="home.html">Home</a></li><li><a href="primary.html">Primary 1–5</a></li><li><a href="middle.html">Middle 6–8</a></li><li><a href="high.html">High School 9–12</a></li><li><a href="topics.html">Find a concept</a></li></ul></div>
+      <div><h4>More</h4><ul><li><a href="tools.html">Tools</a></li><li><a href="curriculum.html">Curriculum</a></li><li><a href="teachers.html">Teachers</a></li><li><a href="parents.html">Parents</a></li><li><a href="about.html">About</a></li>
+        <li><a href="https://mathwithfathima.github.io/" target="_blank" rel="noopener">Math with Fathima (Grades 1–5) ↗</a></li></ul></div>
+    </div>
+    <p class="fine">A working prototype. Everything marked <b>Planned</b> is a description of what is to be built, not a finished page.
+    No registration, no fees, no personal details collected, no advertising. This site carries no school name.</p>
+  </div>
+</footer>
+</body>
+</html>

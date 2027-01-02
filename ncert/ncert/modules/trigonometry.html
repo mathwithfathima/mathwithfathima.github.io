@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Trigonometry — demonstration module | NCERT Maths with Fathima</title>
+<meta name="description" content="A working trigonometry module from the NCERT Class 10 chapter: a live right triangle, ratios, special angles, quiz and certificate.">
+<meta name="theme-color" content="#17365D">
+<link rel="icon" type="image/png" href="../assets/logo-navy-header.png">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Skip to content</a>
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="../index.html">
+      <img src="../assets/logo-navy-header.png" alt="NCERT Maths with Fathima">
+      <span class="brand-text"><b>NCERT Maths</b><span>with Fathima</span></span>
+    </a>
+    <nav class="nav" aria-label="Main"><a href="../home.html">Home</a><a href="../primary.html">Primary 1–5</a><a href="../middle.html">Middle 6–8</a><a href="../high.html">High School 9–12</a><a href="../topics.html" class="more-link">Find a concept</a><a href="../tools.html" class="more-link">Tools</a><a href="../curriculum.html" class="more-link">Curriculum</a><a href="../teachers.html" class="more-link">Teachers</a><a href="../parents.html" class="more-link">Parents</a><a href="../about.html" class="more-link">About</a></nav>
+  </div>
+</header>
+<div class="legend"><div class="wrap">
+  <span><span class="tag tag-work">Working</span> usable today</span>
+  <span><span class="tag tag-plan">Planned</span> not built yet</span>
+</div></div>
+<main id="page">
+<div id="certificate" class="hidden"></div>
+
+<section class="hero"><div class="wrap">
+  <span class="eyebrow"><span class="dot"></span> Trigonometry · Grade 10</span>
+  <span class="tag tag-work">Working</span> <span class="tag tag-review">Needs her review</span>
+  <h1 style="font-size:clamp(1.7rem,4.6vw,2.6rem)">Trigonometry, from one triangle</h1>
+  <p class="lede">Every trigonometric ratio comes from a right triangle: the same angle always gives the same ratio, whatever the size of the triangle.
+  Change the angle below and watch the three ratios move.</p>
+  <p class="note" style="max-width:70ch"><b>Please read this before you use it in a class.</b> Trigonometry is above the grades she teaches.
+  This module was built from the NCERT Class 10 chapter so the mathematics is correct, but she has not checked it yet.
+  Until she does, treat it as a demonstration.</p>
+  <div class="jump no-print">
+    <a href="#ratios">1 The three ratios</a><a href="#special">2 Special angles</a><a href="#side">3 Find a side</a>
+    <a href="#identity">4 sin² + cos²</a><a href="#reason">5 Reasoning</a><a href="#quiz">6 Quiz</a><a href="#worksheet">7 Printable</a>
+  </div>
+</div></section>
+
+<section id="ratios"><div class="wrap"><div class="panel">
+  <h3>1. The three ratios</h3>
+  <p class="hint">In a right triangle, the side across from the angle is the <b>opposite</b>. The side beside it, not the longest side, is the <b>adjacent</b>. The longest side is the <b>hypotenuse</b>.
+  Here the hypotenuse is kept at 1, so the opposite side equals sin θ and the adjacent side equals cos θ.</p>
+  <div class="controls">
+    <label class="field" style="flex:1 1 260px"><span>Angle θ = <b id="ang-val">35</b>°</span>
+      <input type="range" id="ang" min="10" max="80" value="35" step="1"></label>
+  </div>
+  <div class="scale-row" style="align-items:flex-start">
+    <div class="triwrap"><div id="tri"></div></div>
+    <div class="steps" style="flex:1 1 260px;margin-top:0" id="ratio-out"></div>
+  </div>
+  <table class="data" style="margin-top:14px">
+    <tr><th style="width:24%">Ratio</th><th style="width:44%">Definition</th><th>Value at this angle</th></tr>
+    <tr><td>sin θ</td><td>opposite ÷ hypotenuse</td><td id="r-sin"></td></tr>
+    <tr><td>cos θ</td><td>adjacent ÷ hypotenuse</td><td id="r-cos"></td></tr>
+    <tr><td>tan θ</td><td>opposite ÷ adjacent</td><td id="r-tan"></td></tr>
+  </table>
+</div></div></section>
+
+<section id="special"><div class="wrap"><div class="panel">
+  <h3>2. The special angles</h3>
+  <p class="hint">These five values are worth knowing by heart. Every other value in school trigonometry comes from them or from a calculator.</p>
+  <table class="data">
+    <tr><th>θ</th><th>sin θ</th><th>cos θ</th><th>tan θ</th></tr>
+    <tr><td>0°</td><td>0</td><td>1</td><td>0</td></tr>
+    <tr><td>30°</td><td>1/2</td><td>√3/2</td><td>1/√3</td></tr>
+    <tr><td>45°</td><td>1/√2</td><td>1/√2</td><td>1</td></tr>
+    <tr><td>60°</td><td>√3/2</td><td>1/2</td><td>√3</td></tr>
+    <tr><td>90°</td><td>1</td><td>0</td><td>not defined</td></tr>
+  </table>
+  <p class="hint" style="margin-top:10px">tan 90° is not defined because tan θ = opposite ÷ adjacent, and at 90° the adjacent side has length 0. Division by zero has no answer.</p>
+</div></div></section>
+
+<section id="side"><div class="wrap"><div class="panel">
+  <h3>3. Find a side</h3>
+  <p class="hint">One angle and one side are enough to find the other two. Choose what you already know.</p>
+  <div class="controls">
+    <label class="field"><span>Angle θ (degrees)</span><input type="number" id="sd-ang" value="30" min="1" max="89" inputmode="numeric"></label>
+    <label class="field"><span>What you know</span><select id="sd-what">
+      <option value="hyp">the hypotenuse</option><option value="opp">the opposite side</option><option value="adj">the adjacent side</option></select></label>
+    <label class="field"><span>Its length</span><input type="number" id="sd-len" value="10" min="0.1" max="1000" step="0.1" inputmode="decimal"></label>
+  </div>
+  <div class="steps" id="sd-out"></div>
+</div></div></section>
+
+<section id="identity"><div class="wrap"><div class="panel">
+  <h3>4. sin²θ + cos²θ = 1</h3>
+  <p class="hint">Square each ratio, add them, and you always get 1. Move the slider and watch the sum stay at 1.</p>
+  <div class="controls">
+    <label class="field" style="flex:1 1 260px"><span>Angle θ = <b id="id-val">40</b>°</span>
+      <input type="range" id="id-ang" min="0" max="90" value="40" step="1"></label>
+  </div>
+  <table class="data">
+    <tr><th>sin θ</th><th>cos θ</th><th>sin²θ</th><th>cos²θ</th><th>Sum</th></tr>
+    <tr><td id="i-s"></td><td id="i-c"></td><td id="i-s2"></td><td id="i-c2"></td><td id="i-sum"></td></tr>
+  </table>
+  <div class="steps" id="i-out"></div>
+</div></div></section>
+
+<section id="reason"><div class="wrap">
+  <div class="sec-head"><h2>5. Reasoning questions</h2><p>Think first, then open the answer.</p></div>
+  <div class="panel">
+    <p><b>1.</b> Why is tan 90° not defined?</p>
+    <div class="answer-box"><button class="reveal-btn" data-reveal="#ta1" aria-expanded="false">Show the answer</button>
+      <div class="answer" id="ta1">tan θ = opposite ÷ adjacent. As the angle grows towards 90°, the adjacent side shrinks towards 0, so you would be dividing by zero. That has no value.</div></div>
+    <hr style="border:0;border-top:1px solid #D9E4F1;margin:16px 0">
+    <p><b>2.</b> A ladder leans at 60° to the ground and its foot is 2 m from the wall. How long is the ladder?</p>
+    <div class="answer-box"><button class="reveal-btn" data-reveal="#ta2" aria-expanded="false">Show the answer</button>
+      <div class="answer" id="ta2">cos 60° = adjacent ÷ hypotenuse = 2 ÷ L. Since cos 60° = 1/2, L = 2 ÷ (1/2) = 4 m.</div></div>
+    <hr style="border:0;border-top:1px solid #D9E4F1;margin:16px 0">
+    <p><b>3.</b> If sin θ = 0.6, what is cos θ?</p>
+    <div class="answer-box"><button class="reveal-btn" data-reveal="#ta3" aria-expanded="false">Show the answer</button>
+      <div class="answer" id="ta3">sin²θ + cos²θ = 1, so cos²θ = 1 − 0.36 = 0.64, and cos θ = 0.8. (The triangle is 3-4-5.)</div></div>
+    <hr style="border:0;border-top:1px solid #D9E4F1;margin:16px 0">
+    <p><b>4.</b> Can sin θ ever be greater than 1?</p>
+    <div class="answer-box"><button class="reveal-btn" data-reveal="#ta4" aria-expanded="false">Show the answer</button>
+      <div class="answer" id="ta4">No. sin θ = opposite ÷ hypotenuse, and the hypotenuse is always the longest side, so the ratio is at most 1.</div></div>
+    <hr style="border:0;border-top:1px solid #D9E4F1;margin:16px 0">
+    <p><b>5.</b> In a right triangle, can the hypotenuse be shorter than one of the other sides?</p>
+    <div class="answer-box"><button class="reveal-btn" data-reveal="#ta5" aria-expanded="false">Show the answer</button>
+      <div class="answer" id="ta5">No. The hypotenuse is opposite the right angle, which is the largest angle, and the longest side is always opposite the largest angle.</div></div>
+  </div>
+</div></section>
+
+<section id="quiz"><div class="wrap">
+  <div class="sec-head"><h2>6. Quiz</h2><p>Two levels. A right answer is praised, a wrong one tells you why and moves on. It ends with a certificate carrying the child's name.</p></div>
+  <div id="quiz-mount"></div>
+</div></section>
+
+<section id="worksheet"><div class="wrap"><div class="panel">
+  <h3>7. Printable practice</h3>
+  <p class="hint">Print the questions for the class. The answer key starts on a new page.</p>
+  <button class="btn no-print" data-print="#worksheet">Print the worksheet</button>
+  <div class="worksheet" style="margin-top:14px">
+    <h4 style="color:#17365D;margin:.4em 0">Trigonometry — practice sheet</h4>
+    <p style="color:#57677F;font-size:.9rem;margin:.2em 0 10px">Name: ______________________  Date: ____________</p>
+    <div class="q"><b>1.</b> In a right triangle, write sin θ, cos θ and tan θ in terms of the opposite, the adjacent and the hypotenuse.</div>
+    <div class="q"><b>2.</b> Write the values of sin 45°, cos 45° and tan 45°.</div>
+    <div class="q"><b>3.</b> Write the values of sin 60° and cos 30°.</div>
+    <div class="q"><b>4.</b> In a right triangle, the opposite side is 8 and the hypotenuse is 17. Find sin θ and the adjacent side.</div>
+    <div class="q"><b>5.</b> A tree casts a shadow 10 m long when the sun's rays make 45° with the ground. How tall is the tree?</div>
+    <div class="q"><b>6.</b> If tan θ = 3/4 and the adjacent side is 8, find the opposite side.</div>
+    <div class="q"><b>7.</b> Show that sin²30° + cos²30° = 1.</div>
+    <div class="q"><b>8.</b> A ladder 5 m long reaches 3 m up a wall. Find sin θ, where θ is the angle between the ladder and the ground.</div>
+    <div class="q"><b>9.</b> Why is tan 90° not defined?</div>
+    <div class="q"><b>10.</b> In a right triangle the hypotenuse is 13 and one side is 5. Find the third side and the sine of the angle opposite the side of 5.</div>
+    <div class="keybox">
+      <h4 style="color:#17365D;margin:.4em 0">Answer key — for the teacher</h4>
+      <div class="q"><b>1.</b> sin θ = opposite/hypotenuse, cos θ = adjacent/hypotenuse, tan θ = opposite/adjacent.</div>
+      <div class="q"><b>2.</b> sin 45° = 1/√2, cos 45° = 1/√2, tan 45° = 1.</div>
+      <div class="q"><b>3.</b> sin 60° = √3/2, cos 30° = √3/2.</div>
+      <div class="q"><b>4.</b> sin θ = 8/17. Adjacent = √(17² − 8²) = √(289 − 64) = √225 = 15.</div>
+      <div class="q"><b>5.</b> tan 45° = height ÷ 10, and tan 45° = 1, so the height is 10 m.</div>
+      <div class="q"><b>6.</b> opposite = tan θ × adjacent = (3/4) × 8 = 6.</div>
+      <div class="q"><b>7.</b> (1/2)² + (√3/2)² = 1/4 + 3/4 = 1.</div>
+      <div class="q"><b>8.</b> sin θ = opposite/hypotenuse = 3/5.</div>
+      <div class="q"><b>9.</b> Because tan θ = opposite/adjacent and at 90° the adjacent side is 0, so it would mean dividing by zero.</div>
+      <div class="q"><b>10.</b> Third side = √(13² − 5²) = √(169 − 25) = √144 = 12. sin θ = 5/13.</div>
+    </div>
+  </div>
+</div></div></section>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  function $(id) { return document.getElementById(id); }
+  function num(id, lo, hi, def) {
+    var v = parseFloat($(id).value);
+    if (isNaN(v)) v = def;
+    return Math.min(hi, Math.max(lo, v));
+  }
+  function d4(v) { return (Math.round(v * 10000) / 10000).toString(); }
+
+  /* 1 live triangle */
+  function triangle() {
+    var deg = num('ang', 10, 80, 35), rad = deg * Math.PI / 180;
+    var s = Math.sin(rad), c = Math.cos(rad), S = 190;
+    var Ax = 58, Cy = 24, By = Cy + s * S, Bx = Ax + c * S;
+    $('ang-val').textContent = deg;
+    $('tri').innerHTML =
+      '<svg viewBox="0 0 320 ' + (By + 44) + '" width="100%" style="display:block" role="img" aria-label="Right triangle with angle theta ' + deg + ' degrees">' +
+      '<polygon points="' + Bx + ',' + By + ' ' + Ax + ',' + By + ' ' + Ax + ',' + Cy + '" fill="#EAF2FC" stroke="#17365D" stroke-width="2.5"/>' +
+      '<rect x="' + Ax + '" y="' + (By - 15) + '" width="15" height="15" fill="none" stroke="#17365D" stroke-width="1.6"/>' +
+      '<path d="M ' + (Bx - 34) + ' ' + By + ' A 34 34 0 0 0 ' + (Bx - 34 * c) + ' ' + (By - 34 * s) + '" fill="none" stroke="#2878C8" stroke-width="2"/>' +
+      '<text x="' + (Bx - 60) + '" y="' + (By - 6) + '" font-size="13" fill="#2878C8" font-weight="bold">' + deg + '°</text>' +
+      '<text x="' + (Ax + 10) + '" y="' + ((Cy + By) / 2 + 5) + '" font-size="12" fill="#17365D">opposite</text>' +
+      '<text x="' + ((Ax + Bx) / 2 - 24) + '" y="' + (By + 20) + '" font-size="12" fill="#17365D">adjacent</text>' +
+      '<text x="' + ((Bx + Ax) / 2 + 8) + '" y="' + ((By + Cy) / 2 - 4) + '" font-size="12" fill="#17365D">hypotenuse</text>' +
+      '</svg>';
+    $('r-sin').textContent = d4(s);
+    $('r-cos').textContent = d4(c);
+    $('r-tan').textContent = d4(s / c);
+    $('ratio-out').innerHTML = '<b>At θ = ' + deg + '°</b>, with the hypotenuse at 1:' +
+      '<ul style="margin:.4em 0 0 1.1em;padding:0">' +
+      '<li>opposite = sin θ = <b>' + d4(s) + '</b></li>' +
+      '<li>adjacent = cos θ = <b>' + d4(c) + '</b></li>' +
+      '<li>tan θ = opposite ÷ adjacent = ' + d4(s) + ' ÷ ' + d4(c) + ' = <b>' + d4(s / c) + '</b></li></ul>' +
+      '<p style="margin:.6em 0 0">Make the triangle twice as big and every side doubles, but these three ratios stay exactly the same.</p>';
+  }
+  $('ang').addEventListener('input', triangle);
+
+  /* 3 find a side */
+  function side() {
+    var deg = num('sd-ang', 1, 89, 30), rad = deg * Math.PI / 180;
+    var s = Math.sin(rad), c = Math.cos(rad), t = s / c;
+    var what = $('sd-what').value, len = num('sd-len', 0.1, 1000, 10);
+    var hyp, opp, adj, out = '<ol>';
+    if (what === 'hyp') {
+      hyp = len; opp = len * s; adj = len * c;
+      out += '<li>You know the hypotenuse. sin θ = opposite ÷ hypotenuse, so opposite = ' + len + ' × sin ' + deg + '° = <b>' + d4(opp) + '</b>.</li>';
+      out += '<li>cos θ = adjacent ÷ hypotenuse, so adjacent = ' + len + ' × cos ' + deg + '° = <b>' + d4(adj) + '</b>.</li>';
+    } else if (what === 'opp') {
+      opp = len; hyp = len / s; adj = len / t;
+      out += '<li>You know the opposite side. sin θ = opposite ÷ hypotenuse, so hypotenuse = ' + len + ' ÷ sin ' + deg + '° = <b>' + d4(hyp) + '</b>.</li>';
+      out += '<li>tan θ = opposite ÷ adjacent, so adjacent = ' + len + ' ÷ tan ' + deg + '° = <b>' + d4(adj) + '</b>.</li>';
+    } else {
+      adj = len; hyp = len / c; opp = len * t;
+      out += '<li>You know the adjacent side. cos θ = adjacent ÷ hypotenuse, so hypotenuse = ' + len + ' ÷ cos ' + deg + '° = <b>' + d4(hyp) + '</b>.</li>';
+      out += '<li>tan θ = opposite ÷ adjacent, so opposite = ' + len + ' × tan ' + deg + '° = <b>' + d4(opp) + '</b>.</li>';
+    }
+    out += '<li>Check with Pythagoras: ' + d4(opp) + '² + ' + d4(adj) + '² = ' + d4(opp * opp + adj * adj) + ', and ' + d4(hyp) + '² = ' + d4(hyp * hyp) + '.</li>';
+    out += '</ol><p>sin θ = ' + d4(s) + ', cos θ = ' + d4(c) + ', tan θ = ' + d4(t) + '.</p>';
+    $('sd-out').innerHTML = out;
+  }
+  ['sd-ang', 'sd-what', 'sd-len'].forEach(function (id) { $(id).addEventListener('input', side); $(id).addEventListener('change', side); });
+
+  /* 4 identity */
+  function identity() {
+    var deg = num('id-ang', 0, 90, 40), rad = deg * Math.PI / 180;
+    var s = Math.sin(rad), c = Math.cos(rad);
+    $('id-val').textContent = deg;
+    $('i-s').textContent = d4(s); $('i-c').textContent = d4(c);
+    $('i-s2').textContent = d4(s * s); $('i-c2').textContent = d4(c * c);
+    $('i-sum').textContent = d4(s * s + c * c);
+    $('i-out').innerHTML = '<b>' + d4(s) + '² + ' + d4(c) + '² = ' + d4(s * s) + ' + ' + d4(c * c) + ' = ' + d4(s * s + c * c) + '</b>' +
+      '<p style="margin:.5em 0 0">The rounded numbers drift in the last decimal place, but the true sum is exactly 1 at every angle. That is the identity sin²θ + cos²θ = 1.</p>';
+  }
+  $('id-ang').addEventListener('input', identity);
+
+  triangle(); side(); identity();
+
+  MWF.quiz({
+    mount: '#quiz-mount', title: 'Trigonometry', count1: 6, count2: 10,
+    questions: [
+      { q: 'In a right triangle, the side opposite the right angle is called the', o: ['adjacent', 'hypotenuse', 'opposite', 'base'], a: 1, why: 'The longest side, across from the right angle, is the hypotenuse.', level: 1 },
+      { q: 'sin θ is which ratio?', o: ['opposite ÷ hypotenuse', 'adjacent ÷ hypotenuse', 'opposite ÷ adjacent', 'hypotenuse ÷ opposite'], a: 0, why: 'sin θ = opposite ÷ hypotenuse.', level: 1 },
+      { q: 'The value of sin 30° is', o: ['1/2', '√3/2', '1/√2', '1'], a: 0, why: 'sin 30° = 1/2.', level: 1 },
+      { q: 'tan θ equals', o: ['sin θ ÷ cos θ', 'cos θ ÷ sin θ', 'sin θ × cos θ', '1 ÷ sin θ'], a: 0, why: 'tan θ = opposite/adjacent, which is (opposite/hypotenuse) ÷ (adjacent/hypotenuse) = sin θ ÷ cos θ.', level: 1 },
+      { q: 'cos 60° =', o: ['√3/2', '1/2', '1', '0'], a: 1, why: 'cos 60° = 1/2.', level: 1 },
+      { q: 'In a right triangle, the opposite side is 3 and the hypotenuse is 5. sin θ =', o: ['3/5', '5/3', '3/4', '4/5'], a: 0, why: 'sin θ = opposite ÷ hypotenuse = 3/5.', level: 1 },
+      { q: 'tan 45° =', o: ['0', '1/2', '1', '√3'], a: 2, why: 'At 45° the opposite and adjacent sides are equal, so the ratio is 1.', level: 2 },
+      { q: 'If sin θ = 1/2 and θ is acute, then θ =', o: ['30°', '45°', '60°', '90°'], a: 0, why: 'sin 30° = 1/2.', level: 2 },
+      { q: 'sin²θ + cos²θ =', o: ['0', '1', '2', 'tan θ'], a: 1, why: 'For any angle, the squares of sine and cosine add to 1.', level: 2 },
+      { q: 'In a right triangle, the opposite side is 5 and the adjacent side is 12. The hypotenuse is', o: ['13', '17', '7', '60'], a: 0, why: '√(25 + 144) = √169 = 13.', level: 2 },
+      { q: 'cos 30° =', o: ['1/2', '√3/2', '1/√2', '√3'], a: 1, why: 'cos 30° = √3/2.', level: 2 },
+      { q: 'A ladder makes 60° with the ground and its foot is 2 m from the wall. The ladder is', o: ['4 m long', '2 m long', '2√3 m long', '1 m long'], a: 0, why: 'cos 60° = 2 ÷ L, and cos 60° = 1/2, so L = 4 m.', level: 2 }
+    ]
+  });
+});
+</script>
+
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <img src="../assets/logo-navy-header.png" alt="" style="height:56px;width:auto;margin-bottom:8px">
+        <h4>NCERT Maths with Fathima</h4>
+        <p style="margin:.2em 0">Free mathematics for Grades 6 to 12. Founded by Ibrahim Fathima, mathematics educator, Chennai, India.</p>
+      </div>
+      <div><h4>Learn</h4><ul><li><a href="../home.html">Home</a></li><li><a href="../primary.html">Primary 1–5</a></li><li><a href="../middle.html">Middle 6–8</a></li><li><a href="../high.html">High School 9–12</a></li><li><a href="../topics.html">Find a concept</a></li></ul></div>
+      <div><h4>More</h4><ul><li><a href="../tools.html">Tools</a></li><li><a href="../curriculum.html">Curriculum</a></li><li><a href="../teachers.html">Teachers</a></li><li><a href="../parents.html">Parents</a></li><li><a href="../about.html">About</a></li>
+        <li><a href="https://mathwithfathima.github.io/" target="_blank" rel="noopener">Math with Fathima (Grades 1–5) ↗</a></li></ul></div>
+    </div>
+    <p class="fine">A working prototype. Everything marked <b>Planned</b> is a description of what is to be built, not a finished page.
+    No registration, no fees, no personal details collected, no advertising. This site carries no school name.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Curriculum | NCERT Maths with Fathima</title>
+<meta name="description" content="CBSE, ICSE, State Board and international, with an honest account of what the site actually follows.">
+<meta name="theme-color" content="#17365D">
+<link rel="icon" type="image/png" href="assets/logo-navy-header.png">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Skip to content</a>
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="index.html">
+      <img src="assets/logo-navy-header.png" alt="NCERT Maths with Fathima">
+      <span class="brand-text"><b>NCERT Maths</b><span>with Fathima</span></span>
+    </a>
+    <nav class="nav" aria-label="Main"><a href="home.html">Home</a><a href="primary.html">Primary 1–5</a><a href="middle.html">Middle 6–8</a><a href="high.html">High School 9–12</a><a href="topics.html" class="more-link">Find a concept</a><a href="tools.html" class="more-link">Tools</a><a href="curriculum.html" aria-current="page" class="more-link">Curriculum</a><a href="teachers.html" class="more-link">Teachers</a><a href="parents.html" class="more-link">Parents</a><a href="about.html" class="more-link">About</a></nav>
+  </div>
+</header>
+<div class="legend"><div class="wrap">
+  <span><span class="tag tag-work">Working</span> usable today</span>
+  <span><span class="tag tag-plan">Planned</span> not built yet</span>
+</div></div>
+<main id="page">
+
+<section class="hero"><div class="wrap">
+  <span class="eyebrow"><span class="dot"></span> Curriculum</span>
+  <h1 style="font-size:clamp(1.7rem,4.6vw,2.6rem)">Which curriculum do you follow?</h1>
+  <p class="lede">Choose one and the site tells you exactly how much of it this site actually covers today. Nothing here is dressed up.</p>
+</div></section>
+<section><div class="wrap">
+  <div class="grid g2" id="pick">
+    <label class="card" style="cursor:pointer"><input type="radio" name="cur" value="cbse" checked style="width:20px;height:20px;vertical-align:-4px"> <b style="color:#17365D">CBSE</b>
+      <p class="meta">Followed today for Grades 1 to 5. Planned for 6 to 12.</p></label>
+    <label class="card" style="cursor:pointer"><input type="radio" name="cur" value="icse" style="width:20px;height:20px;vertical-align:-4px"> <b style="color:#17365D">ICSE</b>
+      <p class="meta">Not mapped yet.</p></label>
+    <label class="card" style="cursor:pointer"><input type="radio" name="cur" value="state" style="width:20px;height:20px;vertical-align:-4px"> <b style="color:#17365D">State Board</b>
+      <p class="meta">Not mapped yet.</p></label>
+    <label class="card" style="cursor:pointer"><input type="radio" name="cur" value="intl" style="width:20px;height:20px;vertical-align:-4px"> <b style="color:#17365D">International</b>
+      <p class="meta">Not mapped yet.</p></label>
+  </div>
+
+  <div id="panel" style="margin-top:18px">
+    <div class="card" data-cur="cbse">
+      <span class="tag tag-work">Working, Grades 1–5</span>
+      <h3>CBSE and NCERT</h3>
+      <p><b>What follows it today.</b> Every chapter of Grades 1 to 5, in book order: Joyful Mathematics for Classes 1 and 2, and Maths Mela for Classes 3, 4 and 5.
+      Chapter numbers and names are the book's own. Each one links to its lesson on her original site.</p>
+      <p><b>What is planned.</b> Grades 6 to 12, aligned to NCERT: Ganita Prakash for Grades 6 to 8, and the NCERT secondary books for Grades 9 to 12.
+      The three modules are demonstrations of the style, not a full course.</p>
+      <p><b>What this means for you.</b> A CBSE child can use the Primary section for real today. In Middle and High School, only the three modules are ready.</p>
+    </div>
+    <div class="card plan hidden" data-cur="icse">
+      <span class="tag tag-plan">Planned</span>
+      <h3>ICSE</h3>
+      <p><b>Not mapped.</b> ICSE covers much of the same mathematics, but the order, the depth and the way topics are introduced are different.
+      Relabelling NCERT chapters as ICSE would be untrue, so nothing on this site claims to follow ICSE.</p>
+      <p><b>What is planned.</b> A topic-by-topic mapping once the Middle and High School chapters are written.</p>
+      <p><b>What this means for you.</b> The three modules are still useful for practice, because the mathematics is the same. The chapter lists are not an ICSE course.</p>
+    </div>
+    <div class="card plan hidden" data-cur="state">
+      <span class="tag tag-plan">Planned</span>
+      <h3>State Board</h3>
+      <p><b>Not mapped.</b> State boards follow their own sequence and term structure. Tamil Nadu's Samacheer books, for example, arrange topics by term, not by the NCERT order.</p>
+      <p><b>What is planned.</b> A Samacheer mapping, and Tamil-medium notes as a later step.</p>
+      <p><b>What this means for you.</b> The mathematics in the modules is the same mathematics, but no state board chapter map exists yet.</p>
+    </div>
+    <div class="card plan hidden" data-cur="intl">
+      <span class="tag tag-plan">Planned</span>
+      <h3>International</h3>
+      <p><b>Not mapped.</b> Cambridge and IB sequences differ from NCERT in both order and emphasis, and use their own terminology in places.</p>
+      <p><b>What is planned.</b> A mapping once the grade pages exist. Nothing is claimed yet.</p>
+      <p><b>What this means for you.</b> Use the modules for practice and the Primary chapters for extra work, but do not treat the chapter lists as your syllabus.</p>
+    </div>
+  </div>
+  <p class="note blue" style="margin-top:18px">Choosing a curriculum changes only this explanation. No content is hidden or filtered, and no curriculum is claimed that the site does not actually follow.</p>
+</div></section>
+<script>
+(function(){
+  var radios = document.querySelectorAll('input[name=cur]');
+  var panels = document.querySelectorAll('#panel [data-cur]');
+  function show(v){ panels.forEach(function(p){ p.classList.toggle('hidden', p.getAttribute('data-cur') !== v); }); }
+  radios.forEach(function(r){ r.addEventListener('change', function(){ if (r.checked) show(r.value); }); });
+  show('cbse');
+})();
+</script>
+
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <img src="assets/logo-navy-header.png" alt="" style="height:56px;width:auto;margin-bottom:8px">
+        <h4>NCERT Maths with Fathima</h4>
+        <p style="margin:.2em 0">Free mathematics for Grades 6 to 12. Founded by Ibrahim Fathima, mathematics educator, Chennai, India.</p>
+      </div>
+      <div><h4>Learn</h4><ul><li><a href="home.html">Home</a></li><li><a href="primary.html">Primary 1–5</a></li><li><a href="middle.html">Middle 6–8</a></li><li><a href="high.html">High School 9–12</a></li><li><a href="topics.html">Find a concept</a></li></ul></div>
+      <div><h4>More</h4><ul><li><a href="tools.html">Tools</a></li><li><a href="curriculum.html">Curriculum</a></li><li><a href="teachers.html">Teachers</a></li><li><a href="parents.html">Parents</a></li><li><a href="about.html">About</a></li>
+        <li><a href="https://mathwithfathima.github.io/" target="_blank" rel="noopener">Math with Fathima (Grades 1–5) ↗</a></li></ul></div>
+    </div>
+    <p class="fine">A working prototype. Everything marked <b>Planned</b> is a description of what is to be built, not a finished page.
+    No registration, no fees, no personal details collected, no advertising. This site carries no school name.</p>
+  </div>
+</footer>
+</body>
+</html>

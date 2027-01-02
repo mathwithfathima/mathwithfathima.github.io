@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Algebra — demonstration module | NCERT Maths with Fathima</title>
+<meta name="description" content="A working algebra module: balance scale, like terms, substitution, solving equations, quiz, certificate and printable practice.">
+<meta name="theme-color" content="#17365D">
+<link rel="icon" type="image/png" href="../assets/logo-navy-header.png">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Skip to content</a>
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="../index.html">
+      <img src="../assets/logo-navy-header.png" alt="NCERT Maths with Fathima">
+      <span class="brand-text"><b>NCERT Maths</b><span>with Fathima</span></span>
+    </a>
+    <nav class="nav" aria-label="Main"><a href="../home.html">Home</a><a href="../primary.html">Primary 1–5</a><a href="../middle.html">Middle 6–8</a><a href="../high.html">High School 9–12</a><a href="../topics.html" class="more-link">Find a concept</a><a href="../tools.html" class="more-link">Tools</a><a href="../curriculum.html" class="more-link">Curriculum</a><a href="../teachers.html" class="more-link">Teachers</a><a href="../parents.html" class="more-link">Parents</a><a href="../about.html" class="more-link">About</a></nav>
+  </div>
+</header>
+<div class="legend"><div class="wrap">
+  <span><span class="tag tag-work">Working</span> usable today</span>
+  <span><span class="tag tag-plan">Planned</span> not built yet</span>
+</div></div>
+<main id="page">
+<div id="certificate" class="hidden"></div>
+
+<section class="hero"><div class="wrap">
+  <span class="eyebrow"><span class="dot"></span> Algebra · Grades 6 to 8</span>
+  <span class="tag tag-work">Working</span>
+  <h1 style="font-size:clamp(1.7rem,4.6vw,2.6rem)">Algebra, balanced and seen</h1>
+  <p class="lede">A letter stands for a number we do not know yet. Below, you can put numbers in, collect like terms,
+  keep a balance level while you solve, and check the answer yourself.</p>
+  <div class="jump no-print">
+    <a href="#subst">1 Letters for numbers</a><a href="#terms">2 Like terms</a><a href="#balance">3 Balance scale</a>
+    <a href="#solve">4 Solve and check</a><a href="#reason">5 Reasoning</a><a href="#quiz">6 Quiz</a><a href="#worksheet">7 Printable</a>
+  </div>
+</div></section>
+
+<section id="subst"><div class="wrap"><div class="panel">
+  <h3>1. Letters for numbers</h3>
+  <p class="hint">Choose an expression and a value for x. The working is written out the way you would write it in a notebook.</p>
+  <div class="controls">
+    <label class="field"><span>Expression</span><select id="s-expr">
+      <option value="0">2x + 3</option><option value="1">3x − 5</option><option value="2">x² + 1</option>
+      <option value="3">4(x + 2)</option><option value="4">x ÷ 2 + 1</option><option value="5">5 − 2x</option></select></label>
+    <label class="field"><span>Value of x</span><input type="number" id="s-x" value="4" min="-9" max="20" inputmode="numeric"></label>
+  </div>
+  <div class="steps" id="s-out"></div>
+</div></div></section>
+
+<section id="terms"><div class="wrap"><div class="panel">
+  <h3>2. Collecting like terms</h3>
+  <p class="hint">Terms with the same letter can be added together. Numbers join numbers. Change the four numbers and the two signs.</p>
+  <div class="controls">
+    <label class="field"><span>First x-term</span><input type="number" id="t-a" value="7" min="1" max="9" inputmode="numeric"></label>
+    <label class="field"><span>First number</span><input type="number" id="t-c" value="4" min="0" max="9" inputmode="numeric"></label>
+    <label class="field"><span>Sign before the second x-term</span><select id="t-op1"><option value="+">+</option><option value="-" selected>−</option></select></label>
+    <label class="field"><span>Second x-term</span><input type="number" id="t-b" value="3" min="1" max="9" inputmode="numeric"></label>
+    <label class="field"><span>Sign before the last number</span><select id="t-op2"><option value="+" selected>+</option><option value="-">−</option></select></label>
+    <label class="field"><span>Last number</span><input type="number" id="t-d" value="1" min="0" max="9" inputmode="numeric"></label>
+  </div>
+  <div class="steps" id="t-out"></div>
+</div></div></section>
+
+<section id="balance"><div class="wrap"><div class="panel">
+  <h3>3. The balance scale</h3>
+  <p class="hint">The two pans stay level as long as you do the same thing to both sides. Each box holds one x. Each dot is one unit.</p>
+  <div class="controls">
+    <label class="field"><span>Number of x-boxes (a)</span><input type="number" id="b-a" value="3" min="1" max="5" inputmode="numeric"></label>
+    <label class="field"><span>Units added on the left (b)</span><input type="number" id="b-b" value="2" min="0" max="9" inputmode="numeric"></label>
+    <label class="field"><span>Units on the right (c)</span><input type="number" id="b-c" value="17" min="1" max="30" inputmode="numeric"></label>
+  </div>
+  <p class="barlabel" id="b-eq" style="font-size:1.15rem"></p>
+  <div class="scale-row" id="b-pans"></div>
+  <div class="steps" id="b-out"></div>
+</div></div></section>
+
+<section id="solve"><div class="wrap"><div class="panel">
+  <h3>4. Solve any equation, and check it</h3>
+  <p class="hint">Any equation of the form ax + b = c, with any whole numbers including negatives. The check at the end puts the answer back in.</p>
+  <div class="controls">
+    <label class="field"><span>a (the x coefficient)</span><input type="number" id="e-a" value="4" min="1" max="9" inputmode="numeric"></label>
+    <label class="field"><span>b (the number added)</span><input type="number" id="e-b" value="-6" min="-20" max="20" inputmode="numeric"></label>
+    <label class="field"><span>c (the answer side)</span><input type="number" id="e-c" value="10" min="-20" max="20" inputmode="numeric"></label>
+  </div>
+  <div class="steps" id="e-out"></div>
+</div></div></section>
+
+<section id="reason"><div class="wrap">
+  <div class="sec-head"><h2>5. Reasoning questions</h2><p>Think first, then open the answer.</p></div>
+  <div class="panel">
+    <p><b>1.</b> A number is multiplied by 4 and then 3 is added. The result is 19. What is the number?</p>
+    <div class="answer-box"><button class="reveal-btn" data-reveal="#aa1" aria-expanded="false">Show the answer</button>
+      <div class="answer" id="aa1">4x + 3 = 19, so 4x = 16, and x = 4.</div></div>
+    <hr style="border:0;border-top:1px solid #D9E4F1;margin:16px 0">
+    <p><b>2.</b> Is 2x + 3 the same as 5x? Explain.</p>
+    <div class="answer-box"><button class="reveal-btn" data-reveal="#aa2" aria-expanded="false">Show the answer</button>
+      <div class="answer" id="aa2">No. 2x + 3 means two x's plus three ones. They are not like terms, so they cannot be added into 5x. If x = 1, 2x + 3 = 5 but 5x = 5; if x = 2, 2x + 3 = 7 and 5x = 10. They agree only by accident.</div></div>
+    <hr style="border:0;border-top:1px solid #D9E4F1;margin:16px 0">
+    <p><b>3.</b> I think of a number, double it, subtract 5, and get 11. What was the number?</p>
+    <div class="answer-box"><button class="reveal-btn" data-reveal="#aa3" aria-expanded="false">Show the answer</button>
+      <div class="answer" id="aa3">2x − 5 = 11, so 2x = 16, and x = 8.</div></div>
+    <hr style="border:0;border-top:1px solid #D9E4F1;margin:16px 0">
+    <p><b>4.</b> Sita says x + x + x is the same as x³. Is she right?</p>
+    <div class="answer-box"><button class="reveal-btn" data-reveal="#aa4" aria-expanded="false">Show the answer</button>
+      <div class="answer" id="aa4">No. x + x + x = 3x, because you are adding three x's. x³ means x × x × x. If x = 2, 3x = 6 and x³ = 8.</div></div>
+    <hr style="border:0;border-top:1px solid #D9E4F1;margin:16px 0">
+    <p><b>5.</b> If 3x = 12, what is 6x? Do it without finding x first, if you can.</p>
+    <div class="answer-box"><button class="reveal-btn" data-reveal="#aa5" aria-expanded="false">Show the answer</button>
+      <div class="answer" id="aa5">6x is double 3x, so it is 24. (And x is 4, which gives 6 × 4 = 24 as well.)</div></div>
+  </div>
+</div></section>
+
+<section id="quiz"><div class="wrap">
+  <div class="sec-head"><h2>6. Quiz</h2><p>Two levels. A right answer is praised, a wrong one tells you why and moves on. It ends with a certificate carrying the child's name.</p></div>
+  <div id="quiz-mount"></div>
+</div></section>
+
+<section id="worksheet"><div class="wrap"><div class="panel">
+  <h3>7. Printable practice</h3>
+  <p class="hint">Print the questions for the class. The answer key starts on a new page.</p>
+  <button class="btn no-print" data-print="#worksheet">Print the worksheet</button>
+  <div class="worksheet" style="margin-top:14px">
+    <h4 style="color:#17365D;margin:.4em 0">Algebra — practice sheet</h4>
+    <p style="color:#57677F;font-size:.9rem;margin:.2em 0 10px">Name: ______________________  Date: ____________</p>
+    <div class="q"><b>1.</b> If x = 5, find the value of 3x − 4.</div>
+    <div class="q"><b>2.</b> Simplify: 6a + 2 − 2a + 5</div>
+    <div class="q"><b>3.</b> Solve: x + 9 = 15</div>
+    <div class="q"><b>4.</b> Solve: 4y = 28</div>
+    <div class="q"><b>5.</b> Solve: 3x − 4 = 11</div>
+    <div class="q"><b>6.</b> Solve: 2(x + 3) = 14</div>
+    <div class="q"><b>7.</b> A number multiplied by 5 gives 45. Write the equation and find the number.</div>
+    <div class="q"><b>8.</b> The sum of a number and 12 is 30. Write the equation and solve it.</div>
+    <div class="q"><b>9.</b> Which is bigger, 3x or x + x + x + 2? Explain.</div>
+    <div class="q"><b>10.</b> Write an expression for "7 more than twice a number n".</div>
+    <div class="keybox">
+      <h4 style="color:#17365D;margin:.4em 0">Answer key — for the teacher</h4>
+      <div class="q"><b>1.</b> 3 × 5 − 4 = 11</div>
+      <div class="q"><b>2.</b> 4a + 7 (the a-terms: 6a − 2a = 4a; the numbers: 2 + 5 = 7)</div>
+      <div class="q"><b>3.</b> x = 6</div>
+      <div class="q"><b>4.</b> y = 7</div>
+      <div class="q"><b>5.</b> 3x = 15, so x = 5</div>
+      <div class="q"><b>6.</b> x + 3 = 7, so x = 4</div>
+      <div class="q"><b>7.</b> 5n = 45, so n = 9</div>
+      <div class="q"><b>8.</b> x + 12 = 30, so x = 18</div>
+      <div class="q"><b>9.</b> x + x + x + 2 = 3x + 2, which is always 2 more than 3x.</div>
+      <div class="q"><b>10.</b> 2n + 7</div>
+    </div>
+  </div>
+</div></div></section>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  function $(id) { return document.getElementById(id); }
+  function num(id, lo, hi, def) {
+    var v = parseInt($(id).value, 10);
+    if (isNaN(v)) v = def;
+    return Math.min(hi, Math.max(lo, v));
+  }
+
+  /* 1 substitution */
+  var EX = [
+    { s: '2x + 3', f: function (x) { return 2 * x + 3; }, w: function (x) { return '2 × ' + x + ' + 3 = ' + (2 * x) + ' + 3'; } },
+    { s: '3x − 5', f: function (x) { return 3 * x - 5; }, w: function (x) { return '3 × ' + x + ' − 5 = ' + (3 * x) + ' − 5'; } },
+    { s: 'x² + 1', f: function (x) { return x * x + 1; }, w: function (x) { return '(' + x + ')² + 1 = ' + (x * x) + ' + 1'; } },
+    { s: '4(x + 2)', f: function (x) { return 4 * (x + 2); }, w: function (x) { return '4 × (' + x + ' + 2) = 4 × ' + (x + 2); } },
+    { s: 'x ÷ 2 + 1', f: function (x) { return x / 2 + 1; }, w: function (x) { return x + ' ÷ 2 + 1 = ' + (x / 2) + ' + 1'; } },
+    { s: '5 − 2x', f: function (x) { return 5 - 2 * x; }, w: function (x) { return '5 − 2 × ' + x + ' = 5 − ' + (2 * x); } }
+  ];
+  function subst() {
+    var e = EX[+$('s-expr').value], x = num('s-x', -9, 20, 4);
+    $('s-out').innerHTML = '<b>' + e.s + '</b>, with x = ' + x + '<ol><li>Put ' + x + ' in place of x: ' + e.w(x) + '</li>' +
+      '<li>The value is <b>' + (Math.round(e.f(x) * 100) / 100) + '</b>.</li></ol>';
+  }
+  ['s-expr', 's-x'].forEach(function (id) { $(id).addEventListener('input', subst); $(id).addEventListener('change', subst); });
+
+  /* 2 like terms */
+  function terms() {
+    var a = num('t-a', 1, 9, 7), c = num('t-c', 0, 9, 4),
+        b = num('t-b', 1, 9, 3), d = num('t-d', 0, 9, 1),
+        o1 = $('t-op1').value, o2 = $('t-op2').value;
+    var xs = o1 === '+' ? a + b : a - b;
+    var cs = o2 === '+' ? c + d : c - d;
+    var expr = a + 'x ' + (o1 === '+' ? '+' : '−') + ' ' + b + 'x ' + (o2 === '+' ? '+' : '−') + ' ' + d;
+    if (c !== 0) expr = a + 'x ' + (c > 0 ? '+ ' : '− ') + Math.abs(c) + ' ' + (o1 === '+' ? '+' : '−') + ' ' + b + 'x ' + (o2 === '+' ? '+' : '−') + ' ' + d;
+    var xpart = xs === 0 ? '' : (xs === 1 ? 'x' : (xs === -1 ? '−x' : xs + 'x'));
+    var cpart = cs === 0 ? '' : (cs > 0 ? (xpart ? ' + ' + cs : String(cs)) : (xpart ? ' − ' + Math.abs(cs) : String(cs)));
+    var result = (xpart + cpart) || '0';
+    $('t-out').innerHTML = '<b>' + expr + '</b><ol>' +
+      '<li>Collect the x-terms: ' + a + 'x ' + (o1 === '+' ? '+' : '−') + ' ' + b + 'x = ' + xs + 'x</li>' +
+      '<li>Collect the numbers: ' + c + ' ' + (o2 === '+' ? '+' : '−') + ' ' + d + ' = ' + cs + '</li>' +
+      '<li>The simplified expression is <b>' + result + '</b>.</li></ol>' +
+      (xs === 0 ? '<p>There are no x-terms left, so the answer is only a number.</p>' : '');
+  }
+  ['t-a', 't-c', 't-b', 't-d', 't-op1', 't-op2'].forEach(function (id) { $(id).addEventListener('input', terms); $(id).addEventListener('change', terms); });
+
+  /* 3 balance */
+  function dots(n) { var s = ''; for (var i = 0; i < n; i++) s += '<span class="unit"></span>'; return s; }
+  function boxes(n) { var s = ''; for (var i = 0; i < n; i++) s += '<span class="xbox">x</span>'; return s; }
+  function balance() {
+    var a = num('b-a', 1, 5, 3), b = num('b-b', 0, 9, 2), c = num('b-c', 1, 30, 17);
+    $('b-eq').textContent = a + 'x + ' + b + ' = ' + c;
+    $('b-pans').innerHTML =
+      '<div class="pan"><b style="width:100%;color:#17365D">Left</b>' + boxes(a) + (b ? dots(b) : '') + '</div>' +
+      '<div class="scale-sign">=</div>' +
+      '<div class="pan right"><b style="width:100%;color:#17365D">Right</b>' + dots(c) + '</div>';
+    var diff = c - b, out = '<ol>';
+    out += '<li>The left side is ' + a + ' x\'s and ' + b + ' unit' + (b === 1 ? '' : 's') + '. Take ' + b + ' unit' + (b === 1 ? '' : 's') + ' away from both sides.</li>';
+    out += '<li>Now ' + a + 'x = ' + c + ' − ' + b + ' = ' + diff + '.</li>';
+    if (diff % a === 0) {
+      out += '<li>Divide both sides by ' + a + ': x = ' + (diff / a) + '.</li>';
+    } else {
+      var g = MWF.gcd(diff, a), p = diff / g, q = a / g;
+      out += '<li>Divide both sides by ' + a + ': x = ' + diff + '/' + a + ' = ' + (q === 1 ? p : p + '/' + q) + ' ≈ ' + (Math.round(diff / a * 100) / 100) + '.</li>';
+    }
+    out += '</ol>';
+    if (diff < 0) out += '<p>The answer is negative. That is allowed: the number can be less than zero.</p>';
+    $('b-out').innerHTML = out;
+  }
+  ['b-a', 'b-b', 'b-c'].forEach(function (id) { $(id).addEventListener('input', balance); });
+
+  /* 4 solve and check */
+  function solve() {
+    var a = num('e-a', 1, 9, 4), b = num('e-b', -20, 20, -6), c = num('e-c', -20, 20, 10);
+    var rhs = c - b, out = '<ol>';
+    out += '<li>Start: ' + a + 'x ' + (b >= 0 ? '+ ' + b : '− ' + Math.abs(b)) + ' = ' + c + '.</li>';
+    out += '<li>' + (b >= 0 ? 'Subtract ' + b + ' from both sides' : 'Add ' + Math.abs(b) + ' to both sides') + ': ' + a + 'x = ' + c + ' ' + (b >= 0 ? '− ' + b : '+ ' + Math.abs(b)) + ' = ' + rhs + '.</li>';
+    var x, xtxt;
+    if (rhs % a === 0) { x = rhs / a; xtxt = String(x); }
+    else {
+      var g = MWF.gcd(rhs, a), p = rhs / g, q = a / g;
+      x = rhs / a; xtxt = p + '/' + q + ' ≈ ' + (Math.round(x * 1000) / 1000);
+    }
+    out += '<li>Divide both sides by ' + a + ': x = ' + rhs + ' ÷ ' + a + ' = <b>' + xtxt + '</b>.</li>';
+    var check = a * x + b;
+    out += '<li><b>Check.</b> Put x = ' + xtxt + ' back in: ' + a + ' × ' + (Math.round(x * 1000) / 1000) + ' ' + (b >= 0 ? '+ ' + b : '− ' + Math.abs(b)) + ' = ' + (Math.round(check * 1000) / 1000) + ', which is ' + c + ' as it should be.</li>';
+    out += '</ol>';
+    $('e-out').innerHTML = out;
+  }
+  ['e-a', 'e-b', 'e-c'].forEach(function (id) { $(id).addEventListener('input', solve); });
+
+  subst(); terms(); balance(); solve();
+
+  MWF.quiz({
+    mount: '#quiz-mount', title: 'Algebra', count1: 6, count2: 10,
+    questions: [
+      { q: 'If x = 4, what is 2x + 3?', o: ['7', '8', '11', '14'], a: 2, why: '2 × 4 = 8, and 8 + 3 = 11.', level: 1 },
+      { q: 'Simplify: 3x + 2x', o: ['5x', '6x', '5x²', '2x'], a: 0, why: 'Like terms add their coefficients: 3 + 2 = 5, so 5x.', level: 1 },
+      { q: 'Which of these is an equation?', o: ['3x + 2', '3x', '3x + 2 = 11', 'x + y'], a: 2, why: 'An equation says two things are equal, so it has an = sign.', level: 1 },
+      { q: 'What is x if x + 7 = 12?', o: ['19', '7', '5', '12'], a: 2, why: 'Take 7 from both sides: x = 5.', level: 1 },
+      { q: 'How many terms are there in 4x + 3y − 2?', o: ['2', '3', '4', '1'], a: 1, why: 'The terms are 4x, 3y and −2: three of them.', level: 1 },
+      { q: 'If a = 3, what is a²?', o: ['6', '3', '9', '12'], a: 2, why: 'a² means a × a, so 3 × 3 = 9.', level: 1 },
+      { q: 'Solve: 5x = 35', o: ['30', '7', '40', '175'], a: 1, why: 'Divide both sides by 5: x = 7.', level: 2 },
+      { q: 'Simplify: 7x + 4 − 3x − 1', o: ['10x + 3', '4x + 5', '4x + 3', '4x − 3'], a: 2, why: '7x − 3x = 4x and 4 − 1 = 3.', level: 2 },
+      { q: 'Solve: 2x + 5 = 17', o: ['11', '12', '6', '5'], a: 2, why: '2x = 12, so x = 6.', level: 2 },
+      { q: 'A pen costs ₹x. Three pens and a ₹10 notebook cost ₹55. Which equation matches?', o: ['3x = 55', 'x + 10 = 55', '3x + 10 = 55', '3(x + 10) = 55'], a: 2, why: 'Three pens give 3x, plus the notebook: 3x + 10 = 55.', level: 2 },
+      { q: 'Simplify: 2(x + 3)', o: ['2x + 3', 'x + 6', '2x + 5', '2x + 6'], a: 3, why: 'Multiply both terms inside the bracket by 2: 2x + 6.', level: 2 },
+      { q: 'If 4x − 6 = 10, what is x?', o: ['16', '1', '5', '4'], a: 3, why: '4x = 16, so x = 4.', level: 2 }
+    ]
+  });
+});
+</script>
+
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <img src="../assets/logo-navy-header.png" alt="" style="height:56px;width:auto;margin-bottom:8px">
+        <h4>NCERT Maths with Fathima</h4>
+        <p style="margin:.2em 0">Free mathematics for Grades 6 to 12. Founded by Ibrahim Fathima, mathematics educator, Chennai, India.</p>
+      </div>
+      <div><h4>Learn</h4><ul><li><a href="../home.html">Home</a></li><li><a href="../primary.html">Primary 1–5</a></li><li><a href="../middle.html">Middle 6–8</a></li><li><a href="../high.html">High School 9–12</a></li><li><a href="../topics.html">Find a concept</a></li></ul></div>
+      <div><h4>More</h4><ul><li><a href="../tools.html">Tools</a></li><li><a href="../curriculum.html">Curriculum</a></li><li><a href="../teachers.html">Teachers</a></li><li><a href="../parents.html">Parents</a></li><li><a href="../about.html">About</a></li>
+        <li><a href="https://mathwithfathima.github.io/" target="_blank" rel="noopener">Math with Fathima (Grades 1–5) ↗</a></li></ul></div>
+    </div>
+    <p class="fine">A working prototype. Everything marked <b>Planned</b> is a description of what is to be built, not a finished page.
+    No registration, no fees, no personal details collected, no advertising. This site carries no school name.</p>
+  </div>
+</footer>
+</body>
+</html>

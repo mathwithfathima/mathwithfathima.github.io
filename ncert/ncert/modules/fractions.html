@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fractions — demonstration module | NCERT Maths with Fathima</title>
+<meta name="description" content="A working fractions module: bars, comparison, equivalent fractions, addition and subtraction, quiz, certificate and printable practice.">
+<meta name="theme-color" content="#17365D">
+<link rel="icon" type="image/png" href="../assets/logo-navy-header.png">
+<link rel="stylesheet" href="../assets/style.css">
+<script src="../assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page">Skip to content</a>
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="../index.html">
+      <img src="../assets/logo-navy-header.png" alt="NCERT Maths with Fathima">
+      <span class="brand-text"><b>NCERT Maths</b><span>with Fathima</span></span>
+    </a>
+    <nav class="nav" aria-label="Main"><a href="../home.html">Home</a><a href="../primary.html">Primary 1–5</a><a href="../middle.html">Middle 6–8</a><a href="../high.html">High School 9–12</a><a href="../topics.html" class="more-link">Find a concept</a><a href="../tools.html" class="more-link">Tools</a><a href="../curriculum.html" class="more-link">Curriculum</a><a href="../teachers.html" class="more-link">Teachers</a><a href="../parents.html" class="more-link">Parents</a><a href="../about.html" class="more-link">About</a></nav>
+  </div>
+</header>
+<div class="legend"><div class="wrap">
+  <span><span class="tag tag-work">Working</span> usable today</span>
+  <span><span class="tag tag-plan">Planned</span> not built yet</span>
+</div></div>
+<main id="page">
+<div id="certificate" class="hidden"></div>
+
+<section class="hero"><div class="wrap">
+  <span class="eyebrow"><span class="dot"></span> Fractions · Grades 4 to 6</span>
+  <span class="tag tag-work">Working</span>
+  <h1 style="font-size:clamp(1.7rem,4.6vw,2.6rem)">Fractions, seen and touched</h1>
+  <p class="lede">A fraction is an equal share. Change the numbers below and the picture changes with them. Then try the reasoning
+  questions, the quiz and the printable practice.</p>
+  <div class="jump no-print">
+    <a href="#what">1 What a fraction is</a><a href="#equiv">2 Equivalent fractions</a><a href="#compare">3 Compare</a>
+    <a href="#add">4 Add and subtract</a><a href="#reason">5 Reasoning</a><a href="#quiz">6 Quiz</a><a href="#worksheet">7 Printable</a>
+  </div>
+</div></section>
+
+<section id="what"><div class="wrap"><div class="panel">
+  <h3>1. What a fraction is</h3>
+  <p class="hint">The bottom number says how many equal parts the whole is cut into. The top number says how many you take.</p>
+  <div class="controls">
+    <label class="field"><span>Parts taken (numerator)</span><input type="number" id="f1n" value="3" min="0" max="12" inputmode="numeric"></label>
+    <label class="field"><span>Equal parts in the whole (denominator)</span>
+      <select id="f1d"><option>2</option><option>3</option><option selected>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option></select></label>
+  </div>
+  <div id="f1bar" aria-live="polite"></div>
+  <p class="barlabel" id="f1text"></p>
+  <p class="hint" style="margin-top:10px">Try 4 parts out of 4, then 5 out of 4. What happens when the top number is bigger than the bottom?</p>
+</div></div></section>
+
+<section id="equiv"><div class="wrap"><div class="panel">
+  <h3>2. Equivalent fractions</h3>
+  <p class="hint">Multiply the top and the bottom by the same number. The shaded length stays the same; only the number of pieces changes.</p>
+  <div class="controls">
+    <label class="field"><span>Numerator</span><input type="number" id="eqn" value="1" min="1" max="6" inputmode="numeric"></label>
+    <label class="field"><span>Denominator</span><input type="number" id="eqd" value="2" min="2" max="9" inputmode="numeric"></label>
+  </div>
+  <div id="eqbars"></div>
+</div></div></section>
+
+<section id="compare"><div class="wrap"><div class="panel">
+  <h3>3. Compare two fractions</h3>
+  <p class="hint">Two bars, drawn the same length, so you can see which is longer. The working is shown underneath.</p>
+  <div class="controls">
+    <label class="field"><span>First fraction</span>
+      <span style="display:flex;gap:6px;align-items:center"><input type="number" id="c1n" value="3" min="0" max="20" style="width:5rem"><b>/</b><input type="number" id="c1d" value="4" min="1" max="20" style="width:5rem"></span></label>
+    <label class="field"><span>Second fraction</span>
+      <span style="display:flex;gap:6px;align-items:center"><input type="number" id="c2n" value="5" min="0" max="20" style="width:5rem"><b>/</b><input type="number" id="c2d" value="8" min="1" max="20" style="width:5rem"></span></label>
+  </div>
+  <div id="cmpbars" aria-live="polite"></div>
+  <div class="steps" id="cmpwork"></div>
+</div></div></section>
+
+<section id="add"><div class="wrap"><div class="panel">
+  <h3>4. Add and subtract fractions</h3>
+  <p class="hint">Fractions can only be added when the parts are the same size. The steps below show how the parts are made the same.</p>
+  <div class="controls">
+    <label class="field"><span>First fraction</span>
+      <span style="display:flex;gap:6px;align-items:center"><input type="number" id="a1n" value="2" min="0" max="20" style="width:5rem"><b>/</b><input type="number" id="a1d" value="3" min="1" max="20" style="width:5rem"></span></label>
+    <label class="field"><span>Operation</span><select id="aop"><option value="+">add (+)</option><option value="-">subtract (−)</option></select></label>
+    <label class="field"><span>Second fraction</span>
+      <span style="display:flex;gap:6px;align-items:center"><input type="number" id="a2n" value="1" min="0" max="20" style="width:5rem"><b>/</b><input type="number" id="a2d" value="4" min="1" max="20" style="width:5rem"></span></label>
+  </div>
+  <div class="steps" id="addsteps"></div>
+  <div id="addbar" style="margin-top:12px"></div>
+</div></div></section>
+
+<section id="reason"><div class="wrap">
+  <div class="sec-head"><h2>5. Reasoning questions</h2><p>Think first, then open the answer. These are the questions that make a child decide, not remember.</p></div>
+  <div class="panel">
+    <p><b>1.</b> A cake is cut into 8 equal pieces. Ravi eats 2 pieces and Meena eats 3. What fraction of the cake is left, and who ate more?</p>
+    <div class="answer-box"><button class="reveal-btn" data-reveal="#ra1" aria-expanded="false">Show the answer</button>
+      <div class="answer" id="ra1">Ravi ate 2/8 and Meena ate 3/8, so 5/8 is gone and 3/8 is left. Meena ate more, because 3/8 is more than 2/8.</div></div>
+    <hr style="border:0;border-top:1px solid #D9E4F1;margin:16px 0">
+    <p><b>2.</b> Is 2/4 the same as 1/2? Explain without drawing.</p>
+    <div class="answer-box"><button class="reveal-btn" data-reveal="#ra2" aria-expanded="false">Show the answer</button>
+      <div class="answer" id="ra2">Yes. 2/4 means 2 out of 4 equal parts, which is exactly half. Multiply the top and the bottom of 1/2 by 2 and you get 2/4.</div></div>
+    <hr style="border:0;border-top:1px solid #D9E4F1;margin:16px 0">
+    <p><b>3.</b> Which is bigger, 3/4 or 5/8? Show your reasoning.</p>
+    <div class="answer-box"><button class="reveal-btn" data-reveal="#ra3" aria-expanded="false">Show the answer</button>
+      <div class="answer" id="ra3">3/4 is bigger. Change 3/4 into eighths: 3/4 = 6/8, and 6/8 is more than 5/8.</div></div>
+    <hr style="border:0;border-top:1px solid #D9E4F1;margin:16px 0">
+    <p><b>4.</b> A one-litre bottle is filled by pouring in 1/4 litre and then 2/4 litre. How much is in it, and how much more will it hold?</p>
+    <div class="answer-box"><button class="reveal-btn" data-reveal="#ra4" aria-expanded="false">Show the answer</button>
+      <div class="answer" id="ra4">1/4 + 2/4 = 3/4 litre is in it, so it will hold 1/4 litre more.</div></div>
+    <hr style="border:0;border-top:1px solid #D9E4F1;margin:16px 0">
+    <p><b>5.</b> Can a fraction have 0 as the denominator? Why not?</p>
+    <div class="answer-box"><button class="reveal-btn" data-reveal="#ra5" aria-expanded="false">Show the answer</button>
+      <div class="answer" id="ra5">No. The denominator counts the equal parts the whole is cut into. You cannot cut a whole into 0 parts, and nothing can be divided by zero.</div></div>
+  </div>
+</div></section>
+
+<section id="quiz"><div class="wrap">
+  <div class="sec-head"><h2>6. Quiz</h2><p>Two levels. A right answer is praised, a wrong one tells you why and moves on. The quiz ends with a certificate carrying the child's name.</p></div>
+  <div id="quiz-mount"></div>
+  <p class="hint no-print" style="margin-top:12px">No sign-in, nothing sent anywhere. The name for the certificate stays on this device.</p>
+</div></section>
+
+<section id="worksheet"><div class="wrap"><div class="panel">
+  <h3>7. Printable practice</h3>
+  <p class="hint">Print the questions for the class. The answer key starts on a new page, so you can keep it.</p>
+  <button class="btn no-print" data-print="#worksheet">Print the worksheet</button>
+  <div class="worksheet" style="margin-top:14px">
+    <h4 style="color:#17365D;margin:.4em 0">Fractions — practice sheet</h4>
+    <p style="color:#57677F;font-size:.9rem;margin:.2em 0 10px">Name: ______________________  Date: ____________</p>
+    <div class="q"><b>1.</b> Draw a bar with 8 equal parts and shade 3/4 of it. How many parts did you shade?</div>
+    <div class="q"><b>2.</b> Write two fractions equivalent to 2/3.</div>
+    <div class="q"><b>3.</b> Put &lt; or &gt; : 4/5 ____ 5/8</div>
+    <div class="q"><b>4.</b> 1/6 + 3/6 = ______</div>
+    <div class="q"><b>5.</b> 5/8 − 2/8 = ______</div>
+    <div class="q"><b>6.</b> 2/3 + 1/4 = ______</div>
+    <div class="q"><b>7.</b> Write 9/4 as a mixed number.</div>
+    <div class="q"><b>8.</b> Find 3/5 of 25.</div>
+    <div class="q"><b>9.</b> A jug holds 1 litre. 3/8 litre is poured out. How much is left?</div>
+    <div class="q"><b>10.</b> Ravi says 1/3 is bigger than 1/2 because 3 is bigger than 2. Is he right? Explain.</div>
+    <div class="keybox">
+      <h4 style="color:#17365D;margin:.4em 0">Answer key — for the teacher</h4>
+      <div class="q"><b>1.</b> 6 of the 8 parts are shaded, because 3/4 of 8 = 6.</div>
+      <div class="q"><b>2.</b> Any of 4/6, 6/9, 8/12.</div>
+      <div class="q"><b>3.</b> 4/5 &gt; 5/8 (32/40 against 25/40).</div>
+      <div class="q"><b>4.</b> 4/6 = 2/3</div>
+      <div class="q"><b>5.</b> 3/8</div>
+      <div class="q"><b>6.</b> 8/12 + 3/12 = 11/12</div>
+      <div class="q"><b>7.</b> 2 1/4</div>
+      <div class="q"><b>8.</b> 25 ÷ 5 = 5, and 5 × 3 = 15</div>
+      <div class="q"><b>9.</b> 1 − 3/8 = 5/8 litre</div>
+      <div class="q"><b>10.</b> No. 1/3 is smaller than 1/2. In sixths, 1/3 = 2/6 and 1/2 = 3/6, and 2/6 is less than 3/6.</div>
+    </div>
+  </div>
+</div></div></section>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  var gcd = MWF.gcd, lcm = MWF.lcm;
+  function $(id) { return document.getElementById(id); }
+  function num(id, lo, hi, def) {
+    var v = parseInt($(id).value, 10);
+    if (isNaN(v)) v = def;
+    return Math.min(hi, Math.max(lo, v));
+  }
+  function cells(d, shaded) {
+    var s = '';
+    for (var i = 0; i < d; i++) s += '<i class="' + (i < shaded ? 'on' : '') + '"></i>';
+    return s;
+  }
+  function bar(n, d, small) {
+    if (d <= 0) return '';
+    var out = '', wholes = Math.floor(n / d), rem = n - wholes * d, w;
+    for (w = 0; w < wholes; w++) out += '<div class="fbar' + (small ? ' small' : '') + '" style="grid-template-columns:repeat(' + d + ',1fr)">' + cells(d, d) + '</div>';
+    if (rem > 0 || wholes === 0) out += '<div class="fbar' + (small ? ' small' : '') + '" style="grid-template-columns:repeat(' + d + ',1fr)">' + cells(d, rem) + '</div>';
+    return out;
+  }
+  function frac(n, d) { return n + '/' + d; }
+
+  /* 1 */
+  function one() {
+    var n = num('f1n', 0, 12, 3), d = num('f1d', 2, 12, 4);
+    $('f1bar').innerHTML = bar(n, d);
+    var s = MWF.simplify(n, d);
+    var val = n / d;
+    var txt = frac(n, d) + ' means ' + n + ' of ' + d + ' equal parts.';
+    if (n > d) txt += ' That is more than one whole: ' + MWF.mixed(n, d) + '.';
+    txt += ' In simplest form: ' + (s[0] === n && s[1] === d ? frac(n, d) + ' (already simplest)' : frac(s[0], s[1])) + '.';
+    txt += ' As a decimal: ' + (Math.round(val * 1000) / 1000) + '. As a percentage: ' + (Math.round(val * 1000) / 10) + '%.';
+    $('f1text').textContent = txt;
+  }
+  ['f1n', 'f1d'].forEach(function (id) { $(id).addEventListener('input', one); $(id).addEventListener('change', one); });
+
+  /* 2 */
+  function equiv() {
+    var n = num('eqn', 1, 6, 1), d = num('eqd', 2, 9, 2), out = '';
+    for (var k = 1; k <= 6; k++) {
+      out += '<div style="margin-bottom:10px">' + bar(n * k, d * k, true) +
+        '<p class="barlabel">' + frac(n, d) + ' = ' + frac(n * k, d * k) + '</p></div>';
+    }
+    $('eqbars').innerHTML = out;
+  }
+  ['eqn', 'eqd'].forEach(function (id) { $(id).addEventListener('input', equiv); });
+
+  /* 3 */
+  function compare() {
+    var n1 = num('c1n', 0, 20, 3), d1 = num('c1d', 1, 20, 4),
+        n2 = num('c2n', 0, 20, 5), d2 = num('c2d', 1, 20, 8);
+    $('cmpbars').innerHTML =
+      '<p class="barlabel">' + frac(n1, d1) + '</p>' + bar(n1, d1, true) +
+      '<p class="barlabel">' + frac(n2, d2) + '</p>' + bar(n2, d2, true);
+    var a = n1 * d2, b = n2 * d1, verdict;
+    if (a > b) verdict = frac(n1, d1) + ' is greater than ' + frac(n2, d2) + '.';
+    else if (a < b) verdict = frac(n1, d1) + ' is less than ' + frac(n2, d2) + '.';
+    else verdict = 'They are equal: ' + frac(n1, d1) + ' = ' + frac(n2, d2) + '.';
+    $('cmpwork').innerHTML = '<b>Working.</b> Cross-multiply: ' + n1 + ' × ' + d2 + ' = ' + a + ' and ' + n2 + ' × ' + d1 + ' = ' + b + '. ' + verdict;
+  }
+  ['c1n', 'c1d', 'c2n', 'c2d'].forEach(function (id) { $(id).addEventListener('input', compare); });
+
+  /* 4 */
+  function addsub() {
+    var n1 = num('a1n', 0, 20, 2), d1 = num('a1d', 1, 20, 3),
+        n2 = num('a2n', 0, 20, 1), d2 = num('a2d', 1, 20, 4),
+        op = $('aop').value, steps = '', L, x1, x2, res, sg;
+    if (d1 === d2) {
+      L = d1; x1 = n1; x2 = n2;
+      steps += '<li>The denominators are the same (' + d1 + '), so keep it and ' + (op === '+' ? 'add' : 'subtract') + ' the numerators.</li>';
+    } else {
+      L = lcm(d1, d2);
+      x1 = n1 * (L / d1); x2 = n2 * (L / d2);
+      steps += '<li>The denominators are different. The lowest common multiple of ' + d1 + ' and ' + d2 + ' is ' + L + '.</li>';
+      steps += '<li>' + frac(n1, d1) + ' = ' + frac(x1, L) + ' and ' + frac(n2, d2) + ' = ' + frac(x2, L) + '.</li>';
+    }
+    sg = op === '+' ? x1 + x2 : x1 - x2;
+    steps += '<li>' + (op === '+' ? 'Add' : 'Subtract') + ' the numerators: ' + x1 + ' ' + (op === '+' ? '+' : '−') + ' ' + x2 + ' = ' + sg + ', over ' + L + '. So the answer is ' + frac(sg, L) + '.</li>';
+    if (sg === 0) {
+      steps += '<li>That is 0.</li>';
+      res = '0';
+    } else {
+      var s = MWF.simplify(sg, L);
+      res = s[0] === sg && s[1] === L ? frac(sg, L) : frac(sg, L) + ' = ' + frac(s[0], s[1]);
+      if (s[0] !== sg || s[1] !== L) steps += '<li>In simplest form: divide the top and bottom by ' + gcd(sg, L) + ', giving ' + frac(s[0], s[1]) + '.</li>';
+      if (Math.abs(sg) > L) steps += '<li>As a mixed number: ' + MWF.mixed(sg, L) + '.</li>';
+    }
+    $('addsteps').innerHTML = '<b>Answer: ' + res + '</b><ol>' + steps + '</ol>';
+    $('addbar').innerHTML = sg === 0 ? '' : bar(Math.abs(sg), L, true) + '<p class="barlabel">' + frac(sg, L) + ' of a whole</p>';
+  }
+  ['a1n', 'a1d', 'a2n', 'a2d', 'aop'].forEach(function (id) { $(id).addEventListener('input', addsub); $(id).addEventListener('change', addsub); });
+
+  one(); equiv(); compare(); addsub();
+
+  MWF.quiz({
+    mount: '#quiz-mount', title: 'Fractions', count1: 6,
+    questions: [
+      { q: 'A roti is cut into 4 equal parts and you eat 1 part. What fraction of the roti did you eat?', o: ['1/4', '1/3', '3/4', '4/1'], a: 0, why: 'One part out of four equal parts is one quarter.', level: 1 },
+      { q: 'Which fraction is the same as 1/2?', o: ['2/3', '3/6', '2/5', '4/6'], a: 1, why: '3/6 is 1/2 with both numbers multiplied by 3.', level: 1 },
+      { q: 'In the fraction 5/8, what is the 8 called?', o: ['Numerator', 'Denominator', 'Quotient', 'Remainder'], a: 1, why: 'The bottom number is the denominator: the number of equal parts in the whole.', level: 1 },
+      { q: 'Which of these is a proper fraction?', o: ['7/5', '5/5', '3/7', '9/4'], a: 2, why: 'A proper fraction has a smaller numerator than denominator. 3/7 is the only one.', level: 1 },
+      { q: '3/4 + 1/4 = ?', o: ['4/8', '1', '3/8', '1/2'], a: 1, why: '4/4 is one whole.', level: 1 },
+      { q: 'Which is greater, 2/3 or 2/5?', o: ['2/5', '2/3', 'They are equal', 'You cannot tell'], a: 1, why: 'The same number of parts, but thirds are bigger than fifths, so 2/3 is greater.', level: 1 },
+      { q: '1/2 + 1/3 = ?', o: ['2/5', '5/6', '1/6', '2/6'], a: 1, why: 'In sixths: 3/6 + 2/6 = 5/6.', level: 2 },
+      { q: 'Which fraction is in its simplest form?', o: ['6/8', '4/6', '5/8', '9/12'], a: 2, why: '5 and 8 share no common factor. The others all simplify.', level: 2 },
+      { q: '7/4 written as a mixed number is', o: ['1 3/4', '3 1/4', '1 4/7', '2 1/4'], a: 0, why: '4 goes into 7 once, with 3 left over, so 1 3/4.', level: 2 },
+      { q: 'A child reads 2/5 of a book on Monday and 1/5 on Tuesday. What fraction is left?', o: ['3/5', '2/5', '1/5', '4/5'], a: 1, why: '3/5 is read, so 2/5 is left.', level: 2 },
+      { q: 'Which list is in order from smallest to largest?', o: ['1/2, 1/3, 1/4', '1/4, 1/3, 1/2', '1/3, 1/2, 1/4', '1/2, 1/4, 1/3'], a: 1, why: 'With the same numerator, the bigger the denominator the smaller the share.', level: 2 },
+      { q: '3/5 of 20 is', o: ['12', '15', '8', '5'], a: 0, why: '20 ÷ 5 = 4, and 4 × 3 = 12.', level: 2 }
+    ]
+  });
+});
+</script>
+
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <img src="../assets/logo-navy-header.png" alt="" style="height:56px;width:auto;margin-bottom:8px">
+        <h4>NCERT Maths with Fathima</h4>
+        <p style="margin:.2em 0">Free mathematics for Grades 6 to 12. Founded by Ibrahim Fathima, mathematics educator, Chennai, India.</p>
+      </div>
+      <div><h4>Learn</h4><ul><li><a href="../home.html">Home</a></li><li><a href="../primary.html">Primary 1–5</a></li><li><a href="../middle.html">Middle 6–8</a></li><li><a href="../high.html">High School 9–12</a></li><li><a href="../topics.html">Find a concept</a></li></ul></div>
+      <div><h4>More</h4><ul><li><a href="../tools.html">Tools</a></li><li><a href="../curriculum.html">Curriculum</a></li><li><a href="../teachers.html">Teachers</a></li><li><a href="../parents.html">Parents</a></li><li><a href="../about.html">About</a></li>
+        <li><a href="https://mathwithfathima.github.io/" target="_blank" rel="noopener">Math with Fathima (Grades 1–5) ↗</a></li></ul></div>
+    </div>
+    <p class="fine">A working prototype. Everything marked <b>Planned</b> is a description of what is to be built, not a finished page.
+    No registration, no fees, no personal details collected, no advertising. This site carries no school name.</p>
+  </div>
+</footer>
+</body>
+</html>
